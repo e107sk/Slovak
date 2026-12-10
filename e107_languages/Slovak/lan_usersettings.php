@@ -66,4 +66,6 @@ return [
     'LAN_USET_55' => "Kliknite na nasledujúci link, aby ste dokončili vymazanie svojho účtu.",
     'LAN_USET_56' => "Váš účet bol úspešne vymazaný.",
     'LAN_USET_DELETE_LINK_INVALID' => "Váš účet nebol zmazaný, pretože potvrdzovací odkaz už nie je platný. Požiadajte nižšie znova o odstránenie a dostanete nový odkaz.",
+    'LAN_USET_DELETE_EMAIL_UNSENT' => "Váš účet nebol zmazaný, pretože sa nepodarilo odoslať potvrdzovací email. Skúste to neskôr alebo kontaktujte administrátora webu.",
+    'LAN_USET_DELETE_DISABLED' => "Váš účet nebol zmazaný, pretože členovia na tomto webe nemôžu mazať svoje vlastné účty.",
 ];

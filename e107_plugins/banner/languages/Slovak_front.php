@@ -32,4 +32,7 @@ return [
     'BANNERLAN_31' => "Nie je možné aplikovať",
     'BANNERLAN_35' => "IP adresy preklikov:",
     'BANNERLAN_39' => "K tomuto banneru nie je priradený žiaden obrázok.",
+    'BANNERLAN_STATS_VISIBILITY' => "Viditeľnosť",
+    'BANNERLAN_STATS_START' => "Začiatok",
+    'BANNERLAN_STATS_END' => "Koniec",
 ];

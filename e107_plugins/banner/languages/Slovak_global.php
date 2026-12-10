@@ -16,4 +16,5 @@
 return [
     'LAN_PLUGIN_BANNER_NAME' => "Reklamy",
     'LAN_PLUGIN_BANNER_DESCRIPTION' => "Pridáva reklamné banery na vašu e107 stránku",
+    'LAN_PLUGIN_BANNER_PERMISSION' => "Bannery, klienti a kampane vrátane súborov bannerov s HTML a JavaScriptom",
 ];

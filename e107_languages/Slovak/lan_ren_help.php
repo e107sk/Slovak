@@ -45,7 +45,7 @@ return [
     'LANHELP_30' => "Zarovnanie doprava:\\n[right]Tento text bude zarovnaný doprava[/right]",
     'LANHELP_31' => "Citovaný text: [blockquote]Tento text bude citovaný (orámovaný)[/blockquote]",
     'LANHELP_32' => "Code - predformátovaný text: [code]\$foo = bah;[/code]",
-    'LANHELP_33' => "HTML - odstraňuje ukončenia riadkov z textu: [html]<table><tr><td> atď[/html]",
+    'LANHELP_33' => "HTML - odstraňuje ukončenia riadkov z textu: [html]&lt;table&gt;&lt;tr&gt;&lt;td&gt; atď[/html]",
     'LANHELP_34' => "[newpage] alebo [newpage=title] Vloží novú stránku, rozdeluje článok na viac stránok",
     'LANHELP_35' => "URL prepojenia",
     'LANHELP_36' => "Nezoradené: [list]line1*line2*line3[/list] Zoradené: [list=type]line1*line2*line3[/list]",

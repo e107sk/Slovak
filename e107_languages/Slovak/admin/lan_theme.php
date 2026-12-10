@@ -126,4 +126,6 @@ return [
     'TPVLAN_97' => "Táto téma vyžaduje novšiu verziu e107.",
     'LAN_THEME_OPTIONS_NOT_SAVED' => "Možnosti témy neboli uložené.",
     'TPVLAN_REFUSED_TOKEN_MISSING' => "Téma nebola skopírovaná, pretože odkaz neobsahoval bezpečnostný token. Spustite kopírovanie z formulára na vytvorenie v Správcovi tém, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
+    'TPVLAN_REFUSED_NOT_SITE_THEME' => "Možnosti témy neboli uložené, pretože formulár uvádzal tému, ktorá nie je témou webu. Najprv ju nastavte ako tému webu a potom uložte jej možnosti.",
+    'TPVLAN_REFUSED_NOT_AN_ADMIN_THEME' => "Téma administrácie nebola zmenená, pretože táto téma ňou nemôže byť. Téma administrácie potrebuje štýl administrácie vo svojom theme.xml alebo súbor admin_theme.php a názov adresára iba z písmen, číslic, _ a -.",
 ];

@@ -72,12 +72,12 @@ return [
     'LAN_FORUM_0040' => "Žiadne nové príspevky", // LAN_80 / LAN_80 (vf)",
     'LAN_FORUM_0041' => "Zamknuté fórum", // LAN_394",
 //'LAN_FORUM_0042' => "Search", /// LAN_180 => Generic term, moved to e107_languages/English.php LAN_SEARCH
-    'LAN_FORUM_0043' => "<b>Môžete</b> začať novú tému v tomto fóre", // LAN_204 // FIXME "can / cannot" in bold? 0043-0048",
-    'LAN_FORUM_0044' => "<b>Nemôžete</b> začať novú tému v tomto fóre", // LAN_205",
-    'LAN_FORUM_0045' => "<b>Môžete</b> odpovedať na správu v tomto fóre", // LAN_206",
-    'LAN_FORUM_0046' => "<b>Nemôžete</b> odpovedať na správu v tomto fóre", // LAN_207",
-    'LAN_FORUM_0047' => "<b>Môžete</b> upravovať svoje príspevky v tomto fóre", // LAN_208",
-    'LAN_FORUM_0048' => "<b>Nemôžete</b> upravovať svoje príspevky v tomto fóre", // LAN_209",
+    'LAN_FORUM_0043' => "Môžete začať novú tému v tomto fóre", // LAN_204 // FIXME "can / cannot" in bold? 0043-0048",
+    'LAN_FORUM_0044' => "Nemôžete začať novú tému v tomto fóre", // LAN_205",
+    'LAN_FORUM_0045' => "Môžete odpovedať na správu v tomto fóre", // LAN_206",
+    'LAN_FORUM_0046' => "Nemôžete odpovedať na správu v tomto fóre", // LAN_207",
+    'LAN_FORUM_0047' => "Môžete upravovať svoje príspevky v tomto fóre", // LAN_208",
+    'LAN_FORUM_0048' => "Nemôžete upravovať svoje príspevky v tomto fóre", // LAN_209",
 
 // FIXME LAN - check if this section (0049 - 0055) could use some LAN optimization
     'LAN_FORUM_0049' => "Vitajte hosť", // LAN_410",

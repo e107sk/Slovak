@@ -33,4 +33,5 @@ return [
     'LAN_LIBRARY_MANAGER_30' => "CDN nastavenia",
     'LAN_LIBRARY_MANAGER_31' => "Použiť CDN pre knižnice jadra",
     'LAN_LIBRARY_MANAGER_32' => "CDN poskytovateľ",
+    'LAN_LIBRARY_MANAGER_FRONT_END' => "Front-end: [x]",
 ];

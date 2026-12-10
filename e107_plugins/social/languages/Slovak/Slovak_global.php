@@ -20,4 +20,5 @@ return [
     'LAN_PLUGIN_SOCIAL_XUP_SIGNUP'  => "Prihlásiť sa účtom [x]",
     'LAN_PLUGIN_SOCIAL_XUP_REG'     => "Registrovať sa účtom [x]",
     'LAN_PLUGIN_SOCIAL_NAME'        => "Sociálne siete",
+    'LAN_PLUGIN_SOCIAL_PERMISSION' => "Poskytovatelia prihlásenia cez sociálne siete, odkazy webu na sociálne siete a nastavenia zdieľania a widgetov",
 ];

@@ -121,4 +121,5 @@ Poznámka: Neodporúčame mazať štandardné úlohy.[br]",
     'LAN_CRON_SETUP_SCHTASKS_ACCOUNT_NOTE' => "Plánovač úloh spúšťa príkaz pod účtom, ktorý zvolíte; použite účet, ktorý môže čítať súbory webu.",
     'LAN_CRON_SETUP_CURL_EXE_NOTE' => "curl.exe je súčasťou Windows 10 a novších; na starších systémoch použite možnosť Príkazový riadok PHP.",
     'LAN_CRON_TOKEN_REGENERATED' => "Bol vygenerovaný nový token pre cron. Aktualizujte príkaz v plánovači na serveri.",
+    'LAN_CRON_SCHEDULE_REFUSED' => "Plán nebol uložený, pretože obsahuje hodnotu, ktorú jeho zoznamy neponúkajú.",
 ];

@@ -112,7 +112,7 @@ return [
     'USRLAN_152' => "Zrušenie blokovania a následná aktivácia",
     'USRLAN_153' => "Zmazať nevyhodené emaily",
     'USRLAN_154' => "Vyčistiť email pre skontrolovanie",
-    'USRLAN_155' => "Bolo nájdených celkom [w]  emailov.[x] vymazaných cez možnosti.<br />[y] užívateľov označených ako 'odrazených' (z [z] emailov)",
+    'USRLAN_155' => "Bolo nájdených celkom [w]  emailov.[x] vymazaných cez možnosti.[br][y] užívateľov označených ako 'odrazených' (z [z] emailov)",
     'USRLAN_156' => "Emailová adresa sa už používa",
     'USRLAN_161' => "ID užívateľa [x]- meno [y]  zablokované",
     'USRLAN_162' => "ID užívateľa [x] meno [y]  odblokované",
@@ -227,5 +227,6 @@ return [
     'USRLAN_AS_2' => "Odhlásiť sa z účtu [x]",
     'USRLAN_AS_3' => "Ste už prihlásený pod iným účtom. Najprv sa odhláste.",
     'USRLAN_EMU_1' => "Emulovať oprávnenia užívateľa [x] (administrácia)",
+    'USRLAN_RESEND_NOT_PENDING' => "Aktivačný email nebol odoslaný, pretože tento účet nečaká na aktiváciu.",
     'USRLAN_REFUSED_TOKEN_MISSING' => "Akcia nebola vykonaná, pretože odkaz neobsahoval bezpečnostný token. Spustite ju zo zoznamu užívateľov, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
 ];

@@ -31,4 +31,5 @@ return [
     'LAN_PLUGIN_PM_SIZE' => "Veľkosť",
 	'LAN_PLUGIN_PM_NAV' => "Súkromné správy",  // Accessible name for the toggle (the link otherwise exposes only an icon + number to screen readers).
 	'LAN_PLUGIN_PM_UNREAD' => "neprečítané",
+	'LAN_PLUGIN_PM_PERMISSION' => "Nastavenia, limity a čistenie súkromných správ a čítanie správ všetkých členov",
 ];

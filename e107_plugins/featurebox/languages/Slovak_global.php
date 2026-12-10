@@ -18,4 +18,5 @@ return [
     'LAN_PLUGIN_FEATUREBOX_DESCRIPTION' => "Zobrazí animovanú oblasť v hornej časti vašej stránky s novinkami a iným obsahom, ktorý chcete zobraziť.",
     'LAN_PLUGIN_FEATUREBOX_BATCH' => "Vytvoriť položku Featurebox",
     'LAN_PLUGIN_FEATUREBOX_RSSFEED' => "Toto je zdroj RSS pre záznamy vo featureboxe.",
+    'LAN_PLUGIN_FEATUREBOX_PERMISSION' => "Featureboxy a ich kategórie vrátane vlastného JavaScriptu kategórie",
 ];

@@ -71,4 +71,5 @@ return [
     'LANG_LAN_153' => "Predbežné vydanie",
     'LANG_LAN_154' => "Jazykový balíček bol vytvorený. Môžete ho odoslať na Github podľa pokynov [here].",
     'LANG_LAN_155' => "Vyžaduje inštaláciu ďalšieho jazykového balíčka.",
+    'LAN_LANGUAGE_PACK_NOT_INSTALLED' => "Jazykový balíček sa nepodarilo nainštalovať.",
 ];

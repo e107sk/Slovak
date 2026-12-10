@@ -40,5 +40,11 @@ return [
     'BNRLAN_48' => "Všetky zobrazené kampane (nevykresľuje sa žiaden box)",
     'BNRLAN_50' => "Lokálne",
     'BNRLAN_51' => "Vzdialene",
+    'BNRLAN_HELP_IMPRESSIONS' => "0 = neobmedzene",
+    'BNRLAN_HELP_KEYWORDS' => "Pri načítaní článkov alebo stránok sa výber bannerov obmedzí na zhodné kľúčové slová. Používajte opatrne.",
     'BNRLAN_HELP_02' => "Tento plugin použite na správu reklám na svojom webe. [br][br]Keď vytvárate novú reklamu, môžete vytvoriť pre klienta užívateľské meno a heslo, s ktorým sa môže prihlásiť a skontrolovať priebeh kampane.[br][br]Pomocou Správcu menu môžete povoliť menu s reklamami a v ňom vykonať ďalšie nastavenia.",
+    'BNRLAN_TITLE_REMOTE_IMAGE' => "Toto nahradí akýkoľvek lokálny obrázok, ktorý ste nastavili.",
+    'BNRLAN_MENU_MANAGER_CONFIG' => "Menu sa teraz nastavuje v Správcovi menu.",
+    'BNRLAN_PLACEHOLDER_OR_NEW_CLIENT' => "Alebo zadajte nového klienta",
+    'BNRLAN_PLACEHOLDER_ENTER_CAMPAIGN' => "Zadajte názov kampane",
 ];

@@ -28,4 +28,5 @@ return [
     'NT_LAN_CB_3' => "Zaslal",
     'NT_LAN_CB_5' => "Správa",
     'NT_LAN_CB_6' => "Príspevok chatboxu odoslaný",
+    'LAN_PLUGIN_CHATBOX_MENU_PERMISSION' => "Nastavenia a moderátori chatboxu a čistenie jeho príspevkov",
 ];

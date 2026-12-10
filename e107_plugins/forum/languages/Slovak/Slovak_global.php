@@ -21,4 +21,5 @@ return [
     'FORUM_LAN_URL_DEFAULT_DESCR' => "URLs of 'GET type' with no single entry point. Príklady:<br />https://yoursite.com/e107_plugins/forum/forum.php (forum index)<br />http://yoursite.com/e107_plugins/forum/forum_viewtopic.php?id=2 (thread view)",
     'FORUM_LAN_URL_REWRITE_LABEL' => "SEF Forum URLs (VO VÝVOJI)",
     'FORUM_LAN_URL_REWRITE_DESCR' => "Príklady:<br />VO VÝVOJI",
+    'LAN_PLUGIN_FORUM_PERMISSION' => "Fóra, ich príspevky, pravidlá, nastavenia a moderátori a nahlásené príspevky",
 ];
