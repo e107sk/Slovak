@@ -37,7 +37,7 @@ return [
     'LAN_FORUM_0005' => "Toto fórum je prístupné len pre administrátorov", // LAN_406",
     'LAN_FORUM_0006' => "Toto fórum je prístupné len pre členov", // LAN_407",
     'LAN_FORUM_0007' => "Toto fórum je prístupné len na čítanie", // LAN_408",
-    'LAN_FORUM_0008' => "Toto fórum je obmedzené užívat.triedou", // LAN_409",
+    'LAN_FORUM_0008' => "Toto fórum je obmedzené na určitú triedu", // LAN_409",
     'LAN_FORUM_0009' => "Informácie", // LAN_191",
     'LAN_FORUM_0010' => "Top prispievatelia", // LAN_429",
     'LAN_FORUM_0011' => "Najaktívnejšie témy", // LAN_430",

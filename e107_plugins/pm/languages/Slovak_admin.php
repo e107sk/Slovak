@@ -17,7 +17,7 @@ return [
     'ADLAN_PM_1' => "Pre aktiváciu prejdite na obrazovku menu a vyberte private_msg do jednej z oblastí menu. <br /><br />Ak potrebujete konvertovať správy z predchádzajúcej verzie, prejdite na hlavnú stránku konfigurácie tohto pluginu a vyberte odkaz 'convert'.",
     'ADLAN_PM_3' => "Nastavenia SS neboli nájdené, použité prednastavené hodnoty",
     'ADLAN_PM_4' => "Možnosti boli aktualizované",
-    'ADLAN_PM_5' => "Obmedzenie pre vybranú triedu užívateľa už existuje",
+    'ADLAN_PM_5' => "Obmedzenie pre vybranú triedu užívateľov už existuje",
     'ADLAN_PM_6' => "Obmedzenie bolo úspešne pridané",
     'ADLAN_PM_7' => "Limit nepridaný/neaktualizovaný - neznáma chyba",
     'ADLAN_PM_8' => "Status obmedzenia bol aktualizovaný",

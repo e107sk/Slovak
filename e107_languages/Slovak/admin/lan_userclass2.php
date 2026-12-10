@@ -62,7 +62,7 @@ return [
     'UCSLAN_53' => "Caution! Only use these options if you understand what they do",
     'UCSLAN_54' => "Nastaviť predvolenú hierarchiu užívateľov",
     'UCSLAN_55' => "Vymazať hierarchiu užívateľov",
-    'UCSLAN_56' => "(nastaví 'plochú' štruktúru užívateľských tried)",
+    'UCSLAN_56' => "(nastaví 'plochú' štruktúru tried užívateľov)",
     'UCSLAN_57' => "(hierarchiu môžete neskôr upraviť)",
     'UCSLAN_58' => "Vykonať",
     'UCSLAN_62' => "Vytvoriť predvolený strom tried:",

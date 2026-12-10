@@ -63,7 +63,7 @@ return [
     'USRLAN_85' => "užívatelia, ktorí si neaktivovali účet - ak ich chcete vymazať, kliknite nižšie.",
     'USRLAN_86' => "Užívateľ overený",
     'USRLAN_87' => "Nastavenia užívateľa aktualizované",
-    'USRLAN_88' => "Trieda užívatela aktualizovaná",
+    'USRLAN_88' => "Triedy užívateľov aktualizované",
     'USRLAN_90' => "Hľadať/obnoviť",
     'USRLAN_91' => "Trieda",
     'USRLAN_92' => "Užívateľské meno obsahuje zakázané znaky",

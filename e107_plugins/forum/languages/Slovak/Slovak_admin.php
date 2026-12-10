@@ -62,7 +62,7 @@ return [
     'FORLAN_47' => "Povoliť upozorňovanie e-mailom",
     'FORLAN_48' => "Zaškrtnite, ak chcete povoliť svojim užívateľom možnosť dostať e-mail, keď niekto odpovie na ich príspevok",
     'FORLAN_49' => "Povoliť ankety pre",
-    'FORLAN_50' => "Zvoľte triedy užívateľov, ktorí môžu vytvoriť vo fórach ankety",
+    'FORLAN_50' => "Zvoľte triedu užívateľov, ktorá môže vo fórach vytvárať ankety",
     'FORLAN_51' => "Povoliť sledovanie",
     'FORLAN_52' => "Zaškrtnite, ak chcete sprístupniť užívateľom sledovanie vlákien. Táto voľba odošle e-mail užívateľovi, ktorý dané vlákno sleduje vždy, keď niekto do vlákna uloží príspevok",
     'FORLAN_53' => "Predpona e-mailu",

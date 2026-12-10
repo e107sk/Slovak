@@ -23,6 +23,6 @@
 
 return [
     'LAN_AL_AUTH_01' => "Zmena nastavení Alt Auth",
-    'LAN_AL_AUTH_02' => "Zmenené Alt Auth rozšírené užív. triedy",
+    'LAN_AL_AUTH_02' => "Alt Auth: zmenené rozšírené triedy užívateľov",
     'LAN_AL_AUTH_03' => "Zmenené nastavenia Alt Auth metód",
 ];

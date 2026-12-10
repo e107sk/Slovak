@@ -60,7 +60,7 @@ return [
     'RL_LAN_068' => "D/L ID",
     'RL_LAN_069' => "Názov stiahnutia",
     'RL_LAN_071' => "Registrácia užívateľa (ignoruje nastavenie vyššie)",
-    'RL_LAN_072' => "Potvrdzovací e-mail registrácie (ignoruje nastavenie vyššie)",
+    'RL_LAN_072' => "Potvrdzovací e-mail registrácie (ignoruje nastavenie triedy vyššie)",
     'RL_LAN_073' => "Prihlásenie/Odhlásenie",
     'RL_LAN_075' => "Zmena zobrazovaného mena",
     'RL_LAN_076' => "Zmeniť heslo",

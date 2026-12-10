@@ -38,7 +38,7 @@ return [
     'LAN_USER_07' => "Avatar",
     'LAN_USER_09' => "Podpis",
     'LAN_USER_10' => "Nezobrazovať e-mail",
-    'LAN_USER_12' => "Užívateľská skupina",
+    'LAN_USER_12' => "Trieda užívateľov",
     'LAN_USER_13' => "ID",
     'LAN_USER_14' => "Dátum registrácie",
     'LAN_USER_15' => "Posledná návšteva",

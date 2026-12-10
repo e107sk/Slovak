@@ -34,7 +34,7 @@ return [
     'IMALAN_7' => "Nastavenie obrázkov",
     'IMALAN_8' => "Aktualizovať nastavenia obrázkov",
     'IMALAN_9' => "Nastavenie obrázkov aktualizované",
-    'IMALAN_10' => "Trieda zasielania obrázkov",
+    'IMALAN_10' => "Trieda pre zobrazenie obrázkov",
     'IMALAN_11' => "Obmedzí možnosť zasielania obrázokv (ak je aktivované) len pre určitú triedu užívateľov",
     'IMALAN_12' => "Vypnutá metóda obrázkov",
     'IMALAN_13' => "Čo robiť s poslaným obrázkom, ak je zasielanie zablokované",

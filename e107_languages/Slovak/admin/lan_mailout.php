@@ -39,7 +39,7 @@ return [
     'LAN_MAILOUT_20' => "Cesta k Sendmailu",
     'LAN_MAILOUT_21' => "Položky hromadného odosielania",
     'LAN_MAILOUT_22' => "Momentálne nie sú uložené žiadne položky",
-    'LAN_MAILOUT_23' => "Trieda užívateľa:",
+    'LAN_MAILOUT_23' => "Trieda užívateľov:",
     'LAN_MAILOUT_24' => "e-mail(y) sú pripravené na odoslanie",
     'LAN_MAILOUT_25' => "Ovládanie hromadného odosielania",
     'LAN_MAILOUT_26' => "Pozastaviť hromadné odosielanie každých",
