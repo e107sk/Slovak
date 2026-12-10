@@ -265,5 +265,5 @@ Stray backslashes removed: `\'bez zmeny\ ` -> `'bez zmeny',` (closing quote adde
 - User class = "užívateľská trieda" (12 uses in the pack vs 3 for "skupina"). Folder = "adresár" (per `translation-rules.md`).
 - `IMALAN_145`, `IMALAN_147`: the placeholder fix removed `<h4>`; the values stay untranslated and are in the untranslated TSV.
 - `LAN_FORUM_0043`–`0048`: `<b>` removed; Slovak follows the current English (confirmed).
-- `ADLAN_188` still contains the English "Date Display Options" (untouched apart from "Predvoľby").
+- `ADLAN_188`: "Date Display Options" translated as "Možnosti zobrazenia dátumu" (commit `translations: ADLAN_188`).
 - New file `admin/lan_privacy.php` uses the header of the other pack files (author line "Jimako" kept from that template).
