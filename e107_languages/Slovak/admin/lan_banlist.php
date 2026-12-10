@@ -77,7 +77,7 @@ return [
     'BANLAN_59' => "Upraviť existujúci záznam whitelistu",
     'BANLAN_60' => "Upraviť existujúci záznam v zozname blokovaných",
     'BANLAN_61' => "Existujúce záznamy whitelistu",
-    'BANLAN_63' => "Používať reverzné DNS pri zablokovaní?",
+    'BANLAN_63' => "Používať reverzné DNS na zablokovanie podľa hostiteľa?",
     'BANLAN_64' => "Spätné DNS vyhľadávanie pri pridávaní zablokovania",
     'BANLAN_65' => "Zapnutím tejto možnosti budete môcť zablokovať užívateľov podľa názvu hostiteľa, nie iba podľa IP alebo e-mailovej adresy.  <br />POZNÁMKA: Na niektorých hostingoch alebo ak server neodpovedá, to môže predĺžiť načítanie stránok",
     'BANLAN_66' => "Pri zablokovaní táto možnosť pridá k dôvodu doménu zablokovanej adresy",
