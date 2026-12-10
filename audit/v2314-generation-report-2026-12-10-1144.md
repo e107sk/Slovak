@@ -7,8 +7,9 @@ Generated: 2026-12-10 11:44 UTC
 - `master` used as source (`origin/master` = `upstream/master`, merge of PR #3): `5e7cb92f3fbb343352d6b9801b5e9e4587ab4c55`
 - Base commit of `v2.3.14`: `aab4a1074b46fe618d4d7d367515056100ac621a` (2025-12-11, "Merge branch 'master' of https://github.com/e107translations/Slovak")
 - Reference `e107inc/e107` tag `v2.3.14`: `161b3d06b4251f25fa476a4ae7df36eb63995926`
-- `v2.3.14` head after this work: `8e4006aebda9906ad9ce59c6029f71c044961213`
-- `remove-obsolete-define-files` head: `c9dd705fea5b69540f00365f86ac6f6d18585b0e` (from `master` `48cd8a7ec0083db631a7b52e717486c75019e260`)
+- `v2.3.14` head after this work: `5d1d71759f58ae7443ba40ea201aa9e8dc0495b8` (generation `8e4006a` + follow-up)
+- `remove-obsolete-define-files` head: `df87a6a0f47b17dcaa919c3c2659bd5f87039c93` (from `master` `48cd8a7ec0083db631a7b52e717486c75019e260`)
+- `master` after merging `remove-obsolete-define-files` (`--no-ff`): `9f1cc0f66a05aae825b24df185b4fd77ca7c4ee7`
 
 Note: `master` moved after the generation (13 commits up to `48cd8a7`, terminology work incl. "e-mail"). The v2.3.14 values come from `5e7cb92`. Per instruction, email/e-mail was not unified on v2.3.14.
 
@@ -49,9 +50,9 @@ Every English file at `v2.3.14` maps to the same path with `English` replaced by
   - English: 1
   - re-translated: 51
 - Re-translated: 51 (49 english differs in 2.3.14, 2 placeholder mismatch)
-- Untranslated: 1
+- Untranslated: 1 at generation, 0 after follow-up (`lan_print.php` `PAGE_NAME`)
 - Files deleted on `v2.3.14`: 26
-- Files deleted on `remove-obsolete-define-files`: 15
+- Files deleted on `remove-obsolete-define-files`: 17 (15 define + 2 `rss` array files)
 
 ## Per file
 
@@ -271,7 +272,7 @@ Every English file at `v2.3.14` maps to the same path with `English` replaced by
 - `e107_plugins/trackback/languages/Slovak_global.php`
 
 Kept although not generated: `e107_languages/Slovak/Slovak.xml` (pack manifest, set to compatibility 2.3.14, date 2026-12-10) and the base `admin/help/*` files that have an English counterpart (unchanged).
-`tinymce4/languages/langs/sk_SK.js` was deleted: 2.3.14 has no English counterpart there. No TinyMCE language file was added.
+`tinymce4/languages/langs/sk_SK.js` was deleted by the generation (2.3.14 has no English counterpart there) and restored from the base in the follow-up (see below).
 
 ## Files deleted on `remove-obsolete-define-files`
 
@@ -291,11 +292,26 @@ Kept although not generated: `e107_languages/Slovak/Slovak.xml` (pack manifest, 
 - `e107_plugins/trackback/languages/Slovak_admin_trackback.php`
 - `e107_plugins/trackback/languages/Slovak_global.php`
 
-Rechecked against `e107inc/e107` master: define-format files with no counterpart. Not deleted (not define format): `rss/languages/Slovak_admin.php`, `rss/languages/Slovak_global.php` (array), `tinymce4` `.js` files, `Slovak.xml`. The 4 flat `download` files were already deleted on `master`.
+- `e107_plugins/rss/languages/Slovak_admin.php` (follow-up)
+- `e107_plugins/rss/languages/Slovak_global.php` (follow-up)
+
+Rechecked against `e107inc/e107` master: define-format files with no counterpart. In the follow-up the two `rss` files (array format) were deleted too: the old `rss` plugin does not exist upstream, `rss_menu` replaced it. Kept: `Slovak.xml` and the `tinymce4` `.js` files. The 4 flat `download` files were already deleted on `master`. The branch was merged into `master` with `git merge --no-ff` ("merge remove-obsolete-define-files") and `master` was pushed.
 
 ## Merge of 31aa32f
 
 Remote `v2.3.14` had `31aa32f` "v2.3.14: terminology e-mail" (another session) on top of `aab4a10`. Merged (fast-forward, no rebase, no force-push). 14 conflicts: 11 modified files resolved with the generated version, 3 files deleted by the generation (`download` flat admin/front, `pm/Slovak_admin_pm.php`) kept deleted. Files changed only by `31aa32f` keep "e-mail"; mixed email/e-mail forms on v2.3.14 are accepted.
+
+## Follow-up (2026-12-10)
+
+- TinyMCE: the base `aab4a10` had `e107_plugins/tinymce4/languages/langs/sk_SK.js`. It was missing on `v2.3.14` and was restored from the base (commit "v2.3.14: restore TinyMCE language files"). The base had no other TinyMCE language file (`tinymce4/langs/sk.js` exists only on `master`).
+- `lan_print.php` `PAGE_NAME`: "Printer Friendly" → "Verzia na tlač" (maintainer translation; `php -l` and isolated include pass). Listed in the review TSV.
+- `remove-obsolete-define-files`: `rss/languages/Slovak_admin.php` and `Slovak_global.php` deleted, branch merged into `master`.
+- Release note (corrected):
+
+  > Slovak language pack for e107 2.3.14 (define format).
+  > Generated from the Slovak 2.4 pack (master, state of 2026-12-10 morning) and checked against the English files of e107 2.3.14.
+  > Covers every core, admin, plugin and theme language file of e107 2.3.14; files without a 2.3.14 counterpart were removed.
+  > For e107 2.4 (array format), use the master branch.
 
 ## Checks
 
@@ -304,4 +320,4 @@ Remote `v2.3.14` had `31aa32f` "v2.3.14: terminology e-mail" (another session) o
 - Isolated include: every file loads without errors and defines exactly the constants of the matching 2.3.14 English file (no missing, no extra)
 - Problems: none
 - `git status`: clean on `v2.3.14`, `remove-obsolete-define-files`, `audits-not-delete-me`
-- Push: all three branches pushed, no force-push; nothing pushed to `master`
+- Push: all branches pushed, no force-push; `master` pushed only with the merge of `remove-obsolete-define-files`
