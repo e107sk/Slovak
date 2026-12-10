@@ -57,7 +57,7 @@ return [
     'PRFLAN_49' => "Cookies",
     'PRFLAN_50' => "Relácie",
     'PRFLAN_52' => "Uložiť zmeny",
-    'PRFLAN_53' => "Nastavenia stránky",
+    'PRFLAN_53' => "Predvoľby webu",
     'PRFLAN_55' => "Názov cookie/session",
     'PRFLAN_56' => "Časové pásmo",
     'PRFLAN_58' => "Obmedziť web len pre členov",

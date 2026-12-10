@@ -27,5 +27,5 @@ return [
     'LAN_SOCIAL_203' => "Sem napíšte svoj tweet.",
     'LAN_SOCIAL_204' => "Zdieľať",
     'LAN_SOCIAL_205' => "Nepodarilo sa zobraziť komentáre. Chýba Facebook appID.",
-    'LAN_SOCIAL_WARNING' => "Facebook komentáre vyžadujú, aby ste zadali Facebook appID. Choďte do časti 'social login'  v preferenciách, kde ho môžete pridať.",
+    'LAN_SOCIAL_WARNING' => "Facebook komentáre vyžadujú, aby ste zadali Facebook appID. Choďte do časti 'social login'  v predvoľbách administrácie, kde ho môžete pridať.",
 ];

@@ -19,7 +19,7 @@ return [
     "CORE_LC2" => "sk",
     // "TEXTDIRECTION" => "rtl",
     // "CHARSET" => "utf-8", // deprecated: all language packs must be UTF-8
-    "CORE_LAN1" => "Chyba : Nedá sa nájsť nastavená téma. \\n\\n Buď zmeňte vami používanú tému v nastaveniach alebo nahrajte na server súbory s aktuálnou témou.",
+    "CORE_LAN1" => "Chyba : Nedá sa nájsť nastavená téma. \\n\\n Buď zmeňte vami používanú tému v predvoľbách alebo nahrajte na server súbory s aktuálnou témou.",
     // "CORE_LAN2" => " \\1 wrote:", // obsolete, "\\1" represents the username.
     // "CORE_LAN3" => "file attachment disabled", // obsolete, Not used in 0.8
     "CORE_LAN4" => "Zo svojho servera zmažte súbor install.php.",

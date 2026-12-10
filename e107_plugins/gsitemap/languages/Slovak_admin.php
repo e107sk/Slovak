@@ -45,6 +45,6 @@ return [
     'GSLAN_39' => "V mape stránok nie sú žiadne linky - naimportovať linky stránok?",
     'GSLAN_50' => "Verejne viditeľné",
     'GSLAN_51' => "Automaticky vygenerované z [x]",
-    'GSLAN_52' => "Keď už máte nejaké záznamy, prejdite na [URL] a v sekcii Sitemaps zadajte jednu z nasledujúcich URL adries.[SITEMAP_URLS]  (Ak niektorá z týchto URL adries nevyzerá správne, uistite sa, že máte v [nastaveniach] správne zadanú URL adresu webu.)",
+    'GSLAN_52' => "Keď už máte nejaké záznamy, prejdite na [URL] a v sekcii Sitemaps zadajte jednu z nasledujúcich URL adries.[SITEMAP_URLS]  (Ak niektorá z týchto URL adries nevyzerá správne, uistite sa, že máte v [predvoľbách] správne zadanú URL adresu webu.)",
     'GSLAN_53' => "Pokyny",
 ];
