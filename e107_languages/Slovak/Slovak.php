@@ -24,7 +24,7 @@ return [
     // "CORE_LAN3" => "file attachment disabled", // obsolete, Not used in 0.8
     "CORE_LAN4" => "Zo svojho servera zmažte súbor install.php.",
     "CORE_LAN5" => "Ak to neurobíte, hrozí vašej stránke potencionálne riziko!",
-    "CORE_LAN6" => "Na týchto stránkach bola aktivovaná ochrana voči zahlteniu. Pokiaľ budete pokračovať v zahlcovaní servera, zakážeme vám prístup úplne.",
+    "CORE_LAN6" => "Na týchto stránkach bola aktivovaná ochrana voči zahlteniu. Pokiaľ budete pokračovať v zahlcovaní servera, zablokujeme vám prístup úplne.",
     "CORE_LAN7" => "Jadro systému sa pokúša obnoviť prednastavenia z automatickej zálohy.",
     "CORE_LAN8" => "Chyba v nastaveniach jadra",
     "CORE_LAN9" => "Jadro systému sa nepodarilo obnoviť z automatickej zálohy. Vykonanie úlohy pozastavené.",

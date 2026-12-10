@@ -42,7 +42,7 @@ return [
     'LAN_ALT_18' => "Pole Avatar",
     'LAN_ALT_19' => "Pole Fotografia",
     'LAN_ALT_20' => "Pole Dátum pripojenia",
-    'LAN_ALT_21' => "Pole Status zakázaný",
+    'LAN_ALT_21' => "Pole stavu zablokovania",
     'LAN_ALT_22' => "Pole Trieda členstva",
     'LAN_ALT_24' => "Pole Salt Heslo",
     'LAN_ALT_25' => "(občas sa kombinuje s heslom kvôli zvýšeniu bezpečnosti)",
