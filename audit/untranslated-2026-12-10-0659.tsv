@@ -1,0 +1,106 @@
+file	key	english
+e107_languages/Slovak/Slovak.php	CORE_LAN_KB	kB
+e107_languages/Slovak/Slovak.php	LAN_EMAIL_SUBS	-email-
+e107_languages/Slovak/admin/lan_admin.php	LAN_PLUGIN	Plugin
+e107_languages/Slovak/admin/lan_admin.php	LAN_ONLINE	Online
+e107_languages/Slovak/admin/lan_admin.php	LAN_SHORTCODES	Shortcodes
+e107_languages/Slovak/admin/lan_admin.php	LAN_ON	On
+e107_languages/Slovak/admin/lan_admin.php	LAN_FILTER	Filter
+e107_languages/Slovak/admin/lan_admin.php	LAN_TEST	Test
+e107_languages/Slovak/admin/lan_admin.php	LAN_SEFURL	SEF URL
+e107_languages/Slovak/admin/lan_admin.php	LAN_PING	Ping
+e107_languages/Slovak/admin/lan_admin.php	LAN_LABEL_LABEL_SELECTED	Filter
+e107_languages/Slovak/admin/lan_admin.php	LAN_ENGINE	Engine
+e107_languages/Slovak/admin/lan_admin.php	ADLAN_SITE_FOLDER_NOTICE_LINK	Multi-Site
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_019	yy-mm-dd hh:mm:ss
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_032	Pri
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_068	D/L ID
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_096	Diff (s)
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_110	Del
+e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_117	PgCnt
+e107_languages/Slovak/admin/lan_banlist.php	BANLAN_35	Import/Export
+e107_languages/Slovak/admin/lan_banlist.php	BANLAN_52	Whitelist
+e107_languages/Slovak/admin/lan_banlist.php	BANLAN_122	Blacklist
+e107_languages/Slovak/admin/lan_banlist.php	BANLAN_126	IP / Email
+e107_languages/Slovak/admin/lan_cpage.php	CUSLAN_9	Text
+e107_languages/Slovak/admin/lan_cpage.php	CUSLAN_61	Menu
+e107_languages/Slovak/admin/lan_db.php	DBLAN_79	Engine
+e107_languages/Slovak/admin/lan_db.php	DBLAN_MULTISITE	Multi-Site
+e107_languages/Slovak/admin/lan_db_verify.php	DBVLAN_6	Status
+e107_languages/Slovak/admin/lan_eurl.php	LAN_EURL_INFOALT	Info
+e107_languages/Slovak/admin/lan_footer.php	FOOTLAN_4	build
+e107_languages/Slovak/admin/lan_footer.php	FOOTLAN_7	Info
+e107_languages/Slovak/admin/lan_footer.php	FOOTLAN_9	Server
+e107_languages/Slovak/admin/lan_footer.php	FOOTLAN_10	host
+e107_languages/Slovak/admin/lan_footer.php	FOOTLAN_12	MySQL
+e107_languages/Slovak/admin/lan_image.php	IMALAN_145	From your computer
+e107_languages/Slovak/admin/lan_image.php	IMALAN_147	From a remote location
+e107_languages/Slovak/admin/lan_image.php	IMALAN_163	Video
+e107_languages/Slovak/admin/lan_mailout.php	CORE_DATE_ORDER	dmy
+e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_04	Cc
+e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_05	Bcc
+e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_15	Mailout
+e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_84	Mail ID
+e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_107	at
+e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_75	Featurebox
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_81	Xhtml
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_153	menu
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_170	Filter
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_171	Inline
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_174	HelpTip
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_175	ReadParms
+e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_176	WriteParms
+e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_49	Cookies
+e107_languages/Slovak/admin/lan_prefs.php	CUSTSIG_7	Avatar:
+e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_302	Strict
+e107_languages/Slovak/admin/lan_users.php	USRLAN_247	Us
+e107_languages/Slovak/admin/lan_users.php	USRLAN_248	Us
+e107_languages/Slovak/admin/lan_users.php	USRLAN_249	Us
+e107_languages/Slovak/admin/lan_users.php	USRLAN_250	Us
+e107_languages/Slovak/lan_comment.php	COMLAN_4	Info
+e107_languages/Slovak/lan_comment.php	COMLAN_325	Re:
+e107_languages/Slovak/lan_email.php	PAGE_NAME	Email
+e107_languages/Slovak/lan_online.php	ONLINE_EL4	Online
+e107_languages/Slovak/lan_online.php	CHAT	Chat
+e107_languages/Slovak/lan_online.php	EMAIL	email.php
+e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_94	Avatar:
+e107_languages/Slovak/lan_user.php	LAN_USER_07	Avatar
+e107_languages/Slovak/lan_user.php	LAN_USER_72	Avatar:
+e107_languages/Slovak/lan_user_extended.php	UE_LAN_SKYPE	Skype
+e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_32	Server:
+e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_47	Test
+e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_80	Port:
+e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	IMPORTDB_LAN_5	SMF (SHA1)
+e107_plugins/alt_auth/languages/Slovak/admin_ldap_conf.php	SHOW_COPY_HELP	true
+e107_plugins/alt_auth/languages/Slovak/admin_ldap_conf.php	SHOW_CONVERSION_HELP	true
+e107_plugins/alt_auth/languages/Slovak/admin_otherdb_conf.php	OTHERDB_LAN_2	Server:
+e107_plugins/alt_auth/languages/Slovak/admin_otherdb_conf.php	SHOW_COPY_HELP	true
+e107_plugins/alt_auth/languages/Slovak/admin_otherdb_conf.php	SHOW_CONVERSION_HELP	true
+e107_plugins/comment_menu/languages/Slovak.php	CM_L12	Re:
+e107_plugins/download/languages/Slovak/Slovak_admin.php	LAN_DL_SECURITY_MODE_NGINX_SECURELINKMD5	NGINX secure_link_md5
+e107_plugins/faqs/languages/Slovak/Slovak_front.php	LAN_FAQS_002	Filter
+e107_plugins/featurebox/languages/Slovak_global.php	LAN_PLUGIN_FEATUREBOX_NAME	Feature Box
+e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_2044	Email
+e107_plugins/gallery/languages/Slovak/Slovak_admin.php	LAN_GALLERY_ADMIN_50	Wmode
+e107_plugins/gallery/languages/Slovak/Slovak_admin.php	LAN_GALLERY_ADMIN_61	IE6 fallback
+e107_plugins/gallery/languages/Slovak/Slovak_admin.php	LAN_GALLERY_ADMIN_69	Facebook
+e107_plugins/hero/languages/Slovak/Slovak_admin.php	LAN_HERO_ADMIN_012	Text
+e107_plugins/hero/languages/Slovak/Slovak_global.php	LAN_PLUGIN_HERO_NAME	Hero
+e107_plugins/import/languages/Slovak_admin.php	LAN_CONVERT_49	Drupal
+e107_plugins/list_new/languages/Slovak_admin_list_new.php	LIST_ADMIN_5	menu
+e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_49	Email:
+e107_plugins/newsletter/languages/Slovak.php	NLLAN_MENU_CAPTION	Newsletter
+e107_plugins/newsletter/languages/Slovak_admin.php	NLLAN_30	Newsletter
+e107_plugins/newsletter/languages/Slovak_admin.php	NLLAN_33	Text
+e107_plugins/newsletter/languages/Slovak_global.php	LAN_PLUGIN_NEWSLETTER_NAME	Newsletter
+e107_plugins/online/languages/Slovak.php	LAN_ONLINE_4	Online
+e107_plugins/pm/languages/Slovak.php	LAN_PM_58	Re:
+e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_91	Test
+e107_plugins/rss_menu/languages/Slovak_admin_rss_menu.php	RSS_LAN_2	@nospam.com
+e107_plugins/rss_menu/languages/Slovak_admin_rss_menu.php	RSS_LAN_3	noauthor@nospam.com
+e107_plugins/signin/languages/Slovak/Slovak_front.php	LAN_SIGNIN_EMAIL	Email:
+e107_plugins/social/languages/Slovak/Slovak_admin.php	LAN_SOCIAL_ADMIN_18	Limit
+e107_plugins/social/languages/Slovak/Slovak_admin.php	LAN_SOCIAL_ADMIN_37	Open Graph Meta
+e107_plugins/social/languages/Slovak/Slovak_front.php	LAN_SOCIAL_003	+1 on Google
+e107_themes/bootstrap5/languages/Slovak_admin.php	LAN_THEMEPREF_00	Branding:
+e107_themes/bootstrap5/languages/Slovak_admin.php	LAN_THEMEPREF_05	Logo
