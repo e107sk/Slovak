@@ -129,7 +129,7 @@ return [
     'ADLAN_185' => "Toggle bočný panel",
     'ADLAN_186' => "Nasledovné staré súbory je možné bezpečne vymazať z vášho systému:",
     'ADLAN_187' => "Nepodarilo sa vytvoriť [x]. Skontrolujte oprávnenia adresára.",
-    'ADLAN_188' => "Nastavenia timezone je nesprávne [x] . Musí sa zresetovať na UTC. Na jej zmenu choďte do Admin -> Predvoľby -> Date Display Options",
+    'ADLAN_188' => "Nastavenia timezone je nesprávne [x] . Musí sa zresetovať na UTC. Na jej zmenu choďte do Admin -> Predvoľby -> Možnosti zobrazenia dátumu",
     'ADLAN_189' => "Nasledujúce pluginy nie sú kompatibilné s touto verziou e107 a mali by ste ich odinštalovať:",
     'ADLAN_190' => "Potrebujete pomoc?",
     'ADLAN_191' => "Spojte sa s našou komunitou a získajte [bezplatnú podporu] pri akýchkoľvek problémoch s aktualizáciou, s ktorými sa môžete stretnúť.",
