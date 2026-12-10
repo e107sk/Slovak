@@ -52,4 +52,5 @@ return [
     'NLLAN_65' => "Prehľad predplatiteľov newslettera ID",
     'NLLAN_66' => "Váš zoznam odberateľov newslettera bol vyčistený.",
     'NLLAN_REFUSED_TOKEN_MISSING' => "Odberateľ nebol odstránený, pretože odkaz neobsahoval bezpečnostný token. Použite tlačidlo na zmazanie v zozname odberateľov, nie záložku v prehliadači alebo odkaz na inom webe.",
+    'NLLAN_DELETE_REFUSED_ISSUES_REMAIN' => "Newsletter nebol zmazaný, pretože stále má vydania. Zostávajúce vydania: [x]. Najprv zmažte ich a potom newsletter.",
 ];

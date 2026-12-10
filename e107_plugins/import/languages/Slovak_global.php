@@ -15,4 +15,5 @@
 return [
     'LAN_PLUGIN_IMPORT_NAME'        => "Import do e107",
     'LAN_PLUGIN_IMPORT_DESCRIPTION' => "Import údajov z Wordpressu, Joomly, Drupalu, Blogpostu, RSS a ďalších formátov.",
+    'LAN_PLUGIN_IMPORT_PERMISSION' => "Import obsahu a účtov vrátane administrátorov; dáva kontrolu nad webom",
 ];

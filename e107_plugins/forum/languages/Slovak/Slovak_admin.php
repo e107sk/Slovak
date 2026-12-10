@@ -243,4 +243,6 @@ return [
     'FORLAN_222' => "Editor rýchlej odpovede",
     'FORLAN_223' => "Použite iba obyčajný text (žiadny bbcode alebo html!)",
     'FORLAN_REFUSED_TOKEN_MISSING' => "Aktualizácia fóra nič nevykonala, pretože požiadavka neobsahovala bezpečnostný token. Spustite ju z administrácie fóra, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
+    'FORLAN_HELP_IMAGE_DISPLAY' => "Obrázok, ktorý sa zobrazí pomocou {FORUMIMAGE}",
+    'FORLAN_HELP_ICON_DISPLAY' => "Ikona, ktorá sa zobrazí pomocou {FORUMICON}",
 ];

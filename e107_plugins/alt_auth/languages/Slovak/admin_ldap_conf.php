@@ -36,5 +36,7 @@ return [
     'LDAPLAN_12' => "Typ servera",
     'LDAPLAN_13' => "Aktualizovať nastavenia",
     'LDAPLAN_14' => "OU pre AD (napr. ou=itdept)",
+    'SHOW_COPY_HELP' => true,
+    'SHOW_CONVERSION_HELP' => true,
     'LAN_AUTHENTICATE_HELP' => "Táto metóda sa môže použiť na overenie voči väčšine LDAP serverov vrátane Novell\'s eDirectory and Microsoft\'s Active Directory. Vyžaduje nahrate PHP LDAP rozšírenia. Pozrite sa na wiki kvôli ďalším informáciam.",
 ];

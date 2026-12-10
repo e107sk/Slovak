@@ -52,4 +52,5 @@ return [
     'LAN_FEATUREBOX_SEF_EMPTY' => "Zadajte tejto kategórii názov shortcode obsahujúci písmená, číslice, - alebo _.",
     'LAN_FEATUREBOX_SEF_TAKEN' => "Tento názov shortcode už používa iná kategória. Zvoľte prosím iný.",
     'LAN_FEATUREBOX_LAYOUT_RESERVED' => "Layout „Unassigned\" patrí systémovej kategórii. Zvoľte prosím iný layout.",
+    'LAN_FEATUREBOX_CUSTOM_FIELDS' => "Vlastné polia",
 ];

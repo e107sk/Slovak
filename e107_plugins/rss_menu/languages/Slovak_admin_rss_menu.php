@@ -43,7 +43,7 @@ return [
     'RSS_LAN_ADMINMENU_1' => "Možnosti RSS",
     'RSS_LAN_ADMINMENU_2' => "Výpis",
     'RSS_LAN_ADMINMENU_4' => "Importovať",
-    'RSS_LAN_ERROR_1' => "Toto nie je platný informačný kanál.[br][br][Späť na zoznam informačných kanálov]",
+    'RSS_LAN_ERROR_1' => "Toto nie je platný informačný kanál. [Späť na zoznam informačných kanálov]",
     'RSS_LAN_ERROR_2' => "Váš e107_config.php súbor alebo vaše jazykové súbory obsahujú medzery alebo ï»¿﻿ znaky pred <? znakmi. Musíte to odstrániť s textovým editorom bez utf8, ak si želáte mať platnú RSS dodávku.",
     'RSS_LAN_ERROR_3' => "Zatiaľ nie sú žiadne informačné kanále. [br]Použite možnosť importovania RSS kanálov alebo vytvorte RSS kanál manuálne.",
     'RSS_LAN_ERROR_4' => "Nie sú dostupné žiadne informačné kanále",

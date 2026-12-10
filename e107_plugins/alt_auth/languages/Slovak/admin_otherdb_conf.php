@@ -38,5 +38,7 @@ return [
     'OTHERDB_LAN_13' => "(Nechajte prázdne, ak sa nepoužíva)",
     'OTHERDB_LAN_14' => "Pole Emailová adresa:",
     'OTHERDB_LAN_15' => "MySQL - všeobecná databáza",
+    'SHOW_COPY_HELP' => true,
+    'SHOW_CONVERSION_HELP' => true,
     'LAN_AUTHENTICATE_HELP' => "Táto metóda overenia sa používa na overenie voči inej ako e107 databáze. Heslo musí byť uložené v niektorom z podporovaných formátov.",
 ];

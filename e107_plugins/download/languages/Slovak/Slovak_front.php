@@ -33,7 +33,7 @@ return [
     'LAN_dl_45' => "Ohlásiť nefunkčné sťahovanie",
     'LAN_dl_46' => "Stiahnuť súbor",
     'LAN_dl_47' => "Správa bola nahlásená",
-    'LAN_dl_48' => "Nefunkčný súbor bol nahlásený administrátorom.<br />Ďakujeme.",
+    'LAN_dl_48' => "Nefunkčný súbor bol nahlásený administrátorom. Ďakujeme.",
     'LAN_dl_49' => "Vrátiť sa na sťahovanie",
     'LAN_dl_53' => "Zobraziť súbor na stiahnutie",
     'LAN_dl_54' => "Administrátor bude upovedomený o tomto sťahovaní, ak to považujete za nutné, zanechajte správu.",

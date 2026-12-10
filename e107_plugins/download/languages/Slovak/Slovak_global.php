@@ -21,4 +21,5 @@ return [
     'LAN_DL_NT_03' => "Informoval o tom [x] s nasledujúcou poznámkou:",
     'LAN_DL_NT_04' => "Kliknutím na [tu] si môžete pozrieť hlásenia o nefunkčnom sťahovaní.",
     'LAN_DL_LATEST_01' => "Nahlásené nefunkčné stiahnutia",
+    'LAN_PLUGIN_DOWNLOAD_PERMISSION' => "Súbory na stiahnutie a ich kategórie, zrkadlové servery, limity, nastavenia a hlásenia o nefunkčných stiahnutiach",
 ];
