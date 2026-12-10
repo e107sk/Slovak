@@ -125,4 +125,8 @@ Po kliknutí na tlačidlo nižšie tiež zmažte zo servera súbor install.php."
     'LANINS_148' => "Údaje na pripojenie k MySQL nesmú obsahovať apostrofy (') ani bodkočiarky (;).",
     'LANINS_149' => "Prefix tabuliek môže obsahovať iba písmená, číslice a podčiarkovníky (_).",
     'LANINS_150' => "Verzia MySQL nainštalovaná na vašom serveri nespĺňa minimálnu požiadavku [x]. Aktualizujte prosím MySQL alebo kontaktujte svojho poskytovateľa hostingu.",
+    'LANINS_151' => "Bezpečný generátor náhodných čísel",
+    'LANINS_PRIVACY_DISCLOSURE' => "Po nainštalovaní môže e107 kontaktovať e107.org a stránky na sťahovanie projektu e107 napríklad kvôli kontrole aktualizácií, novinkám v administrácii a katalógu pluginov a tém; tento inštalátor nekontaktuje ani jedno. Každá požiadavka umožní serveru vidieť IP adresu, z ktorej sa tento web pripája, ako pri každej požiadavke, a žiadna neodosiela názov ani webovú adresu tohto webu. Tu zvolenú úroveň je možné neskôr zmeniť v Admin -> Nastavenia -> Súkromie.",
+    'LANINS_PRIVACY_TIER_FUNCTIONAL_HELP' => "e107 kontaktuje e107.org a stránky na sťahovanie projektu e107, keď administrátor požiada o niečo, čo ich potrebuje, a automaticky napríklad kvôli kontrole aktualizácií a novinkám v administrácii. Každú z týchto možností je po inštalácii webu možné vypnúť samostatne; kde, ukazuje Admin -> Nastavenia -> Súkromie.",
+    'LANINS_PRIVACY_TIER_DARK_HELP' => "e107 nikdy nekontaktuje e107.org ani stránky na sťahovanie projektu e107, nech administrátor požiada o čokoľvek. Čo ich potrebuje, nefunguje, napríklad kontrola aktualizácií a vyhľadávanie pluginov, tém a jazykových balíčkov.",
 ];

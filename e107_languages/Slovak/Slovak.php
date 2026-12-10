@@ -105,6 +105,7 @@ return [
     "LAN_PREVIOUS" => "Späť",
     "LAN_LOGIN" => "Prihlásiť",
     "LAN_LOGOUT" => "Odhlásiť",
+    "LAN_LOGOUT_CONFIRM_QUESTION" => "Naozaj sa chcete odhlásiť?",
     "LAN_LOGOUT_REFUSED_TOKEN_MISSING" => "Neboli ste odhlásený, pretože odkaz neobsahoval bezpečnostný token. Použite odkaz na odhlásenie v menu tohto webu, nie záložku v prehliadači alebo odkaz z iného webu.",
     "LAN_VERIFY" => "Overiť",
     "LAN_SETTINGS" => "Nastavenia",
@@ -115,6 +116,7 @@ return [
     "LAN_FILE" => "Súbor",
     "LAN_YOUTUBE_VIDEO" => "Youtube video",
     "LAN_YOUTUBE_PLAYLIST" => "Playlist z YouTube",
+    "LAN_SANITISED" => "Vyčistené",
     "LAN_FILETYPES" => "Typy súborov",
     "LAN_FILE_NOT_FOUND" => "Súbor nenájdený",
     "LAN_FILES" => "Súbory",
@@ -150,5 +152,7 @@ return [
     "LAN_PLEASEWAIT" => "Čakajte",
     "LAN_CHOOSE_FILE" => "Vyberte súbor",
     "LAN_REQUIRED" => "Povinné",
+    "LAN_UNSUBSCRIBE_SIGN_IN" => "Tento odkaz na odhlásenie odberu už nie je možné použiť. Prihláste sa a spravujte svoje odbery vo [svojich nastaveniach].",
+    "LAN_LINK_SCRIPT_SCHEME_REFUSED" => "Adresu, ktorá začína na javascript:, vbscript: alebo data:, môžu uložiť iba členovia triedy, ktorá môže vkladať &lt;script&gt; a podobné tagy.",
     "LAN_DEVELOPERMODE_CHECK" => "[b]Vývojársky režim je v súčasnosti povolený. Tento režim používajte len pri vývoji![/b] [br]Pri používaní webovej stránky v ostrej prevádzke vypnite vývojársky režim. Keď je povolený režim pre vývojárov, môžu sa verejnosti zobraziť citlivé informácie!"
 ];
