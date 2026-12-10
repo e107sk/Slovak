@@ -1,7 +1,6 @@
 # Pravidlá pre preklad
 * e-mail so spojovníkom vo všetkých tvaroch: e-mail, e-mailu, v e-maile, e-maily, e-mailová adresa, na začiatku vety E-mail. Nikdy nie v kľúčoch (LAN_EMAIL), placeholderoch ({EMAIL}, [email]), HTML (type="email", mailto:), e-mailových adresách ani v anglickom texte odkazu.
-* užívateľ nie používateľ    viď: http://korpus.juls.savba.sk/attachments/publications/2005_Garabik_luser.pdf
-(ak sa myslí osoba sediaca za počítačom, používateľ sa môže použiť. Username, user groups - užívateľ.)
+* User (účet) = užívateľ. používateľ len tam, kde text jasne myslí osobu pri klávesnici, nie účet. Zámerná voľba, nenavrhovať zmenu. Username, user groups - užívateľ.    viď: http://korpus.juls.savba.sk/attachments/publications/2005_Garabik_luser.pdf
 * vyká sa, zabudnuté tykanie je omyl
 
 
@@ -15,6 +14,7 @@
 * Fórum = fórum
 * Homepage = úvodná strana
 * label = označenie
+* Member(s) = člen, členovia; members only = len pre členov. User (účet) zostáva užívateľ.
 * Media-Manager = Správca médií
 * Menu Manager = Správca menu
 * name = názov
@@ -26,6 +26,7 @@
 * Preferences (stránka v administrácii) = Predvoľby
 * Privacy tiers: functional = "Spojenia s e107.org povolené", dark = "Bez spojenia s e107.org"
 * Plugin = plugin
+* Disabled = zakázané; Bounced (e-mail) = nedoručiteľný
 * Plugin Manager = Správca pluginov
 * Settings = Nastavenia
 * sidebar = bočný panel

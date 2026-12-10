@@ -28,5 +28,5 @@ return [
     'WMLAN_07' => "Prepísať štandardný systém použitia kódu {WMESSAGE}:",
     'WMLAN_11' => "Uzavretá s Carousel",
     'WMLAN_12' => "Pomocník uvítacej správy",
-    'WMLAN_13' => "Táto stránka vám umožňuje nastaviť správu, ktorá se bude zobrazovať v hornej časti vašej úvodnej stránky počas aktivácie (alebo podľa nastavenia témy). Môžete nastaviť inú správu pre hostí, registrovaných/prihlásených užívateľov a administrátorov.",
+    'WMLAN_13' => "Táto stránka vám umožňuje nastaviť správu, ktorá se bude zobrazovať v hornej časti vašej úvodnej stránky počas aktivácie (alebo podľa nastavenia témy). Môžete nastaviť inú správu pre hostí, registrovaných/prihlásených členov a administrátorov.",
 ];

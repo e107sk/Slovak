@@ -25,7 +25,7 @@ return [
     'LANA_FAQ_PREF_1' => "Povoliť odosielanie FAQ od:",
     'LANA_FAQ_PREF_2' => "'Položte otázku' je obmedzená na",
     'LANA_FAQ_PREF_3' => "Použiť Klasik Layout",
-    'LANA_FAQ_PREF_4' => "Limit otázok na používateľa",
+    'LANA_FAQ_PREF_4' => "Limit otázok na užívateľa",
     'LANA_FAQ_PREF_5' => "Limit znakov otázky",
     'LANA_FAQ_PREF_6' => "Položiť otázku môžu",
     'LANA_FAQ_PREF_7' => "Potvrdenie o prijatí otázky",

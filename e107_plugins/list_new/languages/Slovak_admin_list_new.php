@@ -33,7 +33,7 @@ return [
     'LIST_ADMIN_5' => "menu",
     'LIST_ADMIN_6' => "stránka",
     'LIST_ADMIN_7' => "umožnené",
-    'LIST_ADMIN_8' => "zablokované",
+    'LIST_ADMIN_8' => "zakázané",
     'LIST_ADMIN_9' => "otvorené",
     'LIST_ADMIN_10' => "Zatvorené",
     'LIST_ADMIN_11' => "Aktualizovať",

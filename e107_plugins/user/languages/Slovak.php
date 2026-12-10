@@ -23,7 +23,7 @@ return [
     'LAN_UMENU_THEME_4' => "Vyberte témy, ktoré môžu užívatelia používať",
     'LAN_UMENU_THEME_5' => "Aktualizovať",
     'LAN_UMENU_THEME_6' => "Témy, ktoré si môžu užívatelia zvoliť",
-    'LAN_UMENU_THEME_7' => "Skupina používateľov, ktorá môže zvoliť vlastnú tému webu",
+    'LAN_UMENU_THEME_7' => "Skupina užívateľov, ktorá môže zvoliť vlastnú tému webu",
     'LAN_UMENU_THEME_8' => "Povolené témy:",
     'LAN_UMENU_THEME_9' => "Trieda, ktorá môže vyberať témy:",
 ];

@@ -16,7 +16,7 @@ return [
     'UC_LAN_0' => "Každý (verejná)",
     'UC_LAN_1' => "Hostí",
     'UC_LAN_2' => "Nikto (neaktívna)",
-    'UC_LAN_3' => "Členov",
+    'UC_LAN_3' => "Členovia",
     'UC_LAN_4' => "Len pre čítanie",
     'UC_LAN_5' => "Administrátori",
     'UC_LAN_6' => "Hlavný administrátor",

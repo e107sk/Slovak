@@ -60,7 +60,7 @@ return [
     'LAN_FORUM_0028' => "z týchto príspevkov.", // LAN_197",
     'LAN_FORUM_0029' => "Všetky nové príspevky máte prečítané.", // LAN_198",
     'LAN_FORUM_0030' => "Zoznam sledovaných tém", // LAN_393",
-    'LAN_FORUM_0031' => "Používatelia tohto fóra odoslali celkovo [x] príspevkov.", // LAN_192 and LAN_404",
+    'LAN_FORUM_0031' => "Užívatelia tohto fóra odoslali celkovo [x] príspevkov.", // LAN_192 and LAN_404",
     'LAN_FORUM_0032' => "téma", // LAN_411",
     'LAN_FORUM_0033' => "tém", // LAN_413",
     'LAN_FORUM_0034' => "odpoveď", // LAN_412",
@@ -84,7 +84,7 @@ return [
     'LAN_FORUM_0050' => "Na tieto fóra môžu prispievať aj neregistrovaní návštevníci, ale vaša IP adresa bude zaznamenaná, ak napíšete príspevok.<br />Pre prístup ku všetkým funkciám fóra sa prosím", // LAN_44 // FIXME <br />",
     'LAN_FORUM_0051' => "zaregistrujte", // LAN_437",
     'LAN_FORUM_0052' => "a prihláste.", // LAN_438",
-    'LAN_FORUM_0053' => "Na tieto fóra môžu prispievať len registrovaní užívatelia, prosím kliknite", // LAN_45",
+    'LAN_FORUM_0053' => "Na tieto fóra môžu prispievať len registrovaní a prihlásení členovia, prosím kliknite", // LAN_45",
     'LAN_FORUM_0054' => "tu", // LAN_438",
     'LAN_FORUM_0055' => "pre prechod na stránku registrácie.", // LAN_440",
 

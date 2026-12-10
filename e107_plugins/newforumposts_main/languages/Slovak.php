@@ -36,7 +36,7 @@ return [
     'NFPM_L13' => "Nastavenia nových príspevkov vo fóre boli aktualizované.",
     'NFPM_L14' => "Zobraziť posledné príspevky vo fóre?",
     'NFPM_L15' => "Predvolene sa zobrazujú najnovšie témy.",
-    'NFPM_L16' => "[používateľ zmazaný]",
+    'NFPM_L16' => "[užívateľ zmazaný]",
     'NFPM_L17' => "Nové príspevky v obľúbenom vlákne",
     'NFPM_L18' => "Nové príspevky",
     'NFPM_L19' => "Žiadne nové príspevky v obľúbenom vlákne",

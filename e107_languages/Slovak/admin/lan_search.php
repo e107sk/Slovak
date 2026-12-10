@@ -15,7 +15,7 @@
 return [
     'SEALAN_1' => "Konfigurácia hľadania",
     'SEALAN_3' => "Metóda triedenia hľadaní:",
-    'SEALAN_7' => "Registrovaní užívatelia",
+    'SEALAN_7' => "Registrovaní členovia",
     'SEALAN_10' => "Zobraziť dôležitosť výsledkov:",
     'SEALAN_11' => "Povoliť užívateľom výber lokácií hľadania:",
     'SEALAN_12' => "Obmedziť čas medzi hľadaniami (max 5 minút):",
