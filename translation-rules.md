@@ -6,6 +6,7 @@
 
 
 * Admin History = História zmien
+* Ban, banned = zablokovať, zablokovaný, zablokovanie; ban list = zoznam blokovaných; unban = odblokovať. Nie zákaz, vyhostenie, ban. „zakázať/zakázaný“ len pre Disable.
 * carousel = rotátor
 * core = jadro
 * cron = cron
