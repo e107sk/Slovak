@@ -33,10 +33,6 @@ Scope: 199 upstream files (`e107_tests/` excluded); 29 of them are `admin/help/*
 - `e107_languages/Slovak/Slovak.xml`
 - `e107_plugins/clock_menu/languages/Slovak_front.php`
 - `e107_plugins/clock_menu/languages/admin/Slovak.php`
-- `e107_plugins/download/languages/Slovak_admin.php`
-- `e107_plugins/download/languages/Slovak_front.php`
-- `e107_plugins/download/languages/Slovak_global.php`
-- `e107_plugins/download/languages/Slovak_log.php`
 - `e107_plugins/linkwords/languages/English_admin.php`
 - `e107_plugins/linkwords/languages/English_global.php`
 - `e107_plugins/linkwords/languages/English_log.php`
@@ -55,7 +51,7 @@ Scope: 199 upstream files (`e107_tests/` excluded); 29 of them are `admin/help/*
 - `e107_plugins/trackback/languages/Slovak_admin_trackback.php`
 - `e107_plugins/trackback/languages/Slovak_global.php`
 
-Note: `download` has two copies. e107 2.4 upstream uses `download/languages/English/English_*.php`, so the mapped (and updated) copy is `download/languages/Slovak/Slovak_*.php`. The flat `download/languages/Slovak_*.php` files differ from it and are define-format leftovers.
+Note: the flat `download/languages/Slovak_*.php` copies (define format) were deleted in the follow-up commit, because upstream master has no flat `download/languages/English_*.php` files. The folder copy `download/languages/Slovak/` is the one e107 2.4 loads.
 
 ## Per file
 
@@ -173,10 +169,6 @@ Define format (`define(...)`), all without an upstream counterpart:
 
 - `e107_plugins/clock_menu/languages/Slovak_front.php`
 - `e107_plugins/clock_menu/languages/admin/Slovak.php`
-- `e107_plugins/download/languages/Slovak_admin.php`
-- `e107_plugins/download/languages/Slovak_front.php`
-- `e107_plugins/download/languages/Slovak_global.php`
-- `e107_plugins/download/languages/Slovak_log.php`
 - `e107_plugins/linkwords/languages/English_admin.php`
 - `e107_plugins/linkwords/languages/English_global.php`
 - `e107_plugins/linkwords/languages/English_log.php`
@@ -223,20 +215,55 @@ No active entries (everything commented out or empty), same as the upstream Engl
 
 ## Checks
 
-- `php -l`: no syntax errors in all 48 changed/added files.
-- Array check: all 48 files return an array when included in an isolated PHP process.
-- Re-run comparison after the sync: 0 missing keys, 0 placeholder mismatches.
-- `git status` on `sync-upstream-2026-12-10`: clean after 3 commits.
+- `php -l`: no syntax errors in all 48 files changed/added by the sync commits, and in all 8 files changed by the follow-up commit.
+- Array check: all of these files return an array when included in an isolated PHP process.
+- Re-run comparison after both commits: 0 missing keys, 0 placeholder mismatches.
+- `git status` on `sync-upstream-2026-12-10`: clean after 4 commits (3 sync + `translations: terminology fixes`).
 - Push: `sync-upstream-2026-12-10` pushed to `origin` (`e107sk/Slovak`); `master` untouched, no merge, no PR.
+## Follow-up: terminology fixes (commit `translations: terminology fixes`)
+
+All changed keys are in the review TSV with `change` = `terminology fix` or `backslash fix`.
+
+### Preferences -> "Predvoľby" (8 keys)
+
+Values whose English text names the admin Preferences page (`e107_admin/prefs.php`). "Settings" stays "Nastavenia".
+
+- `admin/lan_admin.php`: `LAN_PREFS` (menu label of prefs.php), `ADLAN_5` (menu description of prefs.php), `ADLAN_188`, `LAN_NO_SCRIPT_ACCESS_ASK`
+- `Slovak.php`: `CORE_LAN1`
+- `admin/lan_prefs.php`: `PRFLAN_53` (page caption in prefs.php)
+- `gsitemap/languages/Slovak_admin.php`: `GSLAN_52` (link to prefs)
+- `social/languages/Slovak/Slovak_front.php`: `LAN_SOCIAL_WARNING` ("admin-preferences")
+
+Not changed, because the English text means preference data or another page, not prefs.php: `DBLAN_19`/`DBLAN_20` (preferences editor in db.php), `LAN_UPDATE_20`/`22`, `LANG_LAN_13`, `LAN_AL_PREFS_01`/`02` (log of any core pref save), `LAN_MAILOUT_259`, `NWSLAN_90`, `NWSLAN_116`, `LAN_NEWS_114`, `EPL_ADLAN_5`/`8`/`29`/`129`, `PRFLAN_106`, `TPVLAN_89`, `LANINS_117`, `LAN_AL_NEWS_06`, `LAN_AL_LISTNEW_01`, `LAN_PLUGIN_NEWSFEEDS_DESCRIPTION`, `ADLAN_PM_80`/`87`, `LAN_SOCIAL_100`/`200`, `ADMSLAN_PERMISSION_PREFERENCES` ("Every site setting").
+
+### Admin History -> "História zmien" (3 keys)
+
+Code: `e_admin_controller_ui::archiveBeforeChange()` / `backupToHistory()` (`e107_handlers/admin_ui.php`) write the stored values of a record to the `admin_history` table before an admin-UI update, restore or delete; `e107_admin/history.php` (main admin only) lists these rows and can restore a record. It is the history of record changes, not of visited admin pages. Dutch master: "beheergeschiedenis (Admin History)" / "beheerdersgeschiedenis"; help text "wijzigingsgeschiedenis". The Slovak help text already says "históriu zmien".
+
+Keys: `LAN_UI_CHANGE_REFUSED_NO_ARCHIVE`, `LAN_UI_HISTORY_UTF8_SUBSTITUTED`, `LAN_UI_DELETE_REFUSED_NO_ARCHIVE`.
+
+### Privacy tiers (4 keys)
+
+Code: `e107\Outbound\Tier` (`e107_handlers/Outbound/Tier.php`). `permitsContact()` is false only for `dark`; `Gate::permits()` blocks every request to e107.org and the e107 download sites then. `functional` allows requests an administrator asks for, plus automatic ones whose switch is on (`Gate::permitsUnprompted()`). `survey` is accepted as a stored value and behaves like functional, but it is not offered (`Tier::OFFERED` = functional, dark) and has no LAN, so there is nothing to translate. Dutch master: "Functioneel", "Dark", "Uit: Dark niveau"; Dutch V-2.3.13 has no privacy strings.
+
+- `LAN_PRIVACY_TIER_FUNCTIONAL`: "Spojenia s e107.org povolené"
+- `LAN_PRIVACY_TIER_DARK`: "Bez spojenia s e107.org"
+- `LAN_PRIVACY_STATE_DARK`: "Vypnuté: úroveň bez spojenia s e107.org"
+- `ADLAN_PRIVACY_TIER_DARK_NO_CONTACT`: now names the tier as „Bez spojenia s e107.org“
+
+### download
+
+Upstream master has only `e107_plugins/download/languages/English/`. The flat `e107_plugins/download/languages/Slovak_{admin,front,global,log}.php` were deleted.
+
+### LAN_ALT_CONVERSION_HELP
+
+Stray backslashes removed: `\'bez zmeny\ ` -> `'bez zmeny',` (closing quote added) and `\'TRUE\' a \'FALSE\'` -> `'TRUE' a 'FALSE'`.
+
 ## Open points for review
 
-- `LAN_PREFS` is already "Nastavenia" in `master` (same as `LAN_SETTINGS`). Not changed (existing translation). In new strings, the menu path "Admin -> Preferences" is written as "Admin -> Predvoľby" and "Admin -> Settings" as "Admin -> Nastavenia".
-- "Admin History" is translated as "História administrácie" (no existing term in the pack).
-- Privacy tiers: Functional = "Funkčná", Dark = "Tmavá"; the Privacy page = "Súkromie".
 - "Multi-Site" kept in English (`ADLAN_SITE_FOLDER_NOTICE_LINK`, `DBLAN_MULTISITE`).
-- User class = "užívateľská trieda" (12 uses in the pack vs 3 for "skupina").
-- Folder = "adresár" (per `translation-rules.md`).
-- `IMALAN_145`, `IMALAN_147`: the placeholder fix removed `<h4>`; the values stay untranslated (English text) and are in the untranslated TSV.
-- `LAN_FORUM_0043`–`0048`: the placeholder fix removed `<b>` around "Môžete"/"Nemôžete". The existing source comment asks whether the bold is wanted ("FIXME").
-- `LAN_ALT_CONVERSION_HELP` still contains `\'bez zmeny\ ` (stray backslashes, missing closing quote). Not a placeholder issue, so not changed.
+- User class = "užívateľská trieda" (12 uses in the pack vs 3 for "skupina"). Folder = "adresár" (per `translation-rules.md`).
+- `IMALAN_145`, `IMALAN_147`: the placeholder fix removed `<h4>`; the values stay untranslated and are in the untranslated TSV.
+- `LAN_FORUM_0043`–`0048`: `<b>` removed; Slovak follows the current English (confirmed).
+- `ADLAN_188` still contains the English "Date Display Options" (untouched apart from "Predvoľby").
 - New file `admin/lan_privacy.php` uses the header of the other pack files (author line "Jimako" kept from that template).
