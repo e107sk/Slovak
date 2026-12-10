@@ -4,21 +4,15 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
-|            
-|        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        Last Modified: 2015/12/09 18:33:04
+|
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-
-return [
-    'UDALAN_1' => "Chyba - zapakujte odoslanie.",
-    'UDALAN_2' => "Nastavenie administrácie aktualizované",
-    'UDALAN_3' => "Nastavenie aktualizované pre",
-    'UDALAN_4' => "Meno",
-    'UDALAN_6' => "Heslo znovu",
-    'UDALAN_7' => "Zmeniť heslo",
-    'UDALAN_8' => "Aktualizovať heslo pre",
-];
+define("UDALAN_1", "Chyba - zapakujte odoslanie.");
+define("UDALAN_2", "Nastavenie administrácie aktualizované");
+define("UDALAN_3", "Nastavenie aktualizované pre");
+define("UDALAN_4", "Meno");
+define("UDALAN_6", "Heslo znovu");
+define("UDALAN_7", "Zmeniť heslo");
+define("UDALAN_8", "Aktualizovať heslo pre");

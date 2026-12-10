@@ -1,21 +1,7 @@
 <?php
-/*
- * Copyright e107 Inc e107.org, Licensed under GNU GPL (http://www.gnu.org/licenses/gpl.txt)
- * $Id$
- *
- * Search Admin Help
- * 
-*/
+$text = "If your MySql server version supports it you can switch to the MySql sort method which is faster than the PHP sort method.<br /><br />
 
-if (!defined('e107_INIT')) { exit; }
-
-$caption = "Search Help";
-$text = "
-	If your MySQL server version supports it you can switch 
-	to the MySQL sort method which is faster than the PHP sort method. See preferences.
-<br /><br />
-	If your site includes Ideographic languages such as Chinese and Japanese you must 
-	use the PHP sort method and switch whole word matching off.
-
-";
-$ns->tablerender($caption, $text);
+<b>Chars</b> This is the number of text characters that will be displayed in the search result summary.<br /><br />
+<b>Results</b> This is the number of results that will show per page.";
+$ns -> tablerender("Search Help", $text);
+?>

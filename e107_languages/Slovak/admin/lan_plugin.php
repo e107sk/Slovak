@@ -4,277 +4,268 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
+|        Last Modified: 2023/12/05 10:24:52 
 |            
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        $Revision: 2.3.3 $
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-// TODO LAN CLEANUP
-
-
-return [
-    'EPL_ADLAN_0' => "Inštalovať",
-    'EPL_ADLAN_1' => "Odinštalovať",
-    'EPL_ADLAN_2' => "Ste si istý, že chcete odinštalovať tento plugin?",
-    'EPL_ADLAN_3' => "Potvrdiť odinštalaáciu",
-    'EPL_ADLAN_4' => "Odinštalácia zrušená.",
-    'EPL_ADLAN_5' => "Inštalácia vytvorí nové položky v hlavnom nastavení",
-    'EPL_ADLAN_6' => "... kliknite sem pre pokračovanie v inštalácií",
-    'EPL_ADLAN_7' => "Tabuľky databázy úspešne upgradované.",
-    'EPL_ADLAN_8' => "Nastavenia konfigurácie úspešne uložené.",
-    'EPL_ADLAN_9' => "Chybný SQL príkaz. Presvedčte sa, že sú všetky zmeny v poriadku.",
-    'EPL_ADLAN_10' => "Meno",
-    'EPL_ADLAN_11' => "Verzia",
-    'EPL_ADLAN_13' => "Kompatibilita",
-    'EPL_ADLAN_14' => "Popis",
-    'EPL_ADLAN_15' => "Pre viac informácií čítajte README súbor",
-    'EPL_ADLAN_16' => "Informácie o pluginoch",
-    'EPL_ADLAN_17' => "Ďalšie info...",
-    'EPL_ADLAN_18' => "Nie je možné vytvoriť tabuľky pre tento plugin.",
-    'EPL_ADLAN_19' => "Tabuľky databázy úspešne vytvorené.",
-    'EPL_ADLAN_21' => "Plugin je v poriadku nainštalovaný.",
-    'EPL_ADLAN_22' => "Nainštalované",
-    'EPL_ADLAN_23' => "Nenainštalované",
-    'EPL_ADLAN_24' => "Dostupná aktualizácia",
-    'EPL_ADLAN_25' => "Nie je potrebná inštalácia",
-    'EPL_ADLAN_26' => "... kliknite sem pre pokračovanie v inštalácií",
-    'EPL_ADLAN_27' => "Nie je možné zmazanie",
-    'EPL_ADLAN_28' => "Tabuľky databázy úspešne zmazané",
-    'EPL_ADLAN_29' => "Nastavenia konfigurácie úspešne zmazané.",
-    'EPL_ADLAN_30' => "zmažte ho manuálne.",
-    'EPL_ADLAN_31' => "Zmažte teraz adresár",
-    'EPL_ADLAN_32' => "a všetky súbory, ktoré obsahuje, pre dokončenie odinštalácie.",
-    'EPL_ADLAN_33' => "Plugin nainštalovaný.",
-    'EPL_ADLAN_34' => "Plugin aktualizovaný.",
-    'EPL_ADLAN_35' => "Nastavenia syntaktického analyzátora pridané.",
-    'EPL_ADLAN_36' => "Chyba kódu analyzátora, nepovolené formátovanie.",
-    'EPL_ADLAN_37' => "Nahrať plugin (.zip format)",
-    'EPL_ADLAN_38' => "Nahrať plugin",
-    'EPL_ADLAN_39' => "Súbor nemôže byť uploadovaný do adresára \".e_PLUGIN.\" , pretože nemá dostatočné práva - prosím, zmeňte prístupové práva adresára na CHMOD 777 a uploadujte súbor znovu.",
-    'EPL_ADLAN_40' => "Správa administrátora",
-    'EPL_ADLAN_41' => "Tento súbor nie je korektný .zip alebo .tar archív",
-    'EPL_ADLAN_42' => "Chyba, nie je možné dekomprimovať archív",
-    'EPL_ADLAN_43' => "Váš plugin bol nahratý a pridaný do zoznamu nenainštalovaných pluginov.",
-    'EPL_ADLAN_44' => "Auto upload a dekompresia pluginov je vypnutá, pretože váš adresár pluginov nemá dostatočné prístupové práva - prosím, zmente prístupové práva adresára na CHMOD 777.",
-    'EPL_ADLAN_45' => "Vaša položka menu bola nahratá a rozbalená, aktivujete ju na <a href='\".e_ADMIN.\"menus.php'>stránke menu</a>.",
-    'EPL_ADLAN_46' => "chyba rozbaľovania PCLZIP:",
-    'EPL_ADLAN_47' => "chyba rozbaľovania PCLTAR:",
-    'EPL_ADLAN_48' => "kód:",
-    'EPL_ADLAN_49' => "Tabuľky neboli zmazané počas požadovanej odinštalácie",
-    'EPL_WEBSITE' => "Webstránka",
-    'EPL_NOINSTALL' => "Nie je potrebná inštalácia, stačí aktivácia v zozname pluginov. Pre odinštaláciu zmažte adresár",
-    'EPL_DIRECTORY' => "adresár.",
-    'EPL_NOINSTALL_1' => "Inštalácia nie je potrebná, pre odstránenie zmažte",
-    'EPL_UPGRADE' => "Upgrade",
-    'EPL_ADLAN_50' => "Komentáre sú úspešne zmazané",
-    'EPL_ADLAN_53' => "Zložka nie je zapisovateľná",
-    'EPL_ADLAN_54' => "Vyberte možnosť, ktorú použiť pri odinštalovaní pluginu:",
-    'EPL_ADLAN_55' => "Odinštalovať plugin",
-    'EPL_ADLAN_57' => "Zmazať tabuľky pluginu",
-    'EPL_ADLAN_58' => "Ak tabuľky nebudú odstránené, plugin bude možné reinštalovať bez straty dát. Tvorba tabuliek počas reinštalácie zlyhá. Tabuľky bude nutné zmazať ručné, aby sa odstránili.",
-    'EPL_ADLAN_59' => "Zmaže plugin súbory",
-    'EPL_ADLAN_60' => "e107 sa pokúsi odstrániť všetky súbory daného pluginu.",
-    'EPL_ADLAN_62' => "Zrušiť odinštalovanie",
-    'EPL_ADLAN_63' => "Odinštalovanie:",
-    'EPL_ADLAN_64' => "adresár",
-    'EPL_ADLAN_70' => "Nenainštalovaný požadovaný plugin:",
-    'EPL_ADLAN_71' => "Vyžaduje sa novšia verzia pluginu:",
-    'EPL_ADLAN_72' => "Verzia:",
-    'EPL_ADLAN_73' => "Požadované rozšírenie PHP nie je načítané:",
-    'EPL_ADLAN_74' => "Vyžaduje sa novšia verzia PHP:",
-    'EPL_ADLAN_75' => "Vyžaduje sa novšia verzia MySQL:",
-    'EPL_ADLAN_76' => "Chyba v plugin.xml",
-    'EPL_ADLAN_77' => "Nemôžem nájsť plugin.xml",
-    'EPL_ADLAN_78' => "Zmazať užívateľské triedy vytvorené pluginom:",
-    'EPL_ADLAN_79' => "Zmažte ich iba vtedy, ak ste ich nepoužili na iné účely.",
-    'EPL_ADLAN_80' => "Zmazať rozšírené polia užívateľa vytvorené pluginom:",
-    'EPL_ADLAN_81' => "Xhtml",
-    'EPL_ADLAN_82' => "ikona",
-    'EPL_ADLAN_83' => "Poznámka",
-    'EPL_ADLAN_84' => "Nainštalovať vybrané",
-    'EPL_ADLAN_85' => "Odinštalovať vybrané",
-    'EPL_ADLAN_86' => "Všetky súbory odstránené z:",
-    'EPL_ADLAN_87' => "Nepodarilo sa odstrániť súbory",
-    'EPL_ADLAN_88' => "Vytvorené pre v2",
-    'EPL_ADLAN_89' => "Hľadať online",
-    'EPL_ADLAN_90' => "Na použitie tejto funkcie je momentálne potrebný cURL. Požiadajte svojho poskytovateľa hostingu o jeho zapnutie",
-    'EPL_ADLAN_91' => "Odporúčané",
-    'EPL_ADLAN_92' => "Kúpiť",
-    'EPL_ADLAN_93' => "Zadarmo",
-    'EPL_ADLAN_94' => "Pripája sa...",
-    'EPL_ADLAN_95' => "Nedá sa pokračovať",
-    'EPL_ADLAN_96' => "eg. http://website.com/some-plugin.zip",
-    'EPL_ADLAN_97' => "Pri rozbaľovaní .zip súboru do adresára pluginov nastal problém.",
-    'EPL_ADLAN_98' => "Neznámy súbor:",
-    'EPL_ADLAN_99' => "Chybové hlásenia nad týmto riadkom",
-    'EPL_ADLAN_100' => "kliknite sem a nejaké nainštalujte",
-    'EPL_ADLAN_101' => "Nie sú nainštalované žiadne pluginy - [x].",
-    'EPL_ADLAN_102' => "Tento sprievodca vytvorí administráciu pre váš plugin a vygeneruje meta súbor plugin.xml. Pred začatím:",
-    'EPL_ADLAN_103' => "Vytvorte nový zapisovateľný adresár v adresári [x], napr. [b]myplugin[/b]",
-    'EPL_ADLAN_105' => "Vytvorte svoju tabuľku pomocou phpMyAdmin v rovnakej databáze ako e107 a s rovnakým prefixom tabuliek, napr. [b]e107_myplugin[/b]",
-    'EPL_ADLAN_106' => "Na začiatok vyberte adresár svojho pluginu.",
-    'EPL_ADLAN_107' => "Vytvoriť administráciu a xml súbor pre:",
-    'EPL_ADLAN_108' => "Skontrolovať jazykové súbory:",
-    'EPL_ADLAN_109' => "Základné info.",
-    'EPL_ADLAN_112' => "Skontrolujte všetky polia a v prípade potreby ich upravte.",
-    'EPL_ADLAN_113' => "Pred kliknutím na 'Vygenerovať' skontrolujte VŠETKY karty.",
-    'EPL_ADLAN_114' => "Tvorca pluginov",
-    'EPL_ADLAN_115' => "Krok 2",
-    'EPL_ADLAN_116' => "Textové pole",
-    'EPL_ADLAN_117' => "Textové pole (číslo)",
-    'EPL_ADLAN_118' => "Text Box (number)",
-    'EPL_ADLAN_119' => "Textová oblasť",
-    'EPL_ADLAN_120' => "Oblasť formátovaného textu",
-    'EPL_ADLAN_121' => "Áno/Nie",
-    'EPL_ADLAN_122' => "Vlastná funkcia",
-    'EPL_ADLAN_123' => "Obrázok",
-    'EPL_ADLAN_124' => "Roletový výber",
-    'EPL_ADLAN_125' => "Rozbaľovací zoznam (užívateľské triedy)",
-    'EPL_ADLAN_126' => "DropDown (userclasses)",
-    'EPL_ADLAN_127' => "ikona",
-    'EPL_ADLAN_128' => "súbor",
-    'EPL_ADLAN_129' => "Názov nastavenia",
-    'EPL_ADLAN_130' => "Prednastavené hodnoty",
-    'EPL_ADLAN_131' => "Typ poľa...",
-    'EPL_ADLAN_132' => "[x] bol vygenerovaný",
-    'EPL_ADLAN_133' => "[x] chýba!",
-    'EPL_ADLAN_134' => "Vytvorte prosím v adresári pluginu súbor [b][x][/b] s nasledujúcim obsahom: [y]",
-    'EPL_ADLAN_135' => "Názov vášho pluginu. (Musí byť napísaný po anglicky)",
-    'EPL_ADLAN_136' => "Ak máte jazykový súbor, zadajte hodnotu LAN_XXX pre názov pluginu",
-    'EPL_ADLAN_137' => "Dátum vytvorenia vášho pluginu",
-    'EPL_ADLAN_138' => "The version of your plugin. Format: x.x",
-    'EPL_ADLAN_139' => "Kompatibilný s touto verziou e107",
-    'EPL_ADLAN_140' => "Meno autora",
-    'EPL_ADLAN_141' => "URL adresa webu autora",
-    'EPL_ADLAN_142' => "Krátky jednoriadkový popis pluginu",
-    'EPL_ADLAN_143' => "(Musí byť napísaný po anglicky)",
-    'EPL_ADLAN_144' => "Kľúčové slovo/štítok pre tento plugin",
-    'EPL_ADLAN_145' => "Úplný popis pluginu",
-    'EPL_ADLAN_146' => "Do akej kategórie tento plugin patrí?",
-    'EPL_ADLAN_147' => "Nastavenia",
-    'EPL_ADLAN_148' => "Užívatelia",
-    'EPL_ADLAN_149' => "Článok",
-    'EPL_ADLAN_150' => "Nástroje",
-    'EPL_ADLAN_151' => "spravovať",
-    'EPL_ADLAN_152' => "Ostatné",
-    'EPL_ADLAN_153' => "menu",
-    'EPL_ADLAN_154' => "O",
-    'EPL_ADLAN_155' => "Uložené:",
-    'EPL_ADLAN_156' => "Nepodarilo sa uložiť:",
-    'EPL_ADLAN_157' => "Hlavná oblasť",
-    'EPL_ADLAN_158' => "Kategórie",
-    'EPL_ADLAN_159' => "Iné 1",
-    'EPL_ADLAN_160' => "Iné 2",
-    'EPL_ADLAN_161' => "Iné 3",
-    'EPL_ADLAN_162' => "Iné 4",
-    'EPL_ADLAN_163' => "Vynechať túto tabuľku",
-    'EPL_ADLAN_164' => "Pole",
-    'EPL_ADLAN_165' => "Nadpis",
-    'EPL_ADLAN_166' => "Typ",
-    'EPL_ADLAN_167' => "Dáta",
-    'EPL_ADLAN_168' => "Šírka",
-    'EPL_ADLAN_169' => "Hromadné akcie",
-    'EPL_ADLAN_170' => "Filter",
-    'EPL_ADLAN_171' => "Inline",
-    'EPL_ADLAN_172' => "Overiť",
-    'EPL_ADLAN_173' => "Zobraziť",
-    'EPL_ADLAN_174' => "HelpTip",
-    'EPL_ADLAN_175' => "ReadParms",
-    'EPL_ADLAN_176' => "WriteParms",
-    'EPL_ADLAN_177' => "Pole je povinné",
-    'EPL_ADLAN_178' => "Predvolene zobrazené",
-    'EPL_ADLAN_179' => "Textové pole",
-    'EPL_ADLAN_180' => "Skryté",
-    'EPL_ADLAN_181' => "Áno/Nie",
-    'EPL_ADLAN_182' => "Textové pole (číslo)",
-    'EPL_ADLAN_183' => "Roletový výber",
-    'EPL_ADLAN_184' => "Rozbaľovací zoznam (užívateľské triedy)",
-    'EPL_ADLAN_186' => "Vlastná funkcia",
-    'EPL_ADLAN_187' => "Skryté",
-    'EPL_ADLAN_188' => "Užívateľ",
-    'EPL_ADLAN_189' => "Textové pole",
-    'EPL_ADLAN_190' => "Roletový výber",
-    'EPL_ADLAN_191' => "Vlastná funkcia",
-    'EPL_ADLAN_192' => "Skryté",
-    'EPL_ADLAN_193' => "Textové pole",
-    'EPL_ADLAN_194' => "Textové pole (url)",
-    'EPL_ADLAN_195' => "Textové pole (email)",
-    'EPL_ADLAN_196' => "Textové pole (ip)",
-    'EPL_ADLAN_197' => "Textové pole (číslo)",
-    'EPL_ADLAN_198' => "Textové pole (heslo)",
-    'EPL_ADLAN_199' => "Textové pole (kľúčové slová)",
-    'EPL_ADLAN_200' => "Roletový výber",
-    'EPL_ADLAN_201' => "Rozbaľovací zoznam (užívateľské triedy)",
-    'EPL_ADLAN_202' => "Rozbaľovací zoznam (jazyky)",
-    'EPL_ADLAN_203' => "ikona",
-    'EPL_ADLAN_204' => "Obrázok",
-    'EPL_ADLAN_205' => "súbor",
-    'EPL_ADLAN_206' => "Vlastná funkcia",
-    'EPL_ADLAN_207' => "Skryté",
-    'EPL_ADLAN_208' => "Textová oblasť",
-    'EPL_ADLAN_209' => "Oblasť formátovaného textu",
-    'EPL_ADLAN_210' => "Textové pole",
-    'EPL_ADLAN_211' => "Textové pole (kľúčové slová)",
-    'EPL_ADLAN_212' => "Vlastná funkcia",
-    'EPL_ADLAN_213' => "Obrázok (reťazec)",
-    'EPL_ADLAN_214' => "Obrázky (pole)",
-    'EPL_ADLAN_215' => "Skryté",
-    'EPL_ADLAN_216' => "kliknite sem",
-    'EPL_ADLAN_217' => "[x] a navštívte vygenerovanú administráciu",
-    'EPL_ADLAN_218' => "Nepodarilo sa zapísať do [x]",
-    'EPL_ADLAN_219' => "No Files have been created. Please Copy & Paste the code below into your files.",
-    'EPL_ADLAN_220' => "Nájsť pluginy",
-    'EPL_ADLAN_221' => "Kontrola jazykových súborov",
-    'EPL_ADLAN_222' => "Súbory pluginu",
-    'EPL_ADLAN_223' => "Použité",
-    'EPL_ADLAN_224' => "Nepoužité",
-    'EPL_ADLAN_225' => "Neisté",
-    'EPL_ADLAN_226' => "Kontrola jazykových súborov pluginu",
-    'EPL_ADLAN_227' => "Hľadať zmeny",
-    'EPL_ADLAN_228' => "Adresáre pluginov sa kontrolujú na zmeny každých [x] minút. Pre okamžitú kontrolu kliknite na tlačidlo nižšie.",
-    'EPL_ADLAN_229' => "Obnoviť",
-    'EPL_ADLAN_230' => "Sťahujem a inštalujem:",
-    'EPL_ADLAN_231' => "Odstrániť ikony zo Správcu médii",
-    'EPL_ADLAN_232' => "Vytvoriť súbory",
-    'EPL_ADLAN_233' => "Pridanie odkazu:",
-    'EPL_ADLAN_234' => "Vymazanie odkazu:",
-    'EPL_ADLAN_235' => "NIe je možné automatické stiahnutie.",
-    'EPL_ADLAN_236' => "Stiahnite manuálne",
-    'EPL_ADLAN_237' => "Stiahnuť",
-    'EPL_ADLAN_238' => "Inštalácia dokončená!",
-    'EPL_ADLAN_239' => "Pridávam tabuľku:",
-    'EPL_ADLAN_240' => "Odstraňujem tabuľku:",
-    'EPL_ADLAN_241' => "Pridávam Pref:",
-    'EPL_ADLAN_242' => "Odstraňujem Pref:",
-    'EPL_ADLAN_243' => "Aktualizujem Pref:",
-    'EPL_ADLAN_244' => "Only 3 Media Categories are permitted during install. One for images and one for files.",
-    'EPL_ADLAN_245' => "Pridávam Media Category: [x]",
-    'EPL_ADLAN_246' => "Mažem všetky Media Category, ktoré vlastní : [x]",
-    'EPL_ADLAN_247' => "Aktualizácie na nainštalovanie",
-    'EPL_ADLAN_249' => "Pridávam Extended Field:",
-    'EPL_ADLAN_250' => "Odstraňujem Extended Field:",
-    'EPL_ADLAN_251' => "Extended Field bezo zmeny:",
-    'EPL_ADLAN_252' => "Oprav.:",
-    'EPL_ADLAN_253' => "Kompletný",
-    'LAN_RELEASED' => "Vydaný",
-    'LAN_REPAIR_PLUGIN_SETTINGS' => "Opraviť nastavenia pluginu",
-    'LAN_SYNC_WITH_GIT_REPO' => "Sync s Git Repo",
-    'LAN_ADDONS' => "Rozšírenia",
-    'LAN_UPGRADE_SUCCESSFUL' => "Upgrade úspešný",
-    'LAN_INSTALL_SUCCESSFUL' => "Inštalácia úspešná",
-    'LAN_INSTALL_FAIL' => "Inštalácia zlyhala!",
-    'LAN_UNINSTALL_FAIL' => "Nepodarilo sa odinštalovať!",
-    'LAN_PLUGIN_IS_USED' => "[x] plugin používajú:",
-    'EPL_ADLAN_254' => "Skontroluje jazykové súbory pluginu, či neobsahujú chyby a bežné alebo duplicitné LAN definície.",
-    'EPL_ADLAN_255' => "Prepísať súbory",
-    'EPL_ADLAN_256' => "Preskočiť [x] (už existuje)",
-    'EPL_ADLAN_257' => "Len na čítanie",
-    'EPL_ADLAN_REFUSED_PULL_TOKEN_MISSING' => "Plugin nebol aktualizovaný zo svojho Git repozitára, pretože odkaz neobsahoval bezpečnostný token. Spustite aktualizáciu zo Správcu pluginov, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
-    'EPL_ADLAN_REFUSED_BUILD_TOKEN_MISSING' => "Súbor s definíciou tabuliek nebol zapísaný, pretože odkaz neobsahoval bezpečnostný token. Spustite tvorcu pluginov z menu Pluginy, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
-    'EPL_ADLAN_DELETE_FILES_REFUSED_NO_FOLDER' => "Nič nebolo zmazané, pretože adresár pluginu sa nenašiel.",
-    'EPL_ADLAN_DELETE_FILES_REFUSED_INSTALLED' => "Nič nebolo zmazané, pretože plugin je nainštalovaný. Najprv ho odinštalujte; obrazovka odinštalovania môže zmazať aj jeho súbory.",
-    'EPL_ADLAN_DELETE_FILES_PARTLY_LEFT' => "Niektoré súbory v [x] sa nepodarilo zmazať. Skontrolujte oprávnenia tohto adresára a toho, čo v ňom zostalo.",
-];
+define("EPL_ADLAN_0", "Inštalovať");
+define("EPL_ADLAN_1", "Odinštalovať");
+define("EPL_ADLAN_2", "Ste si istý, že chcete odinštalovať tento plugin?");
+define("EPL_ADLAN_3", "Potvrdiť odinštalaáciu");
+define("EPL_ADLAN_4", "Odinštalácia zrušená.");
+define("EPL_ADLAN_5", "Inštalácia vytvorí nové položky v hlavnom nastavení");
+define("EPL_ADLAN_6", "... kliknite sem pre pokračovanie v inštalácií");
+define("EPL_ADLAN_7", "Tabuľky databázy úspešne upgradované.");
+define("EPL_ADLAN_8", "Nastavenia konfigurácie úspešne uložené.");
+define("EPL_ADLAN_9", "Chybný SQL príkaz. Presvedčte sa, že sú všetky zmeny v poriadku.");
+define("EPL_ADLAN_10", "Meno");
+define("EPL_ADLAN_11", "Verzia");
+define("EPL_ADLAN_13", "Kompatibilita");
+define("EPL_ADLAN_14", "Popis");
+define("EPL_ADLAN_15", "Pre viac informácií čítajte README súbor");
+define("EPL_ADLAN_16", "Informácie o pluginoch");
+define("EPL_ADLAN_17", "Ďalšie info...");
+define("EPL_ADLAN_18", "Nie je možné vytvoriť tabuľky pre tento plugin.");
+define("EPL_ADLAN_19", "Tabuľky databázy úspešne vytvorené.");
+define("EPL_ADLAN_21", "Plugin je v poriadku nainštalovaný.");
+define("EPL_ADLAN_22", "Nainštalované");
+define("EPL_ADLAN_23", "Nenainštalované");
+define("EPL_ADLAN_24", "Dostupná aktualizácia");
+define("EPL_ADLAN_25", "Nie je potrebná inštalácia");
+define("EPL_ADLAN_26", "... kliknite sem pre pokračovanie v inštalácií");
+define("EPL_ADLAN_27", "Nie je možné zmazanie");
+define("EPL_ADLAN_28", "Tabuľky databázy úspešne zmazané");
+define("EPL_ADLAN_29", "Nastavenia konfigurácie úspešne zmazané.");
+define("EPL_ADLAN_30", "zmažte ho manuálne.");
+define("EPL_ADLAN_31", "Zmažte teraz adresár");
+define("EPL_ADLAN_32", "a všetky súbory, ktoré obsahuje, pre dokončenie odinštalácie.");
+define("EPL_ADLAN_33", "Plugin nainštalovaný.");
+define("EPL_ADLAN_34", "Plugin aktualizovaný.");
+define("EPL_ADLAN_35", "Nastavenia syntaktického analyzátora pridané.");
+define("EPL_ADLAN_36", "Chyba kódu analyzátora, nepovolené formátovanie.");
+define("EPL_ADLAN_37", "Nahrať plugin (.zip format)");
+define("EPL_ADLAN_38", "Nahrať plugin");
+define("EPL_ADLAN_39", "Súbor sa nepodarilo nahrať, pretože adresár ".e_PLUGIN." nemá správne oprávnenia - zmeňte prosím oprávnenia na zápis a nahrajte súbor znova.");
+define("EPL_ADLAN_40", "Správa administrátora");
+define("EPL_ADLAN_41", "Tento súbor nie je korektný .zip alebo .tar archív");
+define("EPL_ADLAN_42", "Chyba, nie je možné dekomprimovať archív");
+define("EPL_ADLAN_43", "Váš plugin bol nahratý a pridaný do zoznamu nenainštalovaných pluginov.");
+define("EPL_ADLAN_44", "Automatické nahratie a rozbalenie pluginov je vypnuté, pretože nahrávanie do adresára pluginov momentálne nie je povolené - ak to chcete umožniť, zmeňte oprávnenia adresára ".e_PLUGIN." tak, aby povoľoval nahrávanie.");
+define("EPL_ADLAN_45", "Vaša položka menu bola nahratá a rozbalená, aktivujete ju na <a href='".e_ADMIN."menus.php'>stránke menu</a>.");
+define("EPL_ADLAN_46", "chyba rozbaľovania PCLZIP:");
+define("EPL_ADLAN_47", "chyba rozbaľovania PCLTAR:");
+define("EPL_ADLAN_48", "kód:");
+define("EPL_ADLAN_49", "Tabuľky neboli zmazané počas požadovanej odinštalácie");
+define("EPL_WEBSITE", "Webstránka");
+define("EPL_NOINSTALL", "Nie je potrebná inštalácia, stačí aktivácia v zozname pluginov. Pre odinštaláciu zmažte adresár");
+define("EPL_DIRECTORY", "adresár.");
+define("EPL_NOINSTALL_1", "Inštalácia nie je potrebná, pre odstránenie zmažte");
+define("EPL_UPGRADE", "Upgrade");
+define("EPL_ADLAN_50", "Komentáre sú úspešne zmazané");
+define("EPL_ADLAN_53", "Zložka nie je zapisovateľná");
+define("EPL_ADLAN_54", "Vyberte možnosť, ktorú použiť pri odinštalovaní pluginu:");
+define("EPL_ADLAN_55", "Odinštalovať plugin");
+define("EPL_ADLAN_57", "Zmazať tabuľky pluginu");
+define("EPL_ADLAN_58", "Ak tabuľky nebudú odstránené, plugin bude možné reinštalovať bez straty dát. Tvorba tabuliek počas reinštalácie zlyhá. Tabuľky bude nutné zmazať ručné, aby sa odstránili.");
+define("EPL_ADLAN_59", "Zmaže plugin súbory");
+define("EPL_ADLAN_60", "e107 sa pokúsi odstrániť všetky súbory daného pluginu.");
+define("EPL_ADLAN_62", "Zrušiť odinštalovanie");
+define("EPL_ADLAN_63", "Odinštalovanie:");
+define("EPL_ADLAN_64", "adresár");
+define("EPL_ADLAN_70", "Nenainštalovaný požadovaný plugin:");
+define("EPL_ADLAN_71", "Vyžaduje sa novšia verzia pluginu:");
+define("EPL_ADLAN_72", "Verzia:");
+define("EPL_ADLAN_73", "Požadované rozšírenie PHP nie je načítané:");
+define("EPL_ADLAN_74", "Vyžaduje sa novšia verzia PHP:");
+define("EPL_ADLAN_75", "Vyžaduje sa novšia verzia MySQL:");
+define("EPL_ADLAN_76", "Chyba v plugin.xml");
+define("EPL_ADLAN_77", "Nemôžem nájsť plugin.xml");
+define("EPL_ADLAN_78", "Zmazať užívateľské triedy vytvorené pluginom:");
+define("EPL_ADLAN_79", "Zmažte ich iba vtedy, ak ste ich nepoužili na iné účely.");
+define("EPL_ADLAN_80", "Zmazať rozšírené polia užívateľa vytvorené pluginom:");
+define("EPL_ADLAN_81", "Xhtml");
+define("EPL_ADLAN_82", "ikona");
+define("EPL_ADLAN_83", "Poznámka");
+define("EPL_ADLAN_84", "Nainštalovať vybrané");
+define("EPL_ADLAN_85", "Odinštalovať vybrané");
+define("EPL_ADLAN_86", "Všetky súbory odstránené z:");
+define("EPL_ADLAN_87", "Nepodarilo sa odstrániť súbory");
+define("EPL_ADLAN_88", "Vytvorené pre v2");
+define("EPL_ADLAN_89", "Hľadať online");
+define("EPL_ADLAN_90", "Na použitie tejto funkcie je momentálne potrebný cURL. Požiadajte svojho poskytovateľa hostingu o jeho zapnutie");
+define("EPL_ADLAN_91", "Odporúčané");
+define("EPL_ADLAN_92", "Kúpiť");
+define("EPL_ADLAN_93", "Zadarmo");
+define("EPL_ADLAN_94", "Pripája sa...");
+define("EPL_ADLAN_95", "Nedá sa pokračovať");
+define("EPL_ADLAN_96", "eg. http://website.com/some-plugin.zip");
+define("EPL_ADLAN_97", "Pri rozbaľovaní .zip súboru do adresára pluginov nastal problém.");
+define("EPL_ADLAN_98", "Neznámy súbor:");
+define("EPL_ADLAN_99", "Chybové hlásenia nad týmto riadkom");
+define("EPL_ADLAN_100", "kliknite sem a nejaké nainštalujte");
+define("EPL_ADLAN_101", "Nie sú nainštalované žiadne pluginy - [x].");
+define("EPL_ADLAN_102", "Tento sprievodca vytvorí administráciu pre váš plugin a vygeneruje meta súbor plugin.xml. Pred začatím:");
+define("EPL_ADLAN_103", "Vytvorte nový zapisovateľný adresár v adresári [x], napr. [b]myplugin[/b]");
+define("EPL_ADLAN_105", "Vytvorte svoju tabuľku pomocou phpMyAdmin v rovnakej databáze ako e107 a s rovnakým prefixom tabuliek, napr. [b]e107_myplugin[/b]");
+define("EPL_ADLAN_106", "Na začiatok vyberte adresár svojho pluginu.");
+define("EPL_ADLAN_107", "Vytvoriť administráciu a xml súbor pre:");
+define("EPL_ADLAN_108", "Skontrolovať jazykové súbory:");
+define("EPL_ADLAN_109", "Základné info.");
+define("EPL_ADLAN_112", "Skontrolujte všetky polia a v prípade potreby ich upravte.");
+define("EPL_ADLAN_113", "Pred kliknutím na 'Vygenerovať' skontrolujte VŠETKY karty.");
+define("EPL_ADLAN_114", "Tvorca pluginov");
+define("EPL_ADLAN_115", "Krok 2");
+define("EPL_ADLAN_116", "Textové pole");
+define("EPL_ADLAN_117", "Textové pole (číslo)");
+define("EPL_ADLAN_118", "Text Box (number)");
+define("EPL_ADLAN_119", "Textová oblasť");
+define("EPL_ADLAN_120", "Oblasť formátovaného textu");
+define("EPL_ADLAN_121", "Áno/Nie");
+define("EPL_ADLAN_122", "Vlastná funkcia");
+define("EPL_ADLAN_123", "Obrázok");
+define("EPL_ADLAN_124", "Roletový výber");
+define("EPL_ADLAN_125", "Rozbaľovací zoznam (užívateľské triedy)");
+define("EPL_ADLAN_126", "DropDown (userclasses)");
+define("EPL_ADLAN_127", "ikona");
+define("EPL_ADLAN_128", "súbor");
+define("EPL_ADLAN_129", "Názov nastavenia");
+define("EPL_ADLAN_130", "Prednastavené hodnoty");
+define("EPL_ADLAN_131", "Typ poľa...");
+define("EPL_ADLAN_132", "[x] bol vygenerovaný");
+define("EPL_ADLAN_133", "[x] chýba!");
+define("EPL_ADLAN_134", "Vytvorte prosím v adresári pluginu súbor [b][x][/b] s nasledujúcim obsahom: [y]");
+define("EPL_ADLAN_135", "Názov vášho pluginu. (Musí byť napísaný po anglicky)");
+define("EPL_ADLAN_136", "Ak máte jazykový súbor, zadajte hodnotu LAN_XXX pre názov pluginu");
+define("EPL_ADLAN_137", "Dátum vytvorenia vášho pluginu");
+define("EPL_ADLAN_138", "The version of your plugin. Format: x.x");
+define("EPL_ADLAN_139", "Kompatibilný s touto verziou e107");
+define("EPL_ADLAN_140", "Meno autora");
+define("EPL_ADLAN_141", "URL adresa webu autora");
+define("EPL_ADLAN_142", "Krátky jednoriadkový popis pluginu");
+define("EPL_ADLAN_143", "(Musí byť napísaný po anglicky)");
+define("EPL_ADLAN_144", "Kľúčové slovo/štítok pre tento plugin");
+define("EPL_ADLAN_145", "Úplný popis pluginu");
+define("EPL_ADLAN_146", "Do akej kategórie tento plugin patrí?");
+define("EPL_ADLAN_147", "Nastavenia");
+define("EPL_ADLAN_148", "Užívatelia");
+define("EPL_ADLAN_149", "Článok");
+define("EPL_ADLAN_150", "Nástroje");
+define("EPL_ADLAN_151", "spravovať");
+define("EPL_ADLAN_152", "Ostatné");
+define("EPL_ADLAN_153", "menu");
+define("EPL_ADLAN_154", "O");
+define("EPL_ADLAN_155", "Uložené:");
+define("EPL_ADLAN_156", "Nepodarilo sa uložiť:");
+define("EPL_ADLAN_157", "Hlavná oblasť");
+define("EPL_ADLAN_158", "Kategórie");
+define("EPL_ADLAN_159", "Iné 1");
+define("EPL_ADLAN_160", "Iné 2");
+define("EPL_ADLAN_161", "Iné 3");
+define("EPL_ADLAN_162", "Iné 4");
+define("EPL_ADLAN_163", "Vynechať túto tabuľku");
+define("EPL_ADLAN_164", "Pole");
+define("EPL_ADLAN_165", "Nadpis");
+define("EPL_ADLAN_166", "Typ");
+define("EPL_ADLAN_167", "Dáta");
+define("EPL_ADLAN_168", "Šírka");
+define("EPL_ADLAN_169", "Hromadné akcie");
+define("EPL_ADLAN_170", "Filter");
+define("EPL_ADLAN_171", "Inline");
+define("EPL_ADLAN_172", "Overiť");
+define("EPL_ADLAN_173", "Zobraziť");
+define("EPL_ADLAN_174", "HelpTip");
+define("EPL_ADLAN_175", "ReadParms");
+define("EPL_ADLAN_176", "WriteParms");
+define("EPL_ADLAN_177", "Pole je povinné");
+define("EPL_ADLAN_178", "Predvolene zobrazené");
+define("EPL_ADLAN_179", "Textové pole");
+define("EPL_ADLAN_180", "Skryté");
+define("EPL_ADLAN_181", "Áno/Nie");
+define("EPL_ADLAN_182", "Textové pole (číslo)");
+define("EPL_ADLAN_183", "Roletový výber");
+define("EPL_ADLAN_184", "Rozbaľovací zoznam (užívateľské triedy)");
+define("EPL_ADLAN_186", "Vlastná funkcia");
+define("EPL_ADLAN_187", "Skryté");
+define("EPL_ADLAN_188", "Užívateľ");
+define("EPL_ADLAN_189", "Textové pole");
+define("EPL_ADLAN_190", "Roletový výber");
+define("EPL_ADLAN_191", "Vlastná funkcia");
+define("EPL_ADLAN_192", "Skryté");
+define("EPL_ADLAN_193", "Textové pole");
+define("EPL_ADLAN_194", "Textové pole (url)");
+define("EPL_ADLAN_195", "Textové pole (email)");
+define("EPL_ADLAN_196", "Textové pole (ip)");
+define("EPL_ADLAN_197", "Textové pole (číslo)");
+define("EPL_ADLAN_198", "Textové pole (heslo)");
+define("EPL_ADLAN_199", "Textové pole (kľúčové slová)");
+define("EPL_ADLAN_200", "Roletový výber");
+define("EPL_ADLAN_201", "Rozbaľovací zoznam (užívateľské triedy)");
+define("EPL_ADLAN_202", "Rozbaľovací zoznam (jazyky)");
+define("EPL_ADLAN_203", "ikona");
+define("EPL_ADLAN_204", "Obrázok");
+define("EPL_ADLAN_205", "súbor");
+define("EPL_ADLAN_206", "Vlastná funkcia");
+define("EPL_ADLAN_207", "Skryté");
+define("EPL_ADLAN_208", "Textová oblasť");
+define("EPL_ADLAN_209", "Oblasť formátovaného textu");
+define("EPL_ADLAN_210", "Textové pole");
+define("EPL_ADLAN_211", "Textové pole (kľúčové slová)");
+define("EPL_ADLAN_212", "Vlastná funkcia");
+define("EPL_ADLAN_213", "Obrázok (reťazec)");
+define("EPL_ADLAN_214", "Obrázky (pole)");
+define("EPL_ADLAN_215", "Skryté");
+define("EPL_ADLAN_216", "kliknite sem");
+define("EPL_ADLAN_217", "[x] a navštívte vygenerovanú administráciu");
+define("EPL_ADLAN_218", "Nepodarilo sa zapísať do [x]");
+define("EPL_ADLAN_219", "No Files have been created. Please Copy & Paste the code below into your files.");
+define("EPL_ADLAN_220", "Nájsť pluginy");
+define("EPL_ADLAN_221", "Kontrola jazykových súborov");
+define("EPL_ADLAN_222", "Súbory pluginu");
+define("EPL_ADLAN_223", "Použité");
+define("EPL_ADLAN_224", "Nepoužité");
+define("EPL_ADLAN_225", "Neisté");
+define("EPL_ADLAN_226", "Kontrola jazykových súborov pluginu");
+define("EPL_ADLAN_227", "Hľadať zmeny");
+define("EPL_ADLAN_228", "Adresáre pluginov sa kontrolujú na zmeny každých [x] minút. Pre okamžitú kontrolu kliknite na tlačidlo nižšie.");
+define("EPL_ADLAN_229", "Obnoviť");
+define("EPL_ADLAN_230", "Sťahujem a inštalujem:");
+define("EPL_ADLAN_231", "Odstrániť ikony zo Správcu médii");
+define("EPL_ADLAN_232", "Vytvoriť súbory");
+define("EPL_ADLAN_233", "Pridanie odkazu:");
+define("EPL_ADLAN_234", "Vymazanie odkazu:");
+define("EPL_ADLAN_235", "NIe je možné automatické stiahnutie.");
+define("EPL_ADLAN_236", "Stiahnite manuálne");
+define("EPL_ADLAN_237", "Stiahnuť");
+define("EPL_ADLAN_238", "Inštalácia dokončená!");
+define("EPL_ADLAN_239", "Pridávam tabuľku:");
+define("EPL_ADLAN_240", "Odstraňujem tabuľku:");
+define("EPL_ADLAN_241", "Pridávam Pref:");
+define("EPL_ADLAN_242", "Odstraňujem Pref:");
+define("EPL_ADLAN_243", "Aktualizujem Pref:");
+define("EPL_ADLAN_244", "Only 3 Media Categories are permitted during install. One for images and one for files.");
+define("EPL_ADLAN_245", "Pridávam Media Category: [x]");
+define("EPL_ADLAN_246", "Mažem všetky Media Category, ktoré vlastní : [x]");
+define("EPL_ADLAN_247", "Aktualizácie na nainštalovanie");
+define("EPL_ADLAN_249", "Pridávam Extended Field:");
+define("EPL_ADLAN_250", "Odstraňujem Extended Field:");
+define("EPL_ADLAN_251", "Extended Field bezo zmeny:");
+define("EPL_ADLAN_252", "Oprav.:");
+define("EPL_ADLAN_253", "Kompletný");
+define("LAN_RELEASED", "Vydaný");
+define("LAN_REPAIR_PLUGIN_SETTINGS", "Opraviť nastavenia pluginu");
+define("LAN_SYNC_WITH_GIT_REPO", "Sync s Git Repo");
+define("LAN_ADDONS", "Rozšírenia");
+define("LAN_UPGRADE_SUCCESSFUL", "Upgrade úspešný");
+define("LAN_INSTALL_SUCCESSFUL", "Inštalácia úspešná");
+define("LAN_INSTALL_FAIL", "Inštalácia zlyhala!");
+define("LAN_UNINSTALL_FAIL", "Nepodarilo sa odinštalovať!");
+define("LAN_PLUGIN_IS_USED", "[x] plugin používajú:");
+define("EPL_ADLAN_254", "Skontroluje jazykové súbory pluginu, či neobsahujú chyby a bežné alebo duplicitné LAN definície.");
+define("EPL_ADLAN_255", "Prepísať súbory");
+define("EPL_ADLAN_256", "Preskočiť [x] (už existuje)");
+define("EPL_ADLAN_257", "Len na čítanie");
+define("EPL_ADLAN_REFUSED_PULL_TOKEN_MISSING", "Plugin nebol aktualizovaný zo svojho Git repozitára, pretože odkaz neobsahoval bezpečnostný token. Spustite aktualizáciu zo Správcu pluginov, nie zo záložky v prehliadači alebo z odkazu na inom webe.");
+define("EPL_ADLAN_REFUSED_BUILD_TOKEN_MISSING", "Súbor s definíciou tabuliek nebol zapísaný, pretože odkaz neobsahoval bezpečnostný token. Spustite tvorcu pluginov z menu Pluginy, nie zo záložky v prehliadači alebo z odkazu na inom webe.");

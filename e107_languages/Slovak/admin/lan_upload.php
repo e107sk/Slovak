@@ -4,63 +4,51 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
-|            
-|        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        Last Modified: 2015/12/09 18:32:58
+|
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-
-return [
-    'UPLLAN_1' => "Upload odstránený zo zoznamu.",
-    'UPLLAN_2' => "Nastavenia uložené",
-    'UPLLAN_4' => "Nič sa nezmenilo - nič sa neaktualizovalo",
-    'UPLLAN_5' => "Odosielateľ",
-    'UPLLAN_7' => "Webstránka",
-    'UPLLAN_14' => "Ukážka",
-    'UPLLAN_16' => "kopírovať do noviniek",
-    'UPLLAN_17' => "odstrániť upload zo zoznamu",
-    'UPLLAN_18' => "Ukázať detaily",
-    'UPLLAN_19' => "Nie sú žiadne nemoderované verejné uploady",
-    'UPLLAN_20' => "Tu",
-    'UPLLAN_21' => "nemoderovaných uploadov",
-    'UPLLAN_24' => "Typ súboru",
-    'UPLLAN_25' => "Povoliť nahrávanie?",
-    'UPLLAN_26' => "Nie je možné verejné nahrávanie, pokiaľ je táto položka vypnutá.",
-    'UPLLAN_27' => "nemoderované verejné uploady",
-    'UPLLAN_33' => "Maximálna veľkosť súboru",
-    'UPLLAN_34' => "Absolútna maximálna veľkosť nahrávaného súboru v bajtoch. Ďalej ju obmedzujú nastavenia v php.ini a v filetypes.xml",
-    'UPLLAN_37' => "Povoliť pre",
-    'UPLLAN_38' => "Zvoľte oprávnenú triedu užívateľov",
-    'UPLLAN_41' => "Prosím, všimnite si - uploady súborov sú vypnuté v súbore php.ini, pokiaľ upload nepovolíte tam, nebude možný.",
-    'UPLLAN_45' => "Ste si istý, že chcete zmazať tento upload?",
-    'UPLAN_COPYTODLM' => "kopírovať do manažéra downloadov",
-    'UPLAN_IS' => "je",
-    'UPLAN_ARE' => "Sú",
-    'UPLAN_COPYTODLS' => "Kopírovať do downloadov",
-    'UPLLAN_48' => "Z bezpečnostných dôvodov boli povolené typy súborov presunuté z databázy do
-súboru vo vašom administrátorskom adresári. Pre použitie premenujte súbor e107_admin/filetypes_.php na e107_admin/filetypes.php 
-
-a vložte doň čiarkami oddelený zoznam prípon súborov. Nemali by ste povoliť nahrávanie súborov .html, .txt a pod., pretože útočník môže nahrať súbor tohto typu obsahujúci škodlivý javascript. Samozrejme by ste tiež nemali povoliť 
-
-nahrávanie súborov .php ani iných typov spustiteľných skriptov.",
-    'UPLLAN_51' => "Zoznam nahratí",
-    'UPLLAN_52' => "Táto stránka vám pomôže vytvoriť súbor na správu oprávnení nahrávania súborov. Súbor sa uloží ako [x] a aby začal platiť, musí sa skopírovať do [y].",
-    'UPLLAN_54' => "Prípony súborov",
-    'UPLLAN_55' => "Max. veľkosť nahrávaného súboru",
-    'UPLLAN_56' => "Vygenerovať súbor",
-    'UPLLAN_57' => "Zdroj hodnôt:",
-    'UPLLAN_59' => "Nastavenia zapísané do",
-    'UPLLAN_60' => "Teraz tento súbor presuňte do",
-    'UPLLAN_61' => "Chyba pri zápise súboru:",
-    'UPLLAN_62' => "Plugin Stiahnutia nie je nainštalovaný - aktivácia nie je možná.",
-    'UPLLAN_63' => "Záznam presunutý do Stiahnutí. [x]",
-    'UPLLAN_64' => "Spravovať stiahnutie",
-    'UPLLAN_66' => "Chyba cesty pre stiahnutia",
-    'UPLLAN_68' => "Chyba SQL:",
-    'UPLLAN_69' => "Importované",
-    'UPLLAN_70' => "Odoslať do [x]",
-    'UPLLAN_ACTIVATION_REFUSED_OWNER_MISSING' => "Plugin [x] nie je nainštalovaný alebo neprijíma nahratia - aktivácia nie je možná.",
-];
+define("UPLLAN_1", "Upload odstránený zo zoznamu.");
+define("UPLLAN_2", "Nastavenia uložené");
+define("UPLLAN_4", "Nič sa nezmenilo - nič sa neaktualizovalo");
+define("UPLLAN_5", "Odosielateľ");
+define("UPLLAN_7", "Webstránka");
+define("UPLLAN_14", "Ukážka");
+define("UPLLAN_16", "kopírovať do noviniek");
+define("UPLLAN_17", "odstrániť upload zo zoznamu");
+define("UPLLAN_18", "Ukázať detaily");
+define("UPLLAN_19", "Nie sú žiadne nemoderované verejné uploady");
+define("UPLLAN_20", "Tu");
+define("UPLLAN_21", "nemoderovaných uploadov");
+define("UPLLAN_24", "Typ súboru");
+define("UPLLAN_25", "Povoliť nahrávanie?");
+define("UPLLAN_26", "Nie je možné verejné nahrávanie, pokiaľ je táto položka vypnutá.");
+define("UPLLAN_27", "nemoderované verejné uploady");
+define("UPLLAN_33", "Maximálna veľkosť súboru");
+define("UPLLAN_34", "Absolútna maximálna veľkosť nahrávaného súboru v bajtoch. Ďalej ju obmedzujú nastavenia v php.ini a v filetypes.xml");
+define("UPLLAN_37", "Povoliť pre");
+define("UPLLAN_38", "Zvoľte oprávnenú triedu užívateľov");
+define("UPLLAN_41", "Prosím, všimnite si - uploady súborov sú vypnuté v súbore php.ini, pokiaľ upload nepovolíte tam, nebude možný.");
+define("UPLLAN_45", "Ste si istý, že chcete zmazať tento upload?");
+define("UPLAN_COPYTODLM", "kopírovať do manažéra downloadov");
+define("UPLAN_IS", "je");
+define("UPLAN_ARE", "Sú");
+define("UPLAN_COPYTODLS", "Kopírovať do downloadov");
+define("UPLLAN_51", "Zoznam nahratí");
+define("UPLLAN_52", "Táto stránka vám pomôže vytvoriť súbor na správu oprávnení nahrávania súborov. Súbor sa uloží ako [x] a aby začal platiť, musí sa skopírovať do [y].");
+define("UPLLAN_54", "Prípony súborov");
+define("UPLLAN_55", "Max. veľkosť nahrávaného súboru");
+define("UPLLAN_56", "Vygenerovať súbor");
+define("UPLLAN_57", "Zdroj hodnôt:");
+define("UPLLAN_59", "Nastavenia zapísané do");
+define("UPLLAN_60", "Teraz tento súbor presuňte do");
+define("UPLLAN_61", "Chyba pri zápise súboru:");
+define("UPLLAN_62", "Plugin Stiahnutia nie je nainštalovaný - aktivácia nie je možná.");
+define("UPLLAN_63", "Záznam presunutý do Stiahnutí. [x]");
+define("UPLLAN_64", "Spravovať stiahnutie");
+define("UPLLAN_66", "Chyba cesty pre stiahnutia");
+define("UPLLAN_68", "Chyba SQL:");
+define("UPLLAN_69", "Importované");
+define("UPLLAN_70", "Odoslať do [x]");
+define("UPLLAN_ACTIVATION_REFUSED_OWNER_MISSING", "Plugin [x] nie je nainštalovaný alebo neprijíma nahratia - aktivácia nie je možná.");

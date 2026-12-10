@@ -4,16 +4,10 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
-|            
-|        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        Last Modified: 2015/12/09 18:55:05
+|
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-
-return [
-    'LAN_PLUGIN_LINKWORDS_NAME' => "Slovné linky",
-    'LAN_PLUGIN_LINKWORDS_DESCRIPTION' => "Tento plugin prepojí zadané slová s definovaným odkazom a/alebo popiskom.",
-];
+define("LAN_PLUGIN_LINKWORDS_NAME", "Slovné linky");
+define("LAN_PLUGIN_LINKWORDS_DESCRIPTION", "Tento plugin prepojí zadané slová s definovaným odkazom a/alebo popiskom.");

@@ -4,16 +4,11 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
-|            
+|        Last Modified: 2026/12/10
+|
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
-|        $Author: Jimako $
+|        $Revision: 2.3.14 $
 +---------------------------------------------------------------+
 */
-
-
-return [
-    'LAN_PLUGIN_PAGE_BOCHAP' => "Hľadať v sekciách",
-    'LAN_PLUGIN_PAGE_NAME' => "Stránky",
-];
+define("LAN_PLUGIN_PAGE_BOCHAP", "Hľadať v sekciách");
+define("LAN_PLUGIN_PAGE_NAME", "Stránky");

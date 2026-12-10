@@ -4,16 +4,9 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
-|            
-|        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
-|        $Author: Jimako $
+|        Last Modified: 2021/09/13 15:16:31
+|
+|        $Author: Jimmi $
 +---------------------------------------------------------------+
 */
-
-
-
-return [
-    'LAN_PLUGIN_NEWS_NAME' => "Novinky",
-];
+define("LAN_PLUGIN_NEWS_NAME", "Novinky");

@@ -4,316 +4,293 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
+|        Last Modified: 2019/04/14 14:24:52 
 |            
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        $Revision: 2.2.0 $
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-
-return [
-    'PRFLAN_1' => "Informácie o webe",
-    'PRFLAN_2' => "Názov stránky",
-    'PRFLAN_3' => "URL stránky",
-    'PRFLAN_4' => "Ikona/odkaz stránky",
-    'PRFLAN_5' => "Slogan stránky",
-    'PRFLAN_6' => "Popis stránky",
-    'PRFLAN_7' => "Hlavný administrátor",
-    'PRFLAN_8' => "E-mail hlavného administrátora",
-    'PRFLAN_9' => "Doložka zodpovednosti (Disclaimer)",
-    'PRFLAN_13' => "Zobrazenie informácií",
-    'PRFLAN_14' => "Zobraziť informácie o téme?",
-    'PRFLAN_15' => "Zobraziť čas renderovania?",
-    'PRFLAN_16' => "Zobraziť SQL dopyty?",
-    'PRFLAN_17' => "Komprimovať výstup stránky pomocou gzip",
-    'PRFLAN_19' => "Možnosti registračnej stránky",
-    'PRFLAN_21' => "Možnosti zobrazenia dátumu",
-    'PRFLAN_22' => "Krátky formát dátumu",
-    'PRFLAN_23' => "Dlhý formát dátumu",
-    'PRFLAN_24' => "Formát dátumu vo fóre",
-    'PRFLAN_25' => "Viac informácií o formátoch dátumu nájdete na",
-    'PRFLAN_26' => "Časový posun",
-    'PRFLAN_27' => "Napríklad: ak nastavíte +2, všetky časy na stránke budú posunuté o dve hodiny dopredu",
-    'PRFLAN_28' => "Registrácia a prihlásenie používateľov",
-    'PRFLAN_29' => "Aktivovať systém registrácie používateľov?",
-    'PRFLAN_30' => "povoliť používateľom registrovať sa ako členovia stránky",
-    'PRFLAN_32' => "Povoliť anonymné prispievanie?",
-    'PRFLAN_33' => "vypnutím povolíte prispievanie (komentáre atď.) iba registrovaným členom",
-    'PRFLAN_35' => "Povoliť ochranu proti zahlteniu (flood protection)?",
-    'PRFLAN_36' => "Časový limit floodu",
-    'PRFLAN_37' => "Automatický ban",
-    'PRFLAN_38' => "Počet sekúnd medzi dvoma príspevkami v oblastiach, kde môžu užívatelia prispievať (chatbox, fóra...). Ak užívateľ prispieva príliš rýchlo, bude presmerovaný na úvodnú stranu",
-    'PRFLAN_40' => "Filtrovať vulgarizmy?",
-    'PRFLAN_41' => "ak začiarknuté, nadávky budú nahradené textom nižšie",
-    'PRFLAN_42' => "Náhradný reťazec",
-    'PRFLAN_43' => "Filtrovať slová",
-    'PRFLAN_44' => "slová na cenzúru, oddeľte čiarkou",
-    'PRFLAN_45' => "Použiť COPPA na registračnej stránke?",
-    'PRFLAN_46' => "viac informácií o COPPA nájdete na",
-    'PRFLAN_47' => "Zabezpečenie a ochrana",
-    'PRFLAN_48' => "Spôsob sledovania používateľa",
-    'PRFLAN_49' => "Cookies",
-    'PRFLAN_50' => "Relácie",
-    'PRFLAN_52' => "Uložiť zmeny",
-    'PRFLAN_53' => "Predvoľby webu",
-    'PRFLAN_55' => "Názov cookie/session",
-    'PRFLAN_56' => "Časové pásmo",
-    'PRFLAN_58' => "Obmedziť web len pre členov",
-    'PRFLAN_59' => "začiarknutím obmedzíte všetky časti okrem úvodnej stránky a registrácie len pre prihlásených členov",
-    'PRFLAN_60' => "Použiť iba SSL",
-    'PRFLAN_61' => "Presmerovať všetku komunikáciu cez SSL (https)",
-    'PRFLAN_76' => "Zobraziť CAPTCHA na registračnej stránke",
-    'PRFLAN_77' => "Zobrazenie v administrácii",
-    'PRFLAN_78' => "Ak necháte prázdne, funkcia sa vypne",
-    'PRFLAN_81' => "Zobraziť CAPTCHA na prihlasovacej stránke",
-    'PRFLAN_83' => "príklad",
-    'PRFLAN_87' => "Komentáre / Prispievanie",
-    'PRFLAN_88' => "Povoliť vnorené komentáre (threaded)",
-    'PRFLAN_89' => "Zobraziť ikonu nového komentára",
-    'PRFLAN_90' => "Povoliť autorom upravovať svoje komentáre",
-    'CUSTSIG_2' => "Skutočné meno:",
-    'CUSTSIG_6' => "Podpis:",
-    'CUSTSIG_7' => "Avatar:",
-    'CUSTSIG_12' => "Skryť",
-    'CUSTSIG_13' => "Polia",
-    'CUSTSIG_14' => "Zobraziť",
-    'CUSTSIG_15' => "Povinné",
-    'CUSTSIG_16' => "Minimálna dĺžka hesla",
-    'CUSTSIG_17' => "Prihlásiť sa k odberu obsahu/newsletterov",
-    'CUSTSIG_18' => "Zakázané používateľské mená",
-    'CUSTSIG_19' => "používateľské mená obsahujúce nasledujúci text budú zamietnuté, oddeľte čiarkou",
-    'CUSTSIG_20' => "Vlastný titul používateľa",
-    'CUSTSIG_21' => "Potvrdenie e-mailu",
-    'CUSTSIG_22' => "Možnosť skryť e-mail",
-    'PRFLAN_91' => "Ak niekto útočí na váš web viacerými požiadavkami na server, jeho IP adresa bude automaticky zakázaná! Ak je to možné, najlepšie je riešiť to nastavením servera!!!",
-    'PRFLAN_92' => "Bezpečné overenie registrácie – skryť heslo v e-maili?",
-    'PRFLAN_93' => "strftime funkcia na php.net",
-    'PRFLAN_94' => "tu",
-    'PRFLAN_95' => "Zobraziť informácie o pluginoch:",
-    'PRFLAN_96' => "Zobrazí informácie na všetkých admin stránkach pre pluginy, ktoré túto funkciu podporujú",
-    'PRFLAN_97' => "Jedinečné menu 'Informácie o pluginoch':",
-    'PRFLAN_98' => "Ak vypnuté, každý plugin zobrazí svoje info vo vlastnom menu. Ak zapnuté, všetky informácie budú v jednom menu.",
-    'PRFLAN_102' => "Nahradiť klikateľné URL",
-    'PRFLAN_103' => "Ak začiarknuté a zároveň je začiarknuté 'Urobiť URL klikateľné', dlhé URL a e-maily sa nahradia textom nižšie (zabraňuje rozbitiu layoutu).",
-    'PRFLAN_104' => "Náhradný text pre URL",
-    'PRFLAN_105' => "Viditeľný text, ktorým sa nahradí URL. Môžete použiť aj &lt;img&gt; tag s plnou cestou k obrázku.",
-    'PRFLAN_106' => "Základné nastavenia boli uložené do databázy.",
-    'PRFLAN_107' => "Náhradný text pre e-mailové odkazy",
-    'PRFLAN_108' => "Text, ktorým sa nahradí e-mailový odkaz. Môžete použiť aj &lt;img&gt; tag.",
-    'PRFLAN_109' => "Zalamovať dlhé slová v hlavnom texte",
-    'PRFLAN_110' => "slová dlhšie ako zadaná hodnota budú zalomené na nový riadok",
-    'PRFLAN_111' => "Zalamovať dlhé slová v textoch menu",
-    'PRFLAN_113' => "Vypnuté",
-    'PRFLAN_116' => "Trieda používateľov, ktorá môže vkladať HTML",
-    'PRFLAN_117' => "Umožní vybraným používateľom vkladať väčšinu HTML kódu na celej stránke.",
-    'PRFLAN_118' => "Použiť Geshi na zvýrazňovanie syntaxe",
-    'PRFLAN_119' => "Geshi je open-source zvýrazňovač syntaxe pre viacero jazykov. Viac informácií na [link].",
-    'PRFLAN_120' => "Predvolený jazyk syntaxe Geshi",
-    'PRFLAN_121' => "ak v bbtagu nie je uvedený jazyk, použije sa tento",
-    'PRFLAN_122' => "Povoliť WYSIWYG editor v textových poliach",
-    'PRFLAN_123' => "Zobrazí vizuálny editor tam, kde je dostupný. Platí len pre administrátorov a používateľov s právom vkladať HTML.",
-    'PRFLAN_124' => "Použiť 'klasický' vzhľad next/prev",
-    'PRFLAN_125' => "Zapnutím sa zobrazí stránkovanie ako 1 2 3 ... 21 22 23 namiesto dropdownu.",
-    'PRFLAN_126' => "Text zobrazený na registračnej stránke",
-    'PRFLAN_127' => "Urobiť URL klikateľné",
-    'PRFLAN_128' => "Zapnutím sa URL a e-mailové adresy automaticky zmenia na odkazy",
-    'PRFLAN_129' => "Zakázať viacnásobné prihlásenie",
-    'PRFLAN_130' => "Zabráni tomu, aby sa viacerí ľudia prihlasovali rovnakým loginom/heslom",
-    'PRFLAN_MULTI_LOGIN_NEEDS_DATABASE_UPDATE' => "Toto nastavenie sa prejaví až po spustení aktualizácie štruktúry databázy jadra.",
-    'PRFLAN_133' => "Vyžaduje sa rozšírenie GD, nenašlo sa",
-    'PRFLAN_134' => "Presmerovať všetky požiadavky na hlavnú URL stránky",
-    'PRFLAN_135' => "napr. ak je URL stránky https://foo.com, požiadavka na https://www.foo.com bude presmerovaná",
-    'PRFLAN_136' => "Maximálny počet registrácií z jednej IP adresy",
-    'PRFLAN_137' => "Zobraziť využitie pamäte",
-    'PRFLAN_138' => "Zobraziť CAPTCHA na stránke zabudnutého hesla",
-    'PRFLAN_139' => "Zobraziť upozornenie, ak hlavné admin heslo nebolo zmenené aspoň 30 dní",
-    'PRFLAN_140' => "Text zobrazený po odoslaní registračného formulára",
-    'PRFLAN_142' => "Len flood",
-    'PRFLAN_143' => "Len neúspešné prihlásenia",
-    'PRFLAN_144' => "Flood + neúspešné prihlásenia",
-    'PRFLAN_145' => "Otvárať odkazy v novom okne",
-    'PRFLAN_146' => "Začiarknite, ak sa majú všetky odkazy otvárať v novom okne (platí pre celý web).",
-    'PRFLAN_147' => "Vývojársky režim (Developer Mode)",
-    'PRFLAN_148' => "Aktivuje vývojárske funkcie. Používajte len na vývoj, nie na produkčných stránkach!",
-    'PRFLAN_149' => "Pokročilé funkcie",
-    'PRFLAN_150' => "Vyberte metódu autentifikácie e107",
-    'PRFLAN_151' => "e107 – nie sú nainštalované žiadne alternatívne metódy",
-    'PRFLAN_31' => "Overenie e-mailom",
-    'PRFLAN_152' => "Bez overenia",
-    'PRFLAN_153' => "Schválenie administrátorom",
-    'PRFLAN_154' => "Spôsob overenia nového používateľa",
-    'PRFLAN_155' => "Zobrazovacie meno a login môžu byť rôzne pre",
-    'PRFLAN_156' => "Resetovať VŠETKY zobrazovacie mená",
-    'PRFLAN_157' => "Všetky zobrazovacie mená boli resetované na login",
-    'PRFLAN_158' => "Maximálna dĺžka zobrazovacieho mena (5..100)",
-    'PRFLAN_159' => "zobrazenie tejto stránky pomocou",
-    'PRFLAN_160' => "Kontrolovať vzdialené servery pri overovaní e-mailov",
-    'PRFLAN_161' => "Povoliť používateľom pridávať komentáre",
-    'PRFLAN_162' => "Kontaktné informácie stránky",
-    'PRFLAN_163' => "napr. Názov firmy, adresa, telefón atď.",
-    'PRFLAN_164' => "Povoliť používateľom poslať si kópiu kontaktného e-mailu",
-    'PRFLAN_165' => "Môže byť zneužité na spam – používajte opatrne",
-    'PRFLAN_166' => "Zobraziť emotikony v komentárovom formulári?",
-    'PRFLAN_167' => "Urobiť e-mailovú adresu nepovinnou",
-    'PRFLAN_168' => "Kontaktné osoby stránky",
-    'PRFLAN_169' => "Ak vybraná skupina obsahuje viac osôb, používateľ si bude musieť vybrať.",
-    'PRFLAN_172' => "Maximálna dĺžka loginu (10..100)",
-    'PRFLAN_173' => "Kontrolovať aktualizácie e107 raz denne",
-    'PRFLAN_174' => "Meno odosielateľa e-mailov zo stránky",
-    'PRFLAN_175' => "Zobrazí sa v poli 'Od' pri registračných a iných e-mailoch",
-    'PRFLAN_176' => "E-mailová adresa odosielateľa",
-    'PRFLAN_177' => "Adresa pre odpovede na e-maily zo stránky",
-    'PRFLAN_178' => "Spôsob prenosu hesla",
-    'PRFLAN_179' => "(Podporované len pri použití sessions)",
-    'PRFLAN_180' => "Čistý text (Plaintext)",
-    'PRFLAN_181' => "CHAP s plaintext fallback",
-    'PRFLAN_182' => "Len CHAP",
-    'PRFLAN_183' => "CHAP vyžaduje zapnutý JavaScript v prehliadači",
-    'PRFLAN_184' => "Spôsob prihlásenia používateľa",
-    'PRFLAN_188' => "Kódovanie hesla",
-    'PRFLAN_189' => "md5 (starší)",
-    'PRFLAN_190' => "Solené (Salted)",
-    'PRFLAN_191' => "(md5 je zvyčajne dostatočné pre intranet a často aj pre bežné stránky)",
-    'PRFLAN_192' => "Generovať náhodné preddefinované login mená podľa vzoru",
-    'PRFLAN_193' => "Ak chcete povoliť používateľom vlastný login, nechajte prázdne",
-    'PRFLAN_194' => "# alpha[br]. numeric[br]* alphanumeric[br]Ostatné znaky sa použijú tak, ako sú zadané.",
-    'PRFLAN_196' => "Logovať všetky prístupy na stránky",
-    'PRFLAN_197' => "Automaticky prihlásiť nového používateľa po kliknutí na aktivačný odkaz",
-    'PRFLAN_198' => "Ak vypnuté, používateľ sa musí po registrácii explicitne prihlásiť",
-    'PRFLAN_154a' => "Ak je vybrané 'Schválenie administrátorom', odporúča sa zapnúť e-mailové upozornenie pri registrácii [tu].",
-    'PRFLAN_196a' => "Adresár logov:",
-    'PRFLAN_199' => "Zobraziť admin pododkazy",
-    'PRFLAN_200' => "Ak zapnuté, admin navigačné menu (ak to téma podporuje) zobrazí pododkazy (napr. Novinky → Vytvoriť novinku).",
-    'PRFLAN_201' => "Login a heslo",
-    'PRFLAN_202' => "E-mail a heslo",
-    'PRFLAN_203' => "Login/E-mail a heslo",
-    'PRFLAN_204' => "Oddeliť pluginy do vlastného menu",
-    'PRFLAN_205' => "Ak zapnuté, pluginy budú v samostatnom navigačnom menu (ako v e107 v0.7 a starších).",
-    'PRFLAN_206' => "Výnimky pre režim 'len pre členov'",
-    'PRFLAN_207' => "Režim 'len pre členov' bude vypnutý pre URL, ktoré obsahujú ktorýkoľvek z týchto výrazov. Jeden výraz na riadok.",
-    'PRFLAN_208' => "Trieda používateľov, ktorá môže posielať e-mailové odkazy na položky stránky",
-    'PRFLAN_209' => "Ostatné funkcie",
-    'PRFLAN_210' => "Komentáre / Prispievanie",
-    'PRFLAN_211' => "Nie je možné spraviť e-mail nepovinným, ak je vyžadovaný na overenie alebo prihlásenie",
-    'PRFLAN_212' => "Hodnota pre [x] je príliš vysoká – zmenená na [y]",
-    'PRFLAN_213' => "Hodnota pre [x] je príliš nízka – zmenená na [y]",
-    'PRFLAN_214' => "Logo stránky",
-    'PRFLAN_215' => "Trieda, ktorá môže vkladať &lt;script&gt; a podobné tagy",
-    'PRFLAN_216' => "(Vyžaduje aj právo vkladať HTML)",
-    'PRFLAN_217' => "Filtrovať HTML obsah",
-    'PRFLAN_218' => "Ak vypnuté, zvyšuje sa riziko XSS útokov od používateľov s právom HTML",
-    'PRFLAN_219' => "V názve cookie nájdené nepovolené znaky (povolené sú len alfanumerické). Názov cookie nebol uložený.",
-    'PRFLAN_220' => "Filter HTML zneužitia (experimentálny)",
-    'PRFLAN_221' => "Blokuje niektoré neuzavreté tagy u používateľov s právom HTML",
-    'PRFLAN_222' => "Zobraziť CAPTCHA na prihlasovacej stránke administrácie",
-    'PRFLAN_223' => "Plne automatizovaný verejný Turingov test na rozlíšenie počítačov a ľudí",
-    'PRFLAN_224' => "Systém registrácie používateľov",
-    'PRFLAN_225' => "Používa Facebook a iné. Mala by to byť štvorcová ikona minimálne 800×800 px.",
-    'PRFLAN_226' => "Používa sa v niektorých témach ako header obrázok.",
-    'PRFLAN_227' => "Používa sa v niektorých témach. Vložte 'SITETAG' do témy.",
-    'PRFLAN_228' => "Používa sa v niektorých témach. Vložte 'SITEDESCRIPTION' do témy.",
-    'PRFLAN_229' => "Používa sa v niektorých témach. Vložte 'SITEDISCLAIMER' do témy.",
-    'PRFLAN_230' => "Formát vstupného poľa dátum/čas",
-    'PRFLAN_231' => "Maximálny počet neúspešných prihlásení pred banom:",
-    'PRFLAN_232' => "Neúspešné prihlásenia z rovnakej IP budú zabanované po tomto počte pokusov.",
-    'PRFLAN_233' => "Moderovať komentáre od:",
-    'PRFLAN_234' => "Komentáre budú vyžadovať manuálne schválenie administrátorom pred zobrazením",
-    'PRFLAN_235' => "Triedenie komentárov:",
-    'PRFLAN_236' => "Najnovšie komentáre ako prvé",
-    'PRFLAN_237' => "Najnovšie komentáre ako posledné",
-    'PRFLAN_238' => "Nahrávanie súborov",
-    'PRFLAN_239' => "Maximálna veľkosť nahrávaného súboru podľa php.ini je:",
-    'PRFLAN_240' => "Obmedzenia typov súborov",
-    'PRFLAN_241' => "** Z bezpečnostných dôvodov môžete tieto hodnoty meniť len manuálne v súbore:",
-    'PRFLAN_242' => "JavaScript frameworky (len na testovanie)",
-    'PRFLAN_243' => "Automaticky (na požiadanie)",
-    'PRFLAN_244' => "Administrácia",
-    'PRFLAN_245' => "Front-end",
-    'PRFLAN_246' => "Oboje",
-    'PRFLAN_247' => "Vypnuté",
-    'PRFLAN_248' => "Vypnúť konsolidáciu skriptov",
-    'PRFLAN_249' => "Ak vypnuté, skripty sa načítajú do jedného súboru",
-    'PRFLAN_250' => "Povoliť zlib kompresiu konsolidovaných skriptov:",
-    'PRFLAN_251' => "Používa sa len keď je zapnutá konsolidácia skriptov",
-    'PRFLAN_252' => "Vypnúť cache konsolidovaných skriptov na serveri:",
-    'PRFLAN_253' => "Vypnúť cache konsolidovaných skriptov v prehliadači:",
-    'PRFLAN_254' => "E-mail a kontaktné informácie",
-    'PRFLAN_255' => "Nahrávanie súborov",
-    'PRFLAN_256' => "Pokročilé nastavenia",
-    'PRFLAN_257' => "Knižnice",
-    'PRFLAN_258' => "Viditeľnosť kontaktného formulára",
-    'PRFLAN_259' => "Registrácia a prihlásenie",
-    'PRFLAN_260' => "Len prihlásenie",
-    'PRFLAN_261' => "Možnosti polí",
-    'PRFLAN_262' => "Heslo v potvrdzovacom e-maile",
-    'PRFLAN_263' => "Malo by byť unikátne pre túto webovú stránku",
-    'PRFLAN_264' => "Úvodná stránka je prihlasovacia stránka (login.php)",
-    'PRFLAN_265' => "Úvodná stránka je splash stránka (membersonly.php)",
-    'PRFLAN_266' => "Kam presmerovať odhláseného používateľa?",
-    'PRFLAN_267' => "Spôsob odosielania e-mailov",
-    'PRFLAN_268' => "Inline editácia na frontende",
-    'PRFLAN_269' => "Administrátori s touto triedou (a príslušnými právami) budú môcť upravovať HTML priamo na frontende.",
-    'PRFLAN_270' => "Filtrovanie kontaktného formulára",
-    'PRFLAN_271' => "Ignorovať odoslania formulára obsahujúce tieto slová alebo frázy. Jeden záznam na riadok.",
-    'PRFLAN_272' => "Životnosť session",
-    'PRFLAN_273' => "Doba platnosti v sekundách. 0 = do zatvorenia prehliadača.",
-    'PRFLAN_274' => "Kontaktný formulár bude viditeľný len pre túto používateľskú triedu.",
-    'PRFLAN_275' => "Pre zmenu tejto voľby zobrazte stránku cez https (SSL)",
-    'PRFLAN_276' => "PHP Default (odporúčané)",
-    'PRFLAN_277' => "GDPR nastavenia",
-    'PRFLAN_278' => "URL k zásadám ochrany osobných údajov (Privacy Policy)",
-    'PRFLAN_279' => "Uistite sa, že URL existuje! Najlepšie absolútna URL. Použije sa všade, kde je potrebný súhlas používateľa.",
-    'PRFLAN_280' => "URL k podmienkam používania webu",
-    'PRFLAN_281' => "Dva odkazy vyššie sa používajú na rôznych stránkach tohto webu (napr. registrácia a kontaktný formulár/menu).\\nVytvorte prosím 2 stránky (ak ešte neexistujú), ktoré obsahujú vaše 'Zásady ochrany osobných údajov' a 'Obchodné podmienky' webu.\\nExistuje niekoľko webov, ktoré vám tieto texty vygenerujú.\\nSkopírujte URL adresy týchto stránok do polí vyššie (napr. /page/privacy-policy alebo /page/terms-and-conditions).\\nIba sa uistite, že stránky a URL adresy existujú a fungujú!",
-    'PRFLAN_282' => "Metóda ukladania sessions",
-    'PRFLAN_SESSION_SAVE_METHOD_DATABASE' => "Databáza",
-    'PRFLAN_SESSION_SAVE_METHOD_HELP' => "Kde sa uchovávajú relácie návštevníkov. Pri súboroch sa stránky jedného návštevníka načítavajú jedna po druhej; bez zamykania sa načítavajú súbežne a reláciu uloží stránka, ktorá skončí posledná.",
-    'PRFLAN_SESSION_SAVE_METHOD_FILES' => "Súbory",
-    'PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING' => "Súbory, bez zamykania",
-    'PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING_UNREACHABLE' => "Nastavenie open_basedir v PHP nepustí e107 do adresára relácií, preto sa relácie uchovávajú v súboroch so zamykaním.",
-    'PRFLAN_283' => "Zobraziť nadpisy v hlavnom menu",
-    'PRFLAN_284' => "Predvolene zmenšená bočná navigácia",
-    'PRFLAN_285' => "Zobraziť tipy/nápovedu pri poliach",
-    'PRFLAN_286' => "Filtre obsahu",
-    'PRFLAN_287' => "Zobraziť debug tlačidlo v administrácii",
-    'PRFLAN_288' => "Dôveryhodní hostitelia",
-    'PRFLAN_289' => "Ďalšie názvy hostiteľov, ktoré web prijme v hlavičke Host, jeden na riadok. Hostiteľ získaný z URL adresy webu je dôveryhodný vždy; položky uvedené tu sa k tomuto zoznamu pridajú. Ak vložíte celú URL adresu, uloží sa iba názov hostiteľa.",
-    'PRFLAN_290' => "Kanál aktualizácií",
-    'PRFLAN_291' => "Kanál Vývojový náhľad obsahuje verzie alpha, beta a release candidate. Pre produkčné weby ponechajte Stabilný.",
-    'PRFLAN_292' => "Stabilný",
-    'PRFLAN_293' => "Vývojový náhľad",
-    // PRFLAN_294 to PRFLAN_298 shipped in v2.3.10 and are left exactly as they
-    // went out. A translator already holds them, and silently changing the
-    // English under a shipped key is how a translation becomes wrong without
-    // anyone being able to see that it has. The preference they described
-    // offered three choices and now offers six, so the new wording takes new
-    // keys, PRFLAN_305 onwards.
-    'PRFLAN_294' => "Požiadavky bez bezpečnostného tokenu",
-    'PRFLAN_295' => "Útok typu cross-site request forgery (CSRF) spočíva v tom, že prehliadač návštevníka odošle požiadavku, ktorú návštevník nezamýšľal. Bezpečnostný token dokazuje, že požiadavka pochádza zo stránky vygenerovanej týmto webom.\\nOdmietnuť je bezpečné nastavenie. Voľbu Povoliť a zaznamenať použite, ak prestala fungovať nejaká integrácia a pred rozhodnutím potrebujete zistiť, ktorých požiadaviek sa to týka; každá taká požiadavka sa potom namiesto odmietnutia zapíše do admin logu.",
-    'PRFLAN_296' => "Odmietnuť (odporúčané)",
-    'PRFLAN_297' => "Povoliť a zaznamenať",
-    'PRFLAN_298' => "Povoliť",
-    'PRFLAN_299' => "SameSite pre cookie relácie",
-    'PRFLAN_300' => "Určuje, či prehliadač odošle cookie relácie s požiadavkou, ktorá začala na inom webe. Lax je bezpečné predvolené nastavenie: cookie sa odošle s bežným odkazom vedúcim na tento web, ale nie s formulárom, ktorý sem odošle iný web.\\nVoľbu None zvoľte, ak sem musí odosielať údaje platobná brána, poskytovateľ jednotného prihlásenia (SSO) a pod. a byť rozpoznaný ako prihlásený návštevník; vyžaduje SSL a bez neho sa použije Lax. Strict nepošle cookie ani pri prichádzajúcich odkazoch, takže návštevník, ktorý príde odkazom odinakiaľ, bude odhlásený.",
-    'PRFLAN_301' => "Lax (odporúčané)",
-    'PRFLAN_302' => "Strict",
-    'PRFLAN_303' => "None (vyžaduje SSL)",
-    'PRFLAN_304' => "Nenastavovať",
-    'PRFLAN_305' => "Overenie, že požiadavka pochádza z tohto webu",
-    'PRFLAN_306' => "Útok typu cross-site request forgery (CSRF) spočíva v tom, že prehliadač návštevníka odošle požiadavku, ktorú návštevník nezamýšľal. e107 dokáže odlíšiť skutočnú požiadavku od podvrhnutej dvoma spôsobmi.\\nBezpečnostný token je hodnota, ktorú web zapisuje do svojich stránok a kontroluje ju pri ich odoslaní. Funguje vo všetkých prehliadačoch, ale chráni iba stránku, ktorá token skutočne dostala.\\nKontrola prehliadača číta Sec-Fetch-Site, hlavičku, ktorú nastavuje samotný prehliadač a ktorú žiadna webová stránka nemôže podvrhnúť. Stránke netreba nič odovzdávať, ale prehliadače staršie ako Chrome 76, Firefox 90 alebo Safari 16.4 ju neposielajú a týmto spôsobom sa chrániť nedajú.\\nAk nemáte dôvod na inú voľbu, ponechajte odporúčané nastavenie.",
-    'PRFLAN_307' => "Odporúčané nastavenie e107",
-    'PRFLAN_308' => "Bezpečnostný token alebo kontrola prehliadača",
-    'PRFLAN_309' => "Kontrola prehliadača",
-    'PRFLAN_310' => "Kontrola prehliadača, iba táto presná adresa",
-    'PRFLAN_311' => "Bezpečnostný token, bez neho odmietnuť",
-    'PRFLAN_312' => "Bezpečnostný token, bez neho povoliť a zaznamenať",
-    'PRFLAN_313' => "Prijať čokoľvek",
-    'PRFLAN_314' => "Kontrola prehliadača nie je na tejto adrese dostupná. Prehliadače posielajú Sec-Fetch-Site iba na zabezpečenú adresu, takže na webe prevádzkovanom cez nešifrované HTTP hlavička nikdy nepríde a nastavenie, ktoré nevyžaduje nič iné, by odmietlo každé odoslanie. Ak ju chcete používať, prevádzkujte web cez HTTPS.",
-    'PRFLAN_315' => "Počet sekúnd na zadanie kódu",
-    'PRFLAN_316' => "Koľko času má návštevník medzi vygenerovaním kódu a odoslaním formulára. Každý kód sa dá zadať iba raz, správne aj nesprávne, takže krátky limit neznamená druhú šancu. Zvýšte ho, ak návštevníci používajúci lupu alebo čítačku obrazovky hlásia, že kód do odoslania vypršal.",
-    'PRFLAN_317' => "Zadanie z rovnakej adresy",
-    'PRFLAN_318' => "Odmietne kód zadaný z inej sieťovej adresy, než pre ktorú bol vygenerovaný. Zabráni tomu, aby bol kód vyriešený inde a odovzdaný ďalej, ale odmietne aj skutočného návštevníka, ktorého adresa sa medzi oboma požiadavkami zmení, čo sa stáva pri mobilných dátach, carrier-grade NAT, rotujúcich IPv6 adresách na ochranu súkromia a v sieti Tor.",
-    'LAN_PREFS_CSRF_NO_PROOF_REFUSE_WRONG_TOKEN' => "Bez povinného overenia, ale nesprávny bezpečnostný token sa odmietne",
-];
+define("PRFLAN_1", "Informácie o webe");
+define("PRFLAN_2", "Názov stránky");
+define("PRFLAN_3", "URL stránky");
+define("PRFLAN_4", "Ikona/odkaz stránky");
+define("PRFLAN_5", "Slogan stránky");
+define("PRFLAN_6", "Popis stránky");
+define("PRFLAN_7", "Hlavný administrátor");
+define("PRFLAN_8", "E-mail hlavného administrátora");
+define("PRFLAN_9", "Doložka zodpovednosti (Disclaimer)");
+define("PRFLAN_13", "Zobrazenie informácií");
+define("PRFLAN_14", "Zobraziť informácie o téme?");
+define("PRFLAN_15", "Zobraziť čas renderovania?");
+define("PRFLAN_16", "Zobraziť SQL dopyty?");
+define("PRFLAN_17", "Komprimovať výstup stránky pomocou gzip");
+define("PRFLAN_19", "Možnosti registračnej stránky");
+define("PRFLAN_21", "Možnosti zobrazenia dátumu");
+define("PRFLAN_22", "Krátky formát dátumu");
+define("PRFLAN_23", "Dlhý formát dátumu");
+define("PRFLAN_24", "Formát dátumu vo fóre");
+define("PRFLAN_25", "Viac informácií o formátoch dátumu nájdete na");
+define("PRFLAN_26", "Časový posun");
+define("PRFLAN_27", "Napríklad: ak nastavíte +2, všetky časy na stránke budú posunuté o dve hodiny dopredu");
+define("PRFLAN_28", "Registrácia a prihlásenie používateľov");
+define("PRFLAN_29", "Aktivovať systém registrácie používateľov?");
+define("PRFLAN_30", "povoliť používateľom registrovať sa ako členovia stránky");
+define("PRFLAN_32", "Povoliť anonymné prispievanie?");
+define("PRFLAN_33", "vypnutím povolíte prispievanie (komentáre atď.) iba registrovaným členom");
+define("PRFLAN_35", "Povoliť ochranu proti zahlteniu (flood protection)?");
+define("PRFLAN_36", "Časový limit floodu");
+define("PRFLAN_37", "Automatický ban");
+define("PRFLAN_38", "Počet sekúnd medzi dvoma príspevkami v oblastiach, kde môžu užívatelia prispievať (chatbox, fóra...). Ak užívateľ prispieva príliš rýchlo, bude presmerovaný na úvodnú stranu");
+define("PRFLAN_40", "Filtrovať vulgarizmy?");
+define("PRFLAN_41", "ak začiarknuté, nadávky budú nahradené textom nižšie");
+define("PRFLAN_42", "Náhradný reťazec");
+define("PRFLAN_43", "Filtrovať slová");
+define("PRFLAN_44", "slová na cenzúru, oddeľte čiarkou");
+define("PRFLAN_45", "Použiť COPPA na registračnej stránke?");
+define("PRFLAN_46", "viac informácií o COPPA nájdete na");
+define("PRFLAN_47", "Zabezpečenie a ochrana");
+define("PRFLAN_48", "Spôsob sledovania používateľa");
+define("PRFLAN_49", "Cookies");
+define("PRFLAN_50", "Relácie");
+define("PRFLAN_52", "Uložiť zmeny");
+define("PRFLAN_53", "Predvoľby webu");
+define("PRFLAN_55", "Názov cookie/session");
+define("PRFLAN_56", "Časové pásmo");
+define("PRFLAN_58", "Obmedziť web len pre členov");
+define("PRFLAN_59", "začiarknutím obmedzíte všetky časti okrem úvodnej stránky a registrácie len pre prihlásených členov");
+define("PRFLAN_60", "Použiť iba SSL");
+define("PRFLAN_61", "Presmerovať všetku komunikáciu cez SSL (https)");
+define("PRFLAN_76", "Zobraziť CAPTCHA na registračnej stránke");
+define("PRFLAN_77", "Zobrazenie v administrácii");
+define("PRFLAN_78", "Ak necháte prázdne, funkcia sa vypne");
+define("PRFLAN_81", "Zobraziť CAPTCHA na prihlasovacej stránke");
+define("PRFLAN_83", "príklad");
+define("PRFLAN_87", "Komentáre / Prispievanie");
+define("PRFLAN_88", "Povoliť vnorené komentáre (threaded)");
+define("PRFLAN_89", "Zobraziť ikonu nového komentára");
+define("PRFLAN_90", "Povoliť autorom upravovať svoje komentáre");
+define("CUSTSIG_2", "Skutočné meno:");
+define("CUSTSIG_6", "Podpis:");
+define("CUSTSIG_7", "Avatar:");
+define("CUSTSIG_12", "Skryť");
+define("CUSTSIG_13", "Polia");
+define("CUSTSIG_14", "Zobraziť");
+define("CUSTSIG_15", "Povinné");
+define("CUSTSIG_16", "Minimálna dĺžka hesla");
+define("CUSTSIG_17", "Prihlásiť sa k odberu obsahu/newsletterov");
+define("CUSTSIG_18", "Zakázané používateľské mená");
+define("CUSTSIG_19", "používateľské mená obsahujúce nasledujúci text budú zamietnuté, oddeľte čiarkou");
+define("CUSTSIG_20", "Vlastný titul používateľa");
+define("CUSTSIG_21", "Potvrdenie e-mailu");
+define("CUSTSIG_22", "Možnosť skryť e-mail");
+define("PRFLAN_91", "Ak niekto útočí na váš web viacerými požiadavkami na server, jeho IP adresa bude automaticky zakázaná! Ak je to možné, najlepšie je riešiť to nastavením servera!!!");
+define("PRFLAN_92", "Bezpečné overenie registrácie – skryť heslo v e-maili?");
+define("PRFLAN_93", "strftime funkcia na php.net");
+define("PRFLAN_94", "tu");
+define("PRFLAN_95", "Zobraziť informácie o pluginoch:");
+define("PRFLAN_96", "Zobrazí informácie na všetkých admin stránkach pre pluginy, ktoré túto funkciu podporujú");
+define("PRFLAN_97", "Jedinečné menu 'Informácie o pluginoch':");
+define("PRFLAN_98", "Ak vypnuté, každý plugin zobrazí svoje info vo vlastnom menu. Ak zapnuté, všetky informácie budú v jednom menu.");
+define("PRFLAN_102", "Nahradiť klikateľné URL");
+define("PRFLAN_103", "Ak začiarknuté a zároveň je začiarknuté 'Urobiť URL klikateľné', dlhé URL a e-maily sa nahradia textom nižšie (zabraňuje rozbitiu layoutu).");
+define("PRFLAN_104", "Náhradný text pre URL");
+define("PRFLAN_105", "Viditeľný text, ktorým sa nahradí URL. Môžete použiť aj &lt;img&gt; tag s plnou cestou k obrázku.");
+define("PRFLAN_106", "Základné nastavenia boli uložené do databázy.");
+define("PRFLAN_107", "Náhradný text pre e-mailové odkazy");
+define("PRFLAN_108", "Text, ktorým sa nahradí e-mailový odkaz. Môžete použiť aj &lt;img&gt; tag.");
+define("PRFLAN_109", "Zalamovať dlhé slová v hlavnom texte");
+define("PRFLAN_110", "slová dlhšie ako zadaná hodnota budú zalomené na nový riadok");
+define("PRFLAN_111", "Zalamovať dlhé slová v textoch menu");
+define("PRFLAN_113", "Vypnuté");
+define("PRFLAN_116", "Trieda používateľov, ktorá môže vkladať HTML");
+define("PRFLAN_117", "Umožní vybraným používateľom vkladať väčšinu HTML kódu na celej stránke.");
+define("PRFLAN_118", "Použiť Geshi na zvýrazňovanie syntaxe");
+define("PRFLAN_119", "Geshi je open-source zvýrazňovač syntaxe pre viacero jazykov. Viac informácií na [link].");
+define("PRFLAN_120", "Predvolený jazyk syntaxe Geshi");
+define("PRFLAN_121", "ak v bbtagu nie je uvedený jazyk, použije sa tento");
+define("PRFLAN_122", "Povoliť WYSIWYG editor v textových poliach");
+define("PRFLAN_123", "Zobrazí vizuálny editor tam, kde je dostupný. Platí len pre administrátorov a používateľov s právom vkladať HTML.");
+define("PRFLAN_124", "Použiť 'klasický' vzhľad next/prev");
+define("PRFLAN_125", "Zapnutím sa zobrazí stránkovanie ako 1 2 3 ... 21 22 23 namiesto dropdownu.");
+define("PRFLAN_126", "Text zobrazený na registračnej stránke");
+define("PRFLAN_127", "Urobiť URL klikateľné");
+define("PRFLAN_128", "Zapnutím sa URL a e-mailové adresy automaticky zmenia na odkazy");
+define("PRFLAN_129", "Zakázať viacnásobné prihlásenie");
+define("PRFLAN_130", "Zapnutie tejto voľby zabráni tomu, aby sa viac ľudí prihlasovalo rovnakým užívateľským menom a heslom (zdieľanie prihlasovacích údajov)");
+define("PRFLAN_133", "Vyžaduje sa rozšírenie GD, nenašlo sa");
+define("PRFLAN_134", "Presmerovať všetky požiadavky na hlavnú URL stránky");
+define("PRFLAN_135", "napr. ak je URL stránky https://foo.com, požiadavka na https://www.foo.com bude presmerovaná");
+define("PRFLAN_136", "Maximálny počet registrácií z jednej IP adresy");
+define("PRFLAN_137", "Zobraziť využitie pamäte");
+define("PRFLAN_138", "Zobraziť CAPTCHA na stránke zabudnutého hesla");
+define("PRFLAN_139", "Zobraziť upozornenie, ak hlavné admin heslo nebolo zmenené aspoň 30 dní");
+define("PRFLAN_140", "Text zobrazený po odoslaní registračného formulára");
+define("PRFLAN_142", "Len flood");
+define("PRFLAN_143", "Len neúspešné prihlásenia");
+define("PRFLAN_144", "Flood + neúspešné prihlásenia");
+define("PRFLAN_145", "Otvárať odkazy v novom okne");
+define("PRFLAN_146", "Začiarknite, ak sa majú všetky odkazy otvárať v novom okne (platí pre celý web).");
+define("PRFLAN_147", "Vývojársky režim (Developer Mode)");
+define("PRFLAN_148", "Aktivuje vývojárske funkcie. Používajte len na vývoj, nie na produkčných stránkach!");
+define("PRFLAN_149", "Pokročilé funkcie");
+define("PRFLAN_150", "Vyberte metódu autentifikácie e107");
+define("PRFLAN_151", "e107 – nie sú nainštalované žiadne alternatívne metódy");
+define("PRFLAN_31", "Overenie e-mailom");
+define("PRFLAN_152", "Bez overenia");
+define("PRFLAN_153", "Schválenie administrátorom");
+define("PRFLAN_154", "Spôsob overenia nového používateľa");
+define("PRFLAN_155", "Zobrazovacie meno a login môžu byť rôzne pre");
+define("PRFLAN_156", "Resetovať VŠETKY zobrazovacie mená");
+define("PRFLAN_157", "Všetky zobrazovacie mená boli resetované na login");
+define("PRFLAN_158", "Maximálna dĺžka zobrazovacieho mena (5..100)");
+define("PRFLAN_159", "zobrazenie tejto stránky pomocou");
+define("PRFLAN_160", "Kontrolovať vzdialené servery pri overovaní e-mailov");
+define("PRFLAN_161", "Povoliť používateľom pridávať komentáre");
+define("PRFLAN_162", "Kontaktné informácie stránky");
+define("PRFLAN_163", "napr. Názov firmy, adresa, telefón atď.");
+define("PRFLAN_164", "Povoliť používateľom poslať si kópiu kontaktného e-mailu");
+define("PRFLAN_165", "Môže byť zneužité na spam – používajte opatrne");
+define("PRFLAN_166", "Zobraziť emotikony v komentárovom formulári?");
+define("PRFLAN_167", "Urobiť e-mailovú adresu nepovinnou");
+define("PRFLAN_168", "Kontaktné osoby stránky");
+define("PRFLAN_169", "Ak vybraná skupina obsahuje viac osôb, používateľ si bude musieť vybrať.");
+define("PRFLAN_172", "Maximálna dĺžka loginu (10..100)");
+define("PRFLAN_173", "Kontrolovať aktualizácie e107 raz denne");
+define("PRFLAN_174", "Meno odosielateľa e-mailov zo stránky");
+define("PRFLAN_175", "Zobrazí sa v poli 'Od' pri registračných a iných e-mailoch");
+define("PRFLAN_176", "E-mailová adresa odosielateľa");
+define("PRFLAN_177", "Adresa pre odpovede na e-maily zo stránky");
+define("PRFLAN_178", "Spôsob prenosu hesla");
+define("PRFLAN_179", "(Podporované len pri použití sessions)");
+define("PRFLAN_180", "Čistý text (Plaintext)");
+define("PRFLAN_181", "CHAP s plaintext fallback");
+define("PRFLAN_182", "Len CHAP");
+define("PRFLAN_183", "CHAP vyžaduje zapnutý JavaScript v prehliadači");
+define("PRFLAN_184", "Spôsob prihlásenia používateľa");
+define("PRFLAN_188", "Kódovanie hesla");
+define("PRFLAN_189", "md5 (starší)");
+define("PRFLAN_190", "Solené (Salted)");
+define("PRFLAN_191", "(md5 je zvyčajne dostatočné pre intranet a často aj pre bežné stránky)");
+define("PRFLAN_192", "Generovať náhodné preddefinované login mená podľa vzoru");
+define("PRFLAN_193", "Ak chcete povoliť používateľom vlastný login, nechajte prázdne");
+define("PRFLAN_194", "# alpha[br]. numeric[br]* alphanumeric[br]Ostatné znaky sa použijú tak, ako sú zadané.");
+define("PRFLAN_196", "Logovať všetky prístupy na stránky");
+define("PRFLAN_197", "Automaticky prihlásiť nového používateľa po kliknutí na aktivačný odkaz");
+define("PRFLAN_198", "Ak vypnuté, používateľ sa musí po registrácii explicitne prihlásiť");
+define("PRFLAN_154a", "Ak je vybrané 'Schválenie administrátorom', odporúča sa zapnúť e-mailové upozornenie pri registrácii [tu].");
+define("PRFLAN_196a", "Adresár logov:");
+define("PRFLAN_199", "Zobraziť admin pododkazy");
+define("PRFLAN_200", "Ak zapnuté, admin navigačné menu (ak to téma podporuje) zobrazí pododkazy (napr. Novinky → Vytvoriť novinku).");
+define("PRFLAN_201", "Login a heslo");
+define("PRFLAN_202", "E-mail a heslo");
+define("PRFLAN_203", "Login/E-mail a heslo");
+define("PRFLAN_204", "Oddeliť pluginy do vlastného menu");
+define("PRFLAN_205", "Ak zapnuté, pluginy budú v samostatnom navigačnom menu (ako v e107 v0.7 a starších).");
+define("PRFLAN_206", "Výnimky pre režim 'len pre členov'");
+define("PRFLAN_207", "Režim 'len pre členov' bude vypnutý pre URL, ktoré obsahujú ktorýkoľvek z týchto výrazov. Jeden výraz na riadok.");
+define("PRFLAN_208", "Trieda používateľov, ktorá môže posielať e-mailové odkazy na položky stránky");
+define("PRFLAN_209", "Ostatné funkcie");
+define("PRFLAN_210", "Komentáre / Prispievanie");
+define("PRFLAN_211", "Nie je možné spraviť e-mail nepovinným, ak je vyžadovaný na overenie alebo prihlásenie");
+define("PRFLAN_212", "Hodnota pre [x] je príliš vysoká – zmenená na [y]");
+define("PRFLAN_213", "Hodnota pre [x] je príliš nízka – zmenená na [y]");
+define("PRFLAN_214", "Logo stránky");
+define("PRFLAN_215", "Trieda, ktorá môže vkladať &lt;script&gt; a podobné tagy");
+define("PRFLAN_216", "(Vyžaduje aj právo vkladať HTML)");
+define("PRFLAN_217", "Filtrovať HTML obsah");
+define("PRFLAN_218", "Ak vypnuté, zvyšuje sa riziko XSS útokov od používateľov s právom HTML");
+define("PRFLAN_219", "V názve cookie nájdené nepovolené znaky (povolené sú len alfanumerické). Názov cookie nebol uložený.");
+define("PRFLAN_220", "Filter HTML zneužitia (experimentálny)");
+define("PRFLAN_221", "Blokuje niektoré neuzavreté tagy u používateľov s právom HTML");
+define("PRFLAN_222", "Zobraziť CAPTCHA na prihlasovacej stránke administrácie");
+define("PRFLAN_223", "Plne automatizovaný verejný Turingov test na rozlíšenie počítačov a ľudí");
+define("PRFLAN_224", "Systém registrácie používateľov");
+define("PRFLAN_225", "Používa Facebook a iné. Mala by to byť štvorcová ikona minimálne 800×800 px.");
+define("PRFLAN_226", "Používa sa v niektorých témach ako header obrázok.");
+define("PRFLAN_227", "Používa sa v niektorých témach. Vložte 'SITETAG' do témy.");
+define("PRFLAN_228", "Používa sa v niektorých témach. Vložte 'SITEDESCRIPTION' do témy.");
+define("PRFLAN_229", "Používa sa v niektorých témach. Vložte 'SITEDISCLAIMER' do témy.");
+define("PRFLAN_230", "Formát vstupného poľa dátum/čas");
+define("PRFLAN_231", "Maximálny počet neúspešných prihlásení pred banom:");
+define("PRFLAN_232", "Neúspešné prihlásenia z rovnakej IP budú zabanované po tomto počte pokusov.");
+define("PRFLAN_233", "Moderovať komentáre od:");
+define("PRFLAN_234", "Komentáre budú vyžadovať manuálne schválenie administrátorom pred zobrazením");
+define("PRFLAN_235", "Triedenie komentárov:");
+define("PRFLAN_236", "Najnovšie komentáre ako prvé");
+define("PRFLAN_237", "Najnovšie komentáre ako posledné");
+define("PRFLAN_238", "Nahrávanie súborov");
+define("PRFLAN_239", "Maximálna veľkosť nahrávaného súboru podľa php.ini je:");
+define("PRFLAN_240", "Obmedzenia typov súborov");
+define("PRFLAN_241", "** Z bezpečnostných dôvodov môžete tieto hodnoty meniť len manuálne v súbore:");
+define("PRFLAN_242", "JavaScript frameworky (len na testovanie)");
+define("PRFLAN_243", "Automaticky (na požiadanie)");
+define("PRFLAN_244", "Administrácia");
+define("PRFLAN_245", "Front-end");
+define("PRFLAN_246", "Oboje");
+define("PRFLAN_247", "Vypnuté");
+define("PRFLAN_248", "Vypnúť konsolidáciu skriptov");
+define("PRFLAN_249", "Ak vypnuté, skripty sa načítajú do jedného súboru");
+define("PRFLAN_250", "Povoliť zlib kompresiu konsolidovaných skriptov:");
+define("PRFLAN_251", "Používa sa len keď je zapnutá konsolidácia skriptov");
+define("PRFLAN_252", "Vypnúť cache konsolidovaných skriptov na serveri:");
+define("PRFLAN_253", "Vypnúť cache konsolidovaných skriptov v prehliadači:");
+define("PRFLAN_254", "E-mail a kontaktné informácie");
+define("PRFLAN_255", "Nahrávanie súborov");
+define("PRFLAN_256", "Pokročilé nastavenia");
+define("PRFLAN_257", "Knižnice");
+define("PRFLAN_258", "Viditeľnosť kontaktného formulára");
+define("PRFLAN_259", "Registrácia a prihlásenie");
+define("PRFLAN_260", "Len prihlásenie");
+define("PRFLAN_261", "Možnosti polí");
+define("PRFLAN_262", "Heslo v potvrdzovacom e-maile");
+define("PRFLAN_263", "Malo by byť unikátne pre túto webovú stránku");
+define("PRFLAN_264", "Úvodná stránka je prihlasovacia stránka (login.php)");
+define("PRFLAN_265", "Úvodná stránka je splash stránka (membersonly.php)");
+define("PRFLAN_266", "Kam presmerovať odhláseného používateľa?");
+define("PRFLAN_267", "Spôsob odosielania e-mailov");
+define("PRFLAN_268", "Inline editácia na frontende");
+define("PRFLAN_269", "Administrátori s touto triedou (a príslušnými právami) budú môcť upravovať HTML priamo na frontende.");
+define("PRFLAN_270", "Filtrovanie kontaktného formulára");
+define("PRFLAN_271", "Ignorovať odoslania formulára obsahujúce tieto slová alebo frázy. Jeden záznam na riadok.");
+define("PRFLAN_272", "Životnosť session");
+define("PRFLAN_273", "Doba platnosti v sekundách. 0 = do zatvorenia prehliadača.");
+define("PRFLAN_274", "Kontaktný formulár bude viditeľný len pre túto používateľskú triedu.");
+define("PRFLAN_275", "Pre zmenu tejto voľby zobrazte stránku cez https (SSL)");
+define("PRFLAN_276", "PHP Default (odporúčané)");
+define("PRFLAN_277", "GDPR nastavenia");
+define("PRFLAN_278", "URL k zásadám ochrany osobných údajov (Privacy Policy)");
+define("PRFLAN_279", "Uistite sa, že URL existuje! Najlepšie absolútna URL. Použije sa všade, kde je potrebný súhlas používateľa.");
+define("PRFLAN_280", "URL k podmienkam používania webu");
+define("PRFLAN_281", "Dva odkazy vyššie sa používajú na rôznych stránkach tohto webu (napr. registrácia a kontaktný formulár/menu).
+Vytvorte prosím 2 stránky (ak ešte neexistujú), ktoré obsahujú vaše 'Zásady ochrany osobných údajov' a 'Obchodné podmienky' webu.
+Existuje niekoľko webov, ktoré vám tieto texty vygenerujú.
+Skopírujte URL adresy týchto stránok do polí vyššie (napr. /page/privacy-policy alebo /page/terms-and-conditions).
+Iba sa uistite, že stránky a URL adresy existujú a fungujú!");
+define("PRFLAN_282", "Metóda ukladania sessions");
+define("PRFLAN_283", "Zobraziť nadpisy v hlavnom menu");
+define("PRFLAN_284", "Predvolene zmenšená bočná navigácia");
+define("PRFLAN_285", "Zobraziť tipy/nápovedu pri poliach");
+define("PRFLAN_286", "Filtre obsahu");
+define("PRFLAN_288", "Dôveryhodní hostitelia");
+define("PRFLAN_289", "Ďalšie názvy hostiteľov, ktoré web prijme v hlavičke Host, jeden na riadok. Hostiteľ získaný z URL adresy webu je dôveryhodný vždy; položky uvedené tu sa k tomuto zoznamu pridajú. Ak vložíte celú URL adresu, uloží sa iba názov hostiteľa.");
+define("PRFLAN_294", "Požiadavky bez bezpečnostného tokenu");
+define("PRFLAN_295", "Útok typu cross-site request forgery (CSRF) spočíva v tom, že prehliadač návštevníka odošle požiadavku, ktorú návštevník nezamýšľal. Bezpečnostný token dokazuje, že požiadavka pochádza zo stránky vygenerovanej týmto webom.
+Odmietnuť je bezpečné nastavenie. Voľbu Povoliť a zaznamenať použite, ak prestala fungovať nejaká integrácia a pred rozhodnutím potrebujete zistiť, ktorých požiadaviek sa to týka; každá taká požiadavka sa potom namiesto odmietnutia zapíše do admin logu.");
+define("PRFLAN_296", "Odmietnuť (odporúčané)");
+define("PRFLAN_297", "Povoliť a zaznamenať");
+define("PRFLAN_298", "Povoliť");
+define("PRFLAN_305", "Overenie, že požiadavka pochádza z tohto webu");
+define("PRFLAN_306", "Útok typu cross-site request forgery (CSRF) spočíva v tom, že prehliadač návštevníka odošle požiadavku, ktorú návštevník nezamýšľal. e107 dokáže odlíšiť skutočnú požiadavku od podvrhnutej dvoma spôsobmi.
+Bezpečnostný token je hodnota, ktorú web zapisuje do svojich stránok a kontroluje ju pri ich odoslaní. Funguje vo všetkých prehliadačoch, ale chráni iba stránku, ktorá token skutočne dostala.
+Kontrola prehliadača číta Sec-Fetch-Site, hlavičku, ktorú nastavuje samotný prehliadač a ktorú žiadna webová stránka nemôže podvrhnúť. Stránke netreba nič odovzdávať, ale prehliadače staršie ako Chrome 76, Firefox 90 alebo Safari 16.4 ju neposielajú a týmto spôsobom sa chrániť nedajú.
+Ak nemáte dôvod na inú voľbu, ponechajte odporúčané nastavenie.");
+define("PRFLAN_307", "Odporúčané nastavenie e107");
+define("PRFLAN_308", "Bezpečnostný token alebo kontrola prehliadača");
+define("PRFLAN_309", "Kontrola prehliadača");
+define("PRFLAN_310", "Kontrola prehliadača, iba táto presná adresa");
+define("PRFLAN_311", "Bezpečnostný token, bez neho odmietnuť");
+define("PRFLAN_312", "Bezpečnostný token, bez neho povoliť a zaznamenať");
+define("PRFLAN_313", "Prijať čokoľvek");
+define("PRFLAN_314", "Kontrola prehliadača nie je na tejto adrese dostupná. Prehliadače posielajú Sec-Fetch-Site iba na zabezpečenú adresu, takže na webe prevádzkovanom cez nešifrované HTTP hlavička nikdy nepríde a nastavenie, ktoré nevyžaduje nič iné, by odmietlo každé odoslanie. Ak ju chcete používať, prevádzkujte web cez HTTPS.");
+define("LAN_PREFS_CSRF_NO_PROOF_REFUSE_WRONG_TOKEN", "Bez povinného overenia, ale nesprávny bezpečnostný token sa odmietne");

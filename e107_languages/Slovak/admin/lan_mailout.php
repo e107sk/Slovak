@@ -4,264 +4,258 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/09/15 13:48:46
+|        Last Modified: 2021/04/09 11:21:15 
 |            
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.4.0 $
+|        $Revision: 2.3.1 $
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
-// TODO - LANS - MAJOR LAN REWRITE NEEDED 
-
-
-return [
-    'CORE_DATE_ORDER' => "dmy",
-    'LAN_MAILOUT_01' => "Od",
-    'LAN_MAILOUT_02' => "Z emailu",
-    'LAN_MAILOUT_03' => "Komu",
-    'LAN_MAILOUT_04' => "Cc",
-    'LAN_MAILOUT_05' => "Bcc",
-    'LAN_MAILOUT_06' => "Predmet",
-    'LAN_MAILOUT_07' => "Prílohy",
-    'LAN_MAILOUT_08' => "Poslať email",
-    'LAN_MAILOUT_09' => "Formát odoslania",
-    'LAN_MAILOUT_10' => "Podpis užívateľa",
-    'LAN_MAILOUT_11' => "Vložiť premenné",
-    'LAN_MAILOUT_12' => "Všetci užívatelia",
-    'LAN_MAILOUT_13' => "Všetci neoverení užívatelia",
-    'LAN_MAILOUT_14' => "Užívateľské meno",
-    'LAN_MAILOUT_15' => "Mailout",
-    'LAN_MAILOUT_16' => "Užívateľské meno",
-    'LAN_MAILOUT_17' => "prihlasovací link",
-    'LAN_MAILOUT_18' => "ID užívateľa",
-    'LAN_MAILOUT_19' => "Neurčená cieľová adresa",
-    'LAN_MAILOUT_20' => "Trasa odosielaného mailu",
-    'LAN_MAILOUT_21' => "Položky hromadného odosielania",
-    'LAN_MAILOUT_22' => "Momentálne nie sú uložené žiadne položky",
-    'LAN_MAILOUT_23' => "Trieda užívateľa:",
-    'LAN_MAILOUT_24' => "email(y) sú pripravené na odoslanie",
-    'LAN_MAILOUT_25' => "Ovládanie hromadného odosielania",
-    'LAN_MAILOUT_26' => "Pozastaviť hromadné odosielanie každých",
-    'LAN_MAILOUT_27' => "emailov na",
-    'LAN_MAILOUT_28' => "Uložiť zmeny",
-    'LAN_MAILOUT_29' => "sekundy",
-    'LAN_MAILOUT_30' => "Používa sa hlavne so SMTP keepalive. Pauza dlhšia ako 30 sekúnd môže spôsobiť vypršanie časového limitu prehliadača",
-    'LAN_MAILOUT_31' => "Spracovávanie vyskočeného emailu",
-    'LAN_MAILOUT_33' => "Server prichádzajúcej pošty",
-    'LAN_MAILOUT_34' => "Názov účtu (užívateľa)",
-    'LAN_MAILOUT_36' => "Zmažte po kontrole vyskakujúce maily",
-    'LAN_MAILOUT_37' => "Aktualizovať",
-    'LAN_MAILOUT_38' => "Späť",
-    'LAN_MAILOUT_39' => "Emailovanie",
-    'LAN_MAILOUT_41' => "pred odoslaním mailu z tejto stránky.",
-    'LAN_MAILOUT_43' => "Užívateľské meno",
-    'LAN_MAILOUT_44' => "Prihlásenie užívateľa",
-    'LAN_MAILOUT_45' => "Užívateľov email",
-    'LAN_MAILOUT_46' => "Porovnanie užívateľa",
-    'LAN_MAILOUT_47' => "obsahuje",
-    'LAN_MAILOUT_48' => "rovná sa",
-    'LAN_MAILOUT_51' => "Predmet",
-    'LAN_MAILOUT_52' => "Posledná zmena",
-    'LAN_MAILOUT_53' => "Admini",
-    'LAN_MAILOUT_54' => "Ja",
-    'LAN_MAILOUT_55' => "Užívateľská trieda",
-    'LAN_MAILOUT_56' => "Posledná návšteva",
-    'LAN_MAILOUT_57' => "Odosielať hromadné SMTP emaily v blokoch",
-    'LAN_MAILOUT_67' => "Email sa nepodarilo odoslať. Skontrolujte nastavenia SMTP alebo vyberte iný spôsob odosielania a skúste to znova.",
-    'LAN_MAILOUT_68' => "Registrovaní užívatelia",
-    'LAN_MAILOUT_69' => "zhôd, po",
-    'LAN_MAILOUT_70' => "odstránení duplikátov.",
-    'LAN_MAILOUT_71' => "Celkový počet emailov na odoslanie",
-    'LAN_MAILOUT_72' => "Logovanie hromadných emailov",
-    'LAN_MAILOUT_73' => "Bez logovania",
-    'LAN_MAILOUT_74' => "Iba logovanie (bez odoslania)",
-    'LAN_MAILOUT_75' => "Logovať a odoslať",
-    'LAN_MAILOUT_76' => "Zahrnúť informácie o emaile do logu",
-    'LAN_MAILOUT_77' => "Zdroje emailových adries",
-    'LAN_MAILOUT_78' => "Stav hromadných emailov",
-    'LAN_MAILOUT_79' => "Žiadne hromadné emaily na zobrazenie",
-    'LAN_MAILOUT_81' => "Testovací email bol úspešne odoslaný, skontrolujte, prosím, vašu emailovú schránku.",
-    'LAN_MAILOUT_82' => "Odoslané emaily",
-    'LAN_MAILOUT_83' => "Zostáva odoslať",
-    'LAN_MAILOUT_84' => "Mail ID",
-    'LAN_MAILOUT_85' => "Pôvodca",
-    'LAN_MAILOUT_86' => "Znova odoslať",
-    'LAN_MAILOUT_87' => "SMTP server",
-    'LAN_MAILOUT_88' => "SMTP užívateľské meno",
-    'LAN_MAILOUT_89' => "SMTP heslo",
-    'LAN_MAILOUT_90' => "Funkcie SMTP",
-    'LAN_MAILOUT_91' => "POP pred SMTP",
-    'LAN_MAILOUT_92' => "SSL",
-    'LAN_MAILOUT_93' => "TLS",
-    'LAN_MAILOUT_94' => "(Pre gmail/googlemail použite SSL)",
-    'LAN_MAILOUT_95' => "Použiť VERP pri hromadnom odosielaní",
-    'LAN_MAILOUT_97' => "Výsledky odosielania",
-    'LAN_MAILOUT_98' => "Osirelé záznamy",
-    'LAN_MAILOUT_99' => "Potvrdiť opätovné odoslanie hromadného emailu",
-    'LAN_MAILOUT_100' => "Správa",
-    'LAN_MAILOUT_101' => "Podrobnosti emailu",
-    'LAN_MAILOUT_102' => "Podrobnosti hromadného emailu",
-    'LAN_MAILOUT_103' => "Výsledky pokusov o odoslanie",
-    'LAN_MAILOUT_104' => "Bez pokusu o odoslanie alebo chyba pri ukladaní výsledku",
-    'LAN_MAILOUT_105' => "Podrobnosti najviac 10 zlyhaní",
-    'LAN_MAILOUT_106' => "Testovací email nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie emailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie emailu pre váš účet.",
-    'LAN_MAILOUT_107' => "at",
-    'LAN_MAILOUT_108' => "Výsledok",
-    'LAN_MAILOUT_109' => "Zobraziť podrobnosti",
-    'LAN_MAILOUT_110' => "Poslať testovací email",
-    'LAN_MAILOUT_111' => "Nadpis emailu (neodosiela sa)",
-    'LAN_MAILOUT_112' => "Odoslať testovací email na",
-    'LAN_MAILOUT_113' => "Testovací mail z",
-    'LAN_MAILOUT_114' => "Toto je testovací email, zdá sa, že vaše nastavenia emailu fungujú správne! [br][br] S pozdravom [br] redakčný systém e107.",
-    'LAN_MAILOUT_115' => "Zapnúť SMTP",
-    'LAN_MAILOUT_116' => "Ozančte ak chcete zasielať emaily pomocou SMTP",
-    'LAN_MAILOUT_117' => "Komplet",
-    'LAN_MAILOUT_118' => "Kliknutím na 'pokračovať' spustíte odosielanie emailov. Kliknutím na 'zrušiť' odosielanie zastavíte. Po dokončení vyberte inú stránku. Neodoslané emaily si môžete pozrieť na obrazovke 'Stav hromadných emailov'",
-    'LAN_MAILOUT_119' => "Iba logovanie, s chybami",
-    'LAN_MAILOUT_120' => "Typ účtu",
-    'LAN_MAILOUT_121' => "Štandardný POP3",
-    'LAN_MAILOUT_122' => "POP3, TLS vypnuté",
-    'LAN_MAILOUT_123' => "POP3 s TLS",
-    'LAN_MAILOUT_124' => "IMAP",
-    'LAN_MAILOUT_125' => "Iba text",
-    'LAN_MAILOUT_126' => "Text a HTML",
-    'LAN_MAILOUT_127' => "Vrátane témy",
-    'LAN_MAILOUT_128' => "Chyba odoslania",
-    'LAN_MAILOUT_129' => "Dátum vypršania",
-    'LAN_MAILOUT_130' => "Dátum vytvorenia",
-    'LAN_MAILOUT_131' => "Odosielanie spustené",
-    'LAN_MAILOUT_132' => "Odosielanie dokončené",
-    'LAN_MAILOUT_134' => "Priorita",
-    'LAN_MAILOUT_136' => "Stav Mailoutu",
-    'LAN_MAILOUT_137' => "Ref. emailu",
-    'LAN_MAILOUT_138' => "Stav emailu",
-    'LAN_MAILOUT_139' => "Dátum aktivácie",
-    'LAN_MAILOUT_140' => "Email príjemcu",
-    'LAN_MAILOUT_141' => "Meno príjemcu",
-    'LAN_MAILOUT_142' => "ID užívateľa príjemcu",
-    'LAN_MAILOUT_143' => "Ref. príjemcu",
-    'LAN_MAILOUT_144' => "Odrazený",
-    'LAN_MAILOUT_145' => "Nový email uložený",
-    'LAN_MAILOUT_146' => "Chyba pri ukladaní emailu",
-    'LAN_MAILOUT_147' => "Email aktualizovaný",
-    'LAN_MAILOUT_148' => "Hodnoty užívateľa",
-    'LAN_MAILOUT_149' => "Email odosielateľa",
-    'LAN_MAILOUT_150' => "Meno odosielateľa",
-    'LAN_MAILOUT_151' => "Kópia na",
-    'LAN_MAILOUT_152' => "Skrytá kópia na",
-    'LAN_MAILOUT_153' => "Prílohy",
-    'LAN_MAILOUT_154' => "Formát odoslania",
-    'LAN_MAILOUT_155' => "Výbery",
-    'LAN_MAILOUT_156' => "Maximálny počet emailov odoslaných pri jednom spustení plánovača",
-    'LAN_MAILOUT_157' => "Hodnota závisí od viacerých faktorov, napríklad ako často sa spúšťa úloha fronty emailov v plánovači a koľko odchádzajúcej pošty prijme váš poskytovateľ. Nula = zakaždým vyprázdniť celú frontu",
-    'LAN_MAILOUT_158' => "Odoslať teraz",
-    'LAN_MAILOUT_159' => "Pozdržať email",
-    'LAN_MAILOUT_160' => "Zrušiť odoslanie",
-    'LAN_MAILOUT_161' => "DÔLEŽITÉ! Zdá sa, že tento súbor neexistuje",
-    'LAN_MAILOUT_162' => "DÔLEŽITÉ! Tento súbor musíte nastaviť ako spustiteľný",
-    'LAN_MAILOUT_163' => "Upraviť/Odoslať email",
-    'LAN_MAILOUT_164' => "Informácie o emaile sa nenašli",
-    'LAN_MAILOUT_165' => "Potvrďte zmazanie nasledujúceho uloženého emailu vrátane záznamov o príjemcoch",
-    'LAN_MAILOUT_166' => "Všeobecná chyba pri mazaní emailu ref: [x]",
-    'LAN_MAILOUT_167' => "Chyba pri mazaní obsahu emailu ref: [x]",
-    'LAN_MAILOUT_168' => "Obsah emailu zmazaný ref: [x]",
-    'LAN_MAILOUT_169' => "Chyba pri mazaní príjemcov emailu ref: [x]",
-    'LAN_MAILOUT_170' => "Zmazaní príjemcovia ([y]) pre email ref: [x]",
-    'LAN_MAILOUT_171' => "Potvrdiť zmazanie emailu",
-    'LAN_MAILOUT_172' => "Typ/Stav emailu",
-    'LAN_MAILOUT_173' => "Príjemcovia",
-    'LAN_MAILOUT_174' => "Bezpečnostná kontrola zlyhala: [x] [z]",
-    'LAN_MAILOUT_175' => "Pred",
-    'LAN_MAILOUT_176' => "Rovné",
-    'LAN_MAILOUT_177' => "Po",
-    'LAN_MAILOUT_178' => "Posledná návšteva webu",
-    'LAN_MAILOUT_179' => "Potvrdiť odoslanie emailu",
-    'LAN_MAILOUT_180' => "Kritériá výberu:",
-    'LAN_MAILOUT_181' => "Zobraziť príjemcov",
-    'LAN_MAILOUT_182' => "Upratať databázové tabuľky",
-    'LAN_MAILOUT_183' => "Chyba pri upratovaní databázy",
-    'LAN_MAILOUT_184' => "Databáza upratatá",
-    'LAN_MAILOUT_185' => "Emaily pridané do fronty na odoslanie",
-    'LAN_MAILOUT_186' => "Všeobecná chyba pri pozdržaní emailu ref: [x]",
-    'LAN_MAILOUT_187' => "Email [x] pozdržaný",
-    'LAN_MAILOUT_188' => "Všeobecná chyba pri odosielaní emailu ref: [x]",
-    'LAN_MAILOUT_189' => "Test adresy",
-    'LAN_MAILOUT_190' => "Vytvoriť/Odoslať email",
-    'LAN_MAILOUT_191' => "Uložené emaily",
-    'LAN_MAILOUT_192' => "Dokončené hromadné emaily",
-    'LAN_MAILOUT_193' => "Čakajúce hromadné emaily",
-    'LAN_MAILOUT_194' => "Pozdržané hromadné emaily",
-    'LAN_MAILOUT_200' => "Nie je zadaný predmet",
-    'LAN_MAILOUT_201' => "Email neobsahuje zmysluplné údaje",
-    'LAN_MAILOUT_202' => "Telo emailu neobsahuje žiadny text",
-    'LAN_MAILOUT_203' => "Nie je zadané meno odosielateľa",
-    'LAN_MAILOUT_204' => "Nie je zadaná emailová adresa odosielateľa",
-    'LAN_MAILOUT_205' => "Chyba formátu odoslania emailu",
-    'LAN_MAILOUT_206' => "Zadané neplatné ID emailu ([x])",
-    'LAN_MAILOUT_207' => "Chyba pri načítaní šablóny",
-    'LAN_MAILOUT_208' => "Chyba pri konverzii šablóny",
-    'LAN_MAILOUT_211' => "Odoslané",
-    'LAN_MAILOUT_212' => "Zlyhalo",
-    'LAN_MAILOUT_213' => "Vrátené",
-    'LAN_MAILOUT_214' => "Na odoslanie",
-    'LAN_MAILOUT_215' => "Uložené",
-    'LAN_MAILOUT_216' => "Chyba kódu",
-    'LAN_MAILOUT_217' => "Pozdržané",
-    'LAN_MAILOUT_218' => "Zrušené",
-    'LAN_MAILOUT_219' => "Čiastočne",
-    'LAN_MAILOUT_220' => "Email s ID [x] zrušený",
-    'LAN_MAILOUT_221' => "Chyba pri rušení emailu s ID [x]",
-    'LAN_MAILOUT_222' => "Predvolený formát emailu",
-    'LAN_MAILOUT_223' => "(Používa sa pre niektoré systémom generované emaily)",
-    'LAN_MAILOUT_224' => "Vr. obrázkov",
-    'LAN_MAILOUT_225' => "Vložiť obrázky do emailu",
-    'LAN_MAILOUT_226' => "Odstránené osirelé záznamy príjemcov: [x]",
-    'LAN_MAILOUT_227' => "Zmazaných záznamov z [y]: [x]",
-    'LAN_MAILOUT_228' => "Opravené anomálie v mail_content: [x]; záznamy: [y]",
-    'LAN_MAILOUT_229' => "Email s ID [x] pozdržaný",
-    'LAN_MAILOUT_230' => "Chyba pri pozdržaní emailu s ID [x]",
-    'LAN_MAILOUT_231' => "Vrátené emaily - spôsob spracovania",
-    'LAN_MAILOUT_232' => "Žiadne",
-    'LAN_MAILOUT_233' => "Skript na automatické spracovanie",
-    'LAN_MAILOUT_234' => "Poštový účet",
-    'LAN_MAILOUT_235' => "(Váš server musí preposielať alebo 'pipe' poštu z emailovej adresy vyššie do skriptu na ceste vyššie.)",
-    'LAN_MAILOUT_236' => "Posledný spracovaný vrátený email",
-    'LAN_MAILOUT_237' => "Súhrnné počítadlá aktualizované pre emaily: [x]",
-    'LAN_MAILOUT_238' => "Najskorší čas odoslania",
-    'LAN_MAILOUT_239' => "Najneskorší čas odoslania",
-    'LAN_MAILOUT_240' => "Upozorniť ma po dokončení",
-    'LAN_MAILOUT_241' => "(Popri štandardných možnostiach upozornení e107)",
-    'LAN_MAILOUT_242' => "Ďalšie možnosti (iba pri odosielaní)",
-    'LAN_MAILOUT_243' => "Upozorniť",
-    'LAN_MAILOUT_244' => "Email odoslaný:",
-    'LAN_MAILOUT_245' => "Automaticky kontrolovať vrátené emaily",
-    'LAN_MAILOUT_246' => "Ak je začiarknuté, musíte aktivovať úlohu v plánovači",
-    'LAN_MAILOUT_247' => "Informácie o emaile:",
-    'LAN_MAILOUT_248' => "Stav dokončenia:",
-    'LAN_MAILOUT_249' => "Výsledky poslať:",
-    'LAN_MAILOUT_250' => "--- Koniec notifikácie ---",
-    'LAN_MAILOUT_251' => "Skopírovať a editovať",
-    'LAN_MAILOUT_252' => "Vykoná rôzne kontroly konzistencie údajov, opraví počty, zmaže dočasné údaje",
-    'LAN_MAILOUT_253' => "Nenašli sa žiadni príjemcovia - skontrolujte, či nie je poškodená databáza",
-    'LAN_MAILOUT_254' => "Zobraziť email zo šablóny",
-    'LAN_MAILOUT_255' => "Email zo šablóny, ID:",
-    'LAN_MAILOUT_256' => "Späť",
-    'LAN_MAILOUT_257' => "Vygenerovaná šablóna",
-    'LAN_MAILOUT_259' => "V nastaveniach nie sú zvolené žiadne zdrojové adresy.",
-    'LAN_SEND' => "Odoslať",
-    'LAN_HOLD' => "Pozdržať",
-    'LAN_MAILOUT_260' => "Typ užívateľa",
-    'LAN_MAILOUT_261' => "SMTP port",
-    'LAN_MAILOUT_262' => "Náhľad šablóny",
-    'LAN_MAILOUT_263' => "Celkový počet príjemcov",
-    'LAN_MAILOUT_264' => "Vložiť médiá",
-    'LAN_MAILOUT_265' => "Čakajúce",
-    'LAN_MAILOUT_266' => "Max. aktívnych",
-    'LAN_MAILOUT_267' => "Vygenerovať verejný/súkromný kľúč",
-    'LAN_MAILOUT_268' => "Iba vo vývojárskom režime",
-    'LAN_MAILOUT_269' => "Odoslať neskôr",
-    'LAN_MAILOUT_270' => "Test SMTP spojenia",
-    'LAN_MAILOUT_271' => "Overenie zlyhalo pre užívateľa ([x]) a heslo ([y]):",
-    'LAN_MAILOUT_REFUSED_TOKEN_MISSING' => "Operácia s poštou nebola spustená, pretože odkaz neobsahoval bezpečnostný token. Spustite ju z menu Mailout, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
-];
+define("CORE_DATE_ORDER", "dmy");
+define("LAN_MAILOUT_01", "Od");
+define("LAN_MAILOUT_02", "Z emailu");
+define("LAN_MAILOUT_03", "Komu");
+define("LAN_MAILOUT_04", "Cc");
+define("LAN_MAILOUT_05", "Bcc");
+define("LAN_MAILOUT_06", "Predmet");
+define("LAN_MAILOUT_07", "Prílohy");
+define("LAN_MAILOUT_08", "Poslať email");
+define("LAN_MAILOUT_09", "Formát odoslania");
+define("LAN_MAILOUT_10", "Podpis užívateľa");
+define("LAN_MAILOUT_11", "Vložiť premenné");
+define("LAN_MAILOUT_12", "Všetci užívatelia");
+define("LAN_MAILOUT_13", "Všetci neoverení užívatelia");
+define("LAN_MAILOUT_14", "Užívateľské meno");
+define("LAN_MAILOUT_15", "Mailout");
+define("LAN_MAILOUT_16", "Užívateľské meno");
+define("LAN_MAILOUT_17", "prihlasovací link");
+define("LAN_MAILOUT_18", "ID užívateľa");
+define("LAN_MAILOUT_19", "Neurčená cieľová adresa");
+define("LAN_MAILOUT_20", "Trasa odosielaného mailu");
+define("LAN_MAILOUT_21", "Položky hromadného odosielania");
+define("LAN_MAILOUT_22", "Momentálne nie sú uložené žiadne položky");
+define("LAN_MAILOUT_23", "Trieda užívateľa:");
+define("LAN_MAILOUT_24", "email(y) sú pripravené na odoslanie");
+define("LAN_MAILOUT_25", "Ovládanie hromadného odosielania");
+define("LAN_MAILOUT_26", "Pozastaviť hromadné odosielanie každých");
+define("LAN_MAILOUT_27", "emailov na");
+define("LAN_MAILOUT_28", "Uložiť zmeny");
+define("LAN_MAILOUT_29", "sekundy");
+define("LAN_MAILOUT_30", "Používa sa hlavne so SMTP keepalive. Pauza dlhšia ako 30 sekúnd môže spôsobiť vypršanie časového limitu prehliadača");
+define("LAN_MAILOUT_31", "Spracovávanie vyskočeného emailu");
+define("LAN_MAILOUT_33", "Server prichádzajúcej pošty");
+define("LAN_MAILOUT_34", "Názov účtu (užívateľa)");
+define("LAN_MAILOUT_36", "Zmažte po kontrole vyskakujúce maily");
+define("LAN_MAILOUT_37", "Aktualizovať");
+define("LAN_MAILOUT_38", "Späť");
+define("LAN_MAILOUT_39", "Emailovanie");
+define("LAN_MAILOUT_41", "pred odoslaním mailu z tejto stránky.");
+define("LAN_MAILOUT_43", "Užívateľské meno");
+define("LAN_MAILOUT_44", "Prihlásenie užívateľa");
+define("LAN_MAILOUT_45", "Užívateľov email");
+define("LAN_MAILOUT_46", "Porovnanie užívateľa");
+define("LAN_MAILOUT_47", "obsahuje");
+define("LAN_MAILOUT_48", "rovná sa");
+define("LAN_MAILOUT_51", "Predmet");
+define("LAN_MAILOUT_52", "Posledná zmena");
+define("LAN_MAILOUT_53", "Admini");
+define("LAN_MAILOUT_54", "Ja");
+define("LAN_MAILOUT_55", "Užívateľská trieda");
+define("LAN_MAILOUT_56", "Posledná návšteva");
+define("LAN_MAILOUT_57", "Odosielať hromadné SMTP emaily v blokoch");
+define("LAN_MAILOUT_67", "Email sa nepodarilo odoslať. Skontrolujte nastavenia SMTP alebo vyberte iný spôsob odosielania a skúste to znova.");
+define("LAN_MAILOUT_68", "Registrovaní užívatelia");
+define("LAN_MAILOUT_69", "zhôd, po");
+define("LAN_MAILOUT_70", "odstránení duplikátov.");
+define("LAN_MAILOUT_71", "Celkový počet emailov na odoslanie");
+define("LAN_MAILOUT_72", "Logovanie hromadných emailov");
+define("LAN_MAILOUT_73", "Bez logovania");
+define("LAN_MAILOUT_74", "Iba logovanie (bez odoslania)");
+define("LAN_MAILOUT_75", "Logovať a odoslať");
+define("LAN_MAILOUT_76", "Zahrnúť informácie o emaile do logu");
+define("LAN_MAILOUT_77", "Zdroje emailových adries");
+define("LAN_MAILOUT_78", "Stav hromadných emailov");
+define("LAN_MAILOUT_79", "Žiadne hromadné emaily na zobrazenie");
+define("LAN_MAILOUT_81", "Testovací email bol úspešne odoslaný, skontrolujte, prosím, vašu emailovú schránku.");
+define("LAN_MAILOUT_82", "Odoslané emaily");
+define("LAN_MAILOUT_83", "Zostáva odoslať");
+define("LAN_MAILOUT_84", "Mail ID");
+define("LAN_MAILOUT_85", "Pôvodca");
+define("LAN_MAILOUT_86", "Znova odoslať");
+define("LAN_MAILOUT_87", "SMTP server");
+define("LAN_MAILOUT_88", "SMTP užívateľské meno");
+define("LAN_MAILOUT_89", "SMTP heslo");
+define("LAN_MAILOUT_90", "Funkcie SMTP");
+define("LAN_MAILOUT_91", "POP pred SMTP");
+define("LAN_MAILOUT_92", "SSL");
+define("LAN_MAILOUT_93", "TLS");
+define("LAN_MAILOUT_94", "(Pre gmail/googlemail použite SSL)");
+define("LAN_MAILOUT_95", "Použiť VERP pri hromadnom odosielaní");
+define("LAN_MAILOUT_97", "Výsledky odosielania");
+define("LAN_MAILOUT_98", "Osirelé záznamy");
+define("LAN_MAILOUT_99", "Potvrdiť opätovné odoslanie hromadného emailu");
+define("LAN_MAILOUT_100", "Správa");
+define("LAN_MAILOUT_101", "Podrobnosti emailu");
+define("LAN_MAILOUT_102", "Podrobnosti hromadného emailu");
+define("LAN_MAILOUT_103", "Výsledky pokusov o odoslanie");
+define("LAN_MAILOUT_104", "Bez pokusu o odoslanie alebo chyba pri ukladaní výsledku");
+define("LAN_MAILOUT_105", "Podrobnosti najviac 10 zlyhaní");
+define("LAN_MAILOUT_106", "Testovací email nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie emailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie emailu pre váš účet.");
+define("LAN_MAILOUT_107", "at");
+define("LAN_MAILOUT_108", "Výsledok");
+define("LAN_MAILOUT_109", "Zobraziť podrobnosti");
+define("LAN_MAILOUT_110", "Poslať testovací email");
+define("LAN_MAILOUT_111", "Nadpis emailu (neodosiela sa)");
+define("LAN_MAILOUT_112", "Odoslať testovací email na");
+define("LAN_MAILOUT_113", "Testovací mail z");
+define("LAN_MAILOUT_114", "Toto je testovací email, zdá sa, že vaše nastavenia emailu fungujú správne! [br][br] S pozdravom [br] redakčný systém e107.");
+define("LAN_MAILOUT_115", "Zapnúť SMTP");
+define("LAN_MAILOUT_116", "Ozančte ak chcete zasielať emaily pomocou SMTP");
+define("LAN_MAILOUT_117", "Komplet");
+define("LAN_MAILOUT_118", "Kliknutím na 'pokračovať' spustíte odosielanie emailov. Kliknutím na 'zrušiť' odosielanie zastavíte. Po dokončení vyberte inú stránku. Neodoslané emaily si môžete pozrieť na obrazovke 'Stav hromadných emailov'");
+define("LAN_MAILOUT_119", "Iba logovanie, s chybami");
+define("LAN_MAILOUT_120", "Typ účtu");
+define("LAN_MAILOUT_121", "Štandardný POP3");
+define("LAN_MAILOUT_122", "POP3, TLS vypnuté");
+define("LAN_MAILOUT_123", "POP3 s TLS");
+define("LAN_MAILOUT_124", "IMAP");
+define("LAN_MAILOUT_125", "Iba text");
+define("LAN_MAILOUT_126", "Text a HTML");
+define("LAN_MAILOUT_127", "Vrátane témy");
+define("LAN_MAILOUT_128", "Chyba odoslania");
+define("LAN_MAILOUT_129", "Dátum vypršania");
+define("LAN_MAILOUT_130", "Dátum vytvorenia");
+define("LAN_MAILOUT_131", "Odosielanie spustené");
+define("LAN_MAILOUT_132", "Odosielanie dokončené");
+define("LAN_MAILOUT_134", "Priorita");
+define("LAN_MAILOUT_136", "Stav Mailoutu");
+define("LAN_MAILOUT_137", "Ref. emailu");
+define("LAN_MAILOUT_138", "Stav emailu");
+define("LAN_MAILOUT_139", "Dátum aktivácie");
+define("LAN_MAILOUT_140", "Email príjemcu");
+define("LAN_MAILOUT_141", "Meno príjemcu");
+define("LAN_MAILOUT_142", "ID užívateľa príjemcu");
+define("LAN_MAILOUT_143", "Ref. príjemcu");
+define("LAN_MAILOUT_144", "Odrazený");
+define("LAN_MAILOUT_145", "Nový email uložený");
+define("LAN_MAILOUT_146", "Chyba pri ukladaní emailu");
+define("LAN_MAILOUT_147", "Email aktualizovaný");
+define("LAN_MAILOUT_148", "Hodnoty užívateľa");
+define("LAN_MAILOUT_149", "Email odosielateľa");
+define("LAN_MAILOUT_150", "Meno odosielateľa");
+define("LAN_MAILOUT_151", "Kópia na");
+define("LAN_MAILOUT_152", "Skrytá kópia na");
+define("LAN_MAILOUT_153", "Prílohy");
+define("LAN_MAILOUT_154", "Formát odoslania");
+define("LAN_MAILOUT_155", "Výbery");
+define("LAN_MAILOUT_156", "Maximálny počet emailov odoslaných pri jednom spustení plánovača");
+define("LAN_MAILOUT_157", "Hodnota závisí od viacerých faktorov, napríklad ako často sa spúšťa úloha fronty emailov v plánovači a koľko odchádzajúcej pošty prijme váš poskytovateľ. Nula = zakaždým vyprázdniť celú frontu");
+define("LAN_MAILOUT_158", "Odoslať teraz");
+define("LAN_MAILOUT_159", "Pozdržať email");
+define("LAN_MAILOUT_160", "Zrušiť odoslanie");
+define("LAN_MAILOUT_161", "DÔLEŽITÉ! Zdá sa, že tento súbor neexistuje");
+define("LAN_MAILOUT_162", "DÔLEŽITÉ! Tento súbor musíte nastaviť ako spustiteľný");
+define("LAN_MAILOUT_163", "Upraviť/Odoslať email");
+define("LAN_MAILOUT_164", "Informácie o emaile sa nenašli");
+define("LAN_MAILOUT_165", "Potvrďte zmazanie nasledujúceho uloženého emailu vrátane záznamov o príjemcoch");
+define("LAN_MAILOUT_166", "Všeobecná chyba pri mazaní emailu ref: [x]");
+define("LAN_MAILOUT_167", "Chyba pri mazaní obsahu emailu ref: [x]");
+define("LAN_MAILOUT_168", "Obsah emailu zmazaný ref: [x]");
+define("LAN_MAILOUT_169", "Chyba pri mazaní príjemcov emailu ref: [x]");
+define("LAN_MAILOUT_170", "Zmazaní príjemcovia ([y]) pre email ref: [x]");
+define("LAN_MAILOUT_171", "Potvrdiť zmazanie emailu");
+define("LAN_MAILOUT_172", "Typ/Stav emailu");
+define("LAN_MAILOUT_173", "Príjemcovia");
+define("LAN_MAILOUT_174", "Bezpečnostná kontrola zlyhala: [x] [z]");
+define("LAN_MAILOUT_175", "Pred");
+define("LAN_MAILOUT_176", "Rovné");
+define("LAN_MAILOUT_177", "Po");
+define("LAN_MAILOUT_178", "Posledná návšteva webu");
+define("LAN_MAILOUT_179", "Potvrdiť odoslanie emailu");
+define("LAN_MAILOUT_180", "Kritériá výberu:");
+define("LAN_MAILOUT_181", "Zobraziť príjemcov");
+define("LAN_MAILOUT_182", "Upratať databázové tabuľky");
+define("LAN_MAILOUT_183", "Chyba pri upratovaní databázy");
+define("LAN_MAILOUT_184", "Databáza upratatá");
+define("LAN_MAILOUT_185", "Emaily pridané do fronty na odoslanie");
+define("LAN_MAILOUT_186", "Všeobecná chyba pri pozdržaní emailu ref: [x]");
+define("LAN_MAILOUT_187", "Email [x] pozdržaný");
+define("LAN_MAILOUT_188", "Všeobecná chyba pri odosielaní emailu ref: [x]");
+define("LAN_MAILOUT_189", "Test adresy");
+define("LAN_MAILOUT_190", "Vytvoriť/Odoslať email");
+define("LAN_MAILOUT_191", "Uložené emaily");
+define("LAN_MAILOUT_192", "Dokončené hromadné emaily");
+define("LAN_MAILOUT_193", "Čakajúce hromadné emaily");
+define("LAN_MAILOUT_194", "Pozdržané hromadné emaily");
+define("LAN_MAILOUT_200", "Nie je zadaný predmet");
+define("LAN_MAILOUT_201", "Email neobsahuje zmysluplné údaje");
+define("LAN_MAILOUT_202", "Telo emailu neobsahuje žiadny text");
+define("LAN_MAILOUT_203", "Nie je zadané meno odosielateľa");
+define("LAN_MAILOUT_204", "Nie je zadaná emailová adresa odosielateľa");
+define("LAN_MAILOUT_205", "Chyba formátu odoslania emailu");
+define("LAN_MAILOUT_206", "Zadané neplatné ID emailu ([x])");
+define("LAN_MAILOUT_207", "Chyba pri načítaní šablóny");
+define("LAN_MAILOUT_208", "Chyba pri konverzii šablóny");
+define("LAN_MAILOUT_211", "Odoslané");
+define("LAN_MAILOUT_212", "Zlyhalo");
+define("LAN_MAILOUT_213", "Vrátené");
+define("LAN_MAILOUT_214", "Na odoslanie");
+define("LAN_MAILOUT_215", "Uložené");
+define("LAN_MAILOUT_216", "Chyba kódu");
+define("LAN_MAILOUT_217", "Pozdržané");
+define("LAN_MAILOUT_218", "Zrušené");
+define("LAN_MAILOUT_219", "Čiastočne");
+define("LAN_MAILOUT_220", "Email s ID [x] zrušený");
+define("LAN_MAILOUT_221", "Chyba pri rušení emailu s ID [x]");
+define("LAN_MAILOUT_222", "Predvolený formát emailu");
+define("LAN_MAILOUT_223", "(Používa sa pre niektoré systémom generované emaily)");
+define("LAN_MAILOUT_224", "Vr. obrázkov");
+define("LAN_MAILOUT_225", "Vložiť obrázky do emailu");
+define("LAN_MAILOUT_226", "Odstránené osirelé záznamy príjemcov: [x]");
+define("LAN_MAILOUT_227", "Zmazaných záznamov z [y]: [x]");
+define("LAN_MAILOUT_228", "Opravené anomálie v mail_content: [x]; záznamy: [y]");
+define("LAN_MAILOUT_229", "Email s ID [x] pozdržaný");
+define("LAN_MAILOUT_230", "Chyba pri pozdržaní emailu s ID [x]");
+define("LAN_MAILOUT_231", "Vrátené emaily - spôsob spracovania");
+define("LAN_MAILOUT_232", "Žiadne");
+define("LAN_MAILOUT_233", "Skript na automatické spracovanie");
+define("LAN_MAILOUT_234", "Poštový účet");
+define("LAN_MAILOUT_235", "(Váš server musí preposielať alebo 'pipe' poštu z emailovej adresy vyššie do skriptu na ceste vyššie.)");
+define("LAN_MAILOUT_236", "Posledný spracovaný vrátený email");
+define("LAN_MAILOUT_237", "Súhrnné počítadlá aktualizované pre emaily: [x]");
+define("LAN_MAILOUT_238", "Najskorší čas odoslania");
+define("LAN_MAILOUT_239", "Najneskorší čas odoslania");
+define("LAN_MAILOUT_240", "Upozorniť ma po dokončení");
+define("LAN_MAILOUT_241", "(Popri štandardných možnostiach upozornení e107)");
+define("LAN_MAILOUT_242", "Ďalšie možnosti (iba pri odosielaní)");
+define("LAN_MAILOUT_243", "Upozorniť");
+define("LAN_MAILOUT_244", "Email odoslaný:");
+define("LAN_MAILOUT_245", "Automaticky kontrolovať vrátené emaily");
+define("LAN_MAILOUT_246", "Ak je začiarknuté, musíte aktivovať úlohu v plánovači");
+define("LAN_MAILOUT_247", "Informácie o emaile:");
+define("LAN_MAILOUT_248", "Stav dokončenia:");
+define("LAN_MAILOUT_249", "Výsledky poslať:");
+define("LAN_MAILOUT_250", "--- Koniec notifikácie ---");
+define("LAN_MAILOUT_251", "Skopírovať a editovať");
+define("LAN_MAILOUT_252", "Vykoná rôzne kontroly konzistencie údajov, opraví počty, zmaže dočasné údaje");
+define("LAN_MAILOUT_253", "Nenašli sa žiadni príjemcovia - skontrolujte, či nie je poškodená databáza");
+define("LAN_MAILOUT_254", "Zobraziť email zo šablóny");
+define("LAN_MAILOUT_255", "Email zo šablóny, ID:");
+define("LAN_MAILOUT_256", "Späť");
+define("LAN_MAILOUT_257", "Vygenerovaná šablóna");
+define("LAN_MAILOUT_259", "V nastaveniach nie sú zvolené žiadne zdrojové adresy.");
+define("LAN_SEND", "Odoslať");
+define("LAN_HOLD", "Pozdržať");
+define("LAN_MAILOUT_260", "Typ užívateľa");
+define("LAN_MAILOUT_261", "SMTP port");
+define("LAN_MAILOUT_262", "Náhľad šablóny");
+define("LAN_MAILOUT_263", "Celkový počet príjemcov");
+define("LAN_MAILOUT_264", "Vložiť médiá");
+define("LAN_MAILOUT_265", "Čakajúce");
+define("LAN_MAILOUT_266", "Max. aktívnych");
+define("LAN_MAILOUT_267", "Vygenerovať verejný/súkromný kľúč");
+define("LAN_MAILOUT_268", "Iba vo vývojárskom režime");
+define("LAN_MAILOUT_269", "Odoslať neskôr");
+define("LAN_MAILOUT_270", "Test SMTP spojenia");
+define("LAN_MAILOUT_271", "Overenie zlyhalo pre užívateľa ([x]) a heslo ([y]):");
+define("LAN_MAILOUT_REFUSED_TOKEN_MISSING", "Operácia s poštou nebola spustená, pretože odkaz neobsahoval bezpečnostný token. Spustite ju z menu Mailout, nie zo záložky v prehliadači alebo z odkazu na inom webe.");
