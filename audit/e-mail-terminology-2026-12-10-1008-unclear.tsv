@@ -1,0 +1,102 @@
+branch	file	key	value	reason
+master	e107_languages/Slovak/Slovak.php	LAN_EMAIL_SUBS	-email-	"-email-" looks like a marker/token, usage not verified
+master	e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_195	Textové pole (email)	"(email)" probably names the HTML field type, not the word
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_36	Emaily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].	partly changed: Slovak part hyphenated, English link text [verify your email address is correct] left as is
+master	e107_languages/Slovak/admin/help/banlist.php	-	(whole file)	help page, not language constants; text is English
+master	e107_languages/Slovak/admin/help/mailout.php	-	(whole file)	help page, not language constants; text is English
+master	e107_languages/Slovak/admin/help/notify.php	-	(whole file)	help page, not language constants; text is English
+master	e107_languages/Slovak/admin/help/users.php	-	(whole file)	help page, not language constants; text is English
+master	e107_plugins/tinymce4/langs/sk.js	The URL you entered seems to be an email address...	emailovú adresu	TinyMCE JS translation, not a PHP language constant; out of scope
+master	e107_plugins/tinymce4/languages/langs/sk_SK.js	The URL you entered seems to be an email address...	emailovú adresu	TinyMCE JS translation, not a PHP language constant; out of scope
+master	translation-rules.md	-	* email nie e-mail, v emaile, nie v emaily, mn.č. emaily	old terminology rule contradicts the new one; not a language constant, not changed
+v2.3.14	e107_languages/Slovak/Slovak.php	LAN_EMAIL_SUBS	-email-	"-email-" looks like a marker/token, usage not verified
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_12	Note: Reverse DNS is currently disabled; it must be enabled to allow banning by host. Banning by IP and email address will still function normally.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_56	IP/Email, User	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_65	Turning this option on will allow you to ban users by hostname, rather then just IP or email address. <br />NOTE: This may affect pageload times on some hosts, or if a server isn't responding	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AUDIT_LOG_021	User email bounce	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_11	Resend validation email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_12	Resend all validation emails	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_13	Bounced emails deleted	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_MAIL_01	Test email sent	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_27	emails for	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_57	Send bulk SMTP emails in blocks	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_67	The email could not be sent. Please review your SMTP settings, or select another mailing method and try again.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_71	Total emails to send	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_76	Include email info in log	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_77	Email address sources	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_101	Email Detail	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_111	Email Title (not sent)	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_112	Send test email to	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_114	This is a test email, it appears that your email settings are working ok! [br][br] Regards [br] from the e107 website system.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_118	Click on proceed' to start sending emails. Click on 'cancel' to stop the run. Once complete, select another page. Unsent emails cal be viewed through the 'Mailshot status' screen	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_138	Email status	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_140	Recipient Email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_145	New email saved	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_146	Error saving email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_147	Email updated	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_149	Sender Email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_156	Maximum number of emails to send per scheduler tick	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_159	Hold email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_164	Email information not found	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_165	Confirm delete the following stored email, including any recipient records	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_171	Confirm email delete	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_179	Confirm email send	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_185	Emails added to send queue	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_187	Email [x] put on hold	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_191	Saved emails	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_201	No meaningful data for email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_202	No text in email body	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_204	No sender email address specified	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_205	Email send format error	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_220	Email ID [x] cancelled	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_221	Error cancelling email with ID [x]	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_222	Default email format	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_223	(Used for some system-generated emails)	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_225	Include images in email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_229	Email ID [x] put on hold	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_230	Error holding email with ID [x]	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_231	Bounced emails - Processing method	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_235	(Your server must forward or 'pipe' from the email address above to the script path above.)	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_237	Summary counters updated on [x] emails	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_244	Email sent:	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_247	Email information:	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_254	View templated email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_255	Templated Email, ID:	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_104	Trigger an email notification when you submit this form.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_105	Email notification triggered!	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_106	News item visibility must include 'everyone' for email notifications to work.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_109	Trigger an email notification when you submit this form.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_plugin.php	EPL_ADLAN_195	Text Box (email)	"(email)" probably names the HTML field type, not the word
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_8	Main site admin email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	CUSTSIG_21	Email Confirmation	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	CUSTSIG_22	Option to hide email	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_92	Secure signup verification -- hide password in email?	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_103	If ticked, and 'Make Clickable' (above) is also ticked, posted URLs or Email addresses are displayed as a hyperlink using text from the textboxes below. This keeps very long URLs/Emails from breaking layout.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_107	Email link replace text	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_108	text to replace email links with, image can be used by using <img> tag, with full path to image	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_128	Turning this on will convert posted URLs or Email addresses to hyperlinks	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_31	Email Verification	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_160	Check remote servers when validating email addresses.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_164	Allow users to email copy of contact email to self	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_167	Make entering an email address optional	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_174	Name for responses to emails from site	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_175	This will appear in the 'From' field of registration and other emails from this site	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_176	Email address for emails from site	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_177	Address specified for replies to emails from this site.	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_154a	If 'Admin Approval' is selected, it is recommended that you enable email notification on user signup [here].	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_202	Email and Password	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_203	Username/Email and Password	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_208	User class which can email links to items on site	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_211	Cannot make email address optional if required for validation or login	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_254	Email & Contact Info	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_262	Password in Email Confirmation	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_prefs.php	PRFLAN_267	Emailing method	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/lan_userclass2.php	UCSLAN_48	Verification by email or admin	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_36	Emaily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].	partly changed: Slovak part hyphenated, English link text [verify your email address is correct] left as is
+v2.3.14	e107_languages/Slovak/lan_user.php	USER_ERR_11	Banned email address	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/lan_user.php	USER_ERR_12	Invalid format for email address	English value (untranslated), left in English
+v2.3.14	e107_plugins/social/languages/Slovak/Slovak_front.php	LAN_SOCIAL_002	Email to someone	English value (untranslated), left in English
+v2.3.14	e107_languages/Slovak/admin/help/banlist.php	-	(whole file)	help page, not language constants; text is English
+v2.3.14	e107_languages/Slovak/admin/help/notify.php	-	(whole file)	help page, not language constants; text is English
+v2.3.14	e107_plugins/tinymce4/languages/langs/sk_SK.js	The URL you entered seems to be an email address...	emailovú adresu	TinyMCE JS translation, not a PHP language constant; out of scope
+v2.3.14	README.md	-	* email nie e-mail, v emaile, nie v emaily, mn.č. emaily	old terminology rule contradicts the new one; not a language constant, not changed

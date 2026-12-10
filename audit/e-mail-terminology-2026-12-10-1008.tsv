@@ -1,0 +1,388 @@
+branch	file	key	before	after
+master	e107_languages/Slovak/Slovak.php	LAN_EMAIL	Emailová adresa	E-mailová adresa
+master	e107_languages/Slovak/Slovak.php	LAN_ENTER_USRNAME_EMAIL	Zadajte svoje meno alebo email	Zadajte svoje meno alebo e-mail
+master	e107_languages/Slovak/admin/lan_admin.php	ADLAN_136	Email	E-mail
+master	e107_languages/Slovak/admin/lan_admin.php	ADLAN_137	Nastavenia emailu a odosielania emailov	Nastavenia e-mailu a odosielania e-mailov
+master	e107_languages/Slovak/admin/lan_admin.php	ADLAN_150	Oznamovanie udalostí emailom	Oznamovanie udalostí e-mailom
+master	e107_languages/Slovak/admin/lan_admin.php	ADLAN_SITEURL_NO_HOST	URL adresa vášho webu neobsahuje webovú adresu. Nastavte ju na úplnú adresu, ktorú používajú návštevníci, vrátane http:// alebo https://, v Admin -> Predvoľby -> Informácie o webe. Kým nie je nastavená, odkazy vytvárané tam, kde nie je žiadna prichádzajúca požiadavka, z ktorej by sa adresa dala prevziať, napríklad v emailoch odosielaných naplánovanou úlohou, sa zapisujú ako relatívne cesty a mimo webu nebudú fungovať.	URL adresa vášho webu neobsahuje webovú adresu. Nastavte ju na úplnú adresu, ktorú používajú návštevníci, vrátane http:// alebo https://, v Admin -> Predvoľby -> Informácie o webe. Kým nie je nastavená, odkazy vytvárané tam, kde nie je žiadna prichádzajúca požiadavka, z ktorej by sa adresa dala prevziať, napríklad v e-mailoch odosielaných naplánovanou úlohou, sa zapisujú ako relatívne cesty a mimo webu nebudú fungovať.
+master	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_072	Potvrdzovací email registrácie (ignoruje nastavenie vyššie)	Potvrdzovací e-mail registrácie (ignoruje nastavenie vyššie)
+master	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_077	Zmena emailovej adresy	Zmena e-mailovej adresy
+master	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_081	Odrazené emaily	Odrazené e-maily
+master	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_083	Zresetovanie odrazených emailov	Zresetovanie odrazených e-mailov
+master	e107_languages/Slovak/admin/lan_administrator.php	ADMSLAN_PERMISSION_MAIL	Písať, odosielať a spravovať hromadné emaily pre ktoréhokoľvek člena alebo triedu	Písať, odosielať a spravovať hromadné e-maily pre ktoréhokoľvek člena alebo triedu
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_5	Zadajte IP adresu, rozsah adries, emailovú adresu alebo vzor názvu hostiteľa	Zadajte IP adresu, rozsah adries, e-mailovú adresu alebo vzor názvu hostiteľa
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_10	IP / Email / Dôvod	IP / E-mail / Dôvod
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_IMPORT_ENTRY_INVALID	položka IP, email alebo host nie je použiteľná	položka IP, e-mail alebo host nie je použiteľná
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_56	IP/Email, Užívateľ	IP/E-mail, Užívateľ
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_65	Zapnutím tejto možnosti budete môcť zakazovať užívateľov podľa názvu hostiteľa, nie iba podľa IP alebo emailovej adresy.  <br />POZNÁMKA: Na niektorých hostingoch alebo ak server neodpovedá, to môže predĺžiť načítanie stránok	Zapnutím tejto možnosti budete môcť zakazovať užívateľov podľa názvu hostiteľa, nie iba podľa IP alebo e-mailovej adresy.  <br />POZNÁMKA: Na niektorých hostingoch alebo ak server neodpovedá, to môže predĺžiť načítanie stránok
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_126	IP / Email	IP / E-mail
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_ENTRY_FORMATS	Adresa (10.77.66.65, 2001:db8::1), rozsah (10.77.66.0/24, 10.77.66.1-10.77.66.100, 10.77.66.*, 2001:db8::/32), emailová adresa (user@example.com, *@example.com) alebo vzor názvu hostiteľa (*.example.com)	Adresa (10.77.66.65, 2001:db8::1), rozsah (10.77.66.0/24, 10.77.66.1-10.77.66.100, 10.77.66.*, 2001:db8::/32), e-mailová adresa (user@example.com, *@example.com) alebo vzor názvu hostiteľa (*.example.com)
+master	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_ENTRY_INVALID	Tento záznam nie je adresa, rozsah, emailová adresa ani vzor názvu hostiteľa, takže by ho nič nevynucovalo. Nebol uložený. Blok CIDR začína svojou sieťovou adresou: 10.77.66.0/24, nie 10.77.66.65/24.	Tento záznam nie je adresa, rozsah, e-mailová adresa ani vzor názvu hostiteľa, takže by ho nič nevynucovalo. Nebol uložený. Blok CIDR začína svojou sieťovou adresou: 10.77.66.0/24, nie 10.77.66.65/24.
+master	e107_languages/Slovak/admin/lan_cron.php	LAN_CRON_01_1	Otestovať email	Otestovať e-mail
+master	e107_languages/Slovak/admin/lan_cron.php	LAN_CRON_01_2	Poslať email na [eml].	Poslať e-mail na [eml].
+master	e107_languages/Slovak/admin/lan_cron.php	LAN_CRON_04_2	Spracovať opätovné spustenia pri vrátených emailoch.	Spracovať opätovné spustenia pri vrátených e-mailoch.
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AUDIT_LOG_021	Vrátený email užívateľa	Vrátený e-mail užívateľa
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AUDIT_LOG_023	Vynulovanie vrátených emailov užívateľa	Vynulovanie vrátených e-mailov užívateľa
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_11	Znova odoslať overovací email	Znova odoslať overovací e-mail
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_12	Znova odoslať všetky overovacie emaily	Znova odoslať všetky overovacie e-maily
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_USET_13	Vrátené emaily zmazané	Vrátené e-maily zmazané
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_MAIL_01	Testovací email odoslaný	Testovací e-mail odoslaný
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_MAIL_02	Hromadný email vytvorený	Hromadný e-mail vytvorený
+master	e107_languages/Slovak/admin/lan_log_messages.php	LAN_AL_MAIL_04	Podrobnosti hromadného emailu zmazané	Podrobnosti hromadného e-mailu zmazané
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_02	Z emailu	Z e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_08	Poslať email	Poslať e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_24	email(y) sú pripravené na odoslanie	e-mail(y) sú pripravené na odoslanie
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_27	emailov na	e-mailov na
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_31	Spracovávanie vyskočeného emailu	Spracovávanie vyskočeného e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_39	Emailovanie	E-mailovanie
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_45	Užívateľov email	Užívateľov e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_57	Odosielať hromadné SMTP emaily v blokoch	Odosielať hromadné SMTP e-maily v blokoch
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_67	Email sa nepodarilo odoslať. Skontrolujte nastavenia SMTP alebo vyberte iný spôsob odosielania a skúste to znova.	E-mail sa nepodarilo odoslať. Skontrolujte nastavenia SMTP alebo vyberte iný spôsob odosielania a skúste to znova.
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_71	Celkový počet emailov na odoslanie	Celkový počet e-mailov na odoslanie
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_72	Logovanie hromadných emailov	Logovanie hromadných e-mailov
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_76	Zahrnúť informácie o emaile do logu	Zahrnúť informácie o e-maile do logu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_77	Zdroje emailových adries	Zdroje e-mailových adries
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_78	Stav hromadných emailov	Stav hromadných e-mailov
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_79	Žiadne hromadné emaily na zobrazenie	Žiadne hromadné e-maily na zobrazenie
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_81	Testovací email bol úspešne odoslaný, skontrolujte, prosím, vašu emailovú schránku.	Testovací e-mail bol úspešne odoslaný, skontrolujte, prosím, vašu e-mailovú schránku.
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_82	Odoslané emaily	Odoslané e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_99	Potvrdiť opätovné odoslanie hromadného emailu	Potvrdiť opätovné odoslanie hromadného e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_101	Podrobnosti emailu	Podrobnosti e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_102	Podrobnosti hromadného emailu	Podrobnosti hromadného e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_106	Testovací email nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie emailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie emailu pre váš účet.	Testovací e-mail nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie e-mailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie e-mailu pre váš účet.
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_110	Poslať testovací email	Poslať testovací e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_111	Nadpis emailu (neodosiela sa)	Nadpis e-mailu (neodosiela sa)
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_112	Odoslať testovací email na	Odoslať testovací e-mail na
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_114	Toto je testovací email, zdá sa, že vaše nastavenia emailu fungujú správne! [br][br] S pozdravom [br] redakčný systém e107.	Toto je testovací e-mail, zdá sa, že vaše nastavenia e-mailu fungujú správne! [br][br] S pozdravom [br] redakčný systém e107.
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_116	Ozančte ak chcete zasielať emaily pomocou SMTP	Ozančte ak chcete zasielať e-maily pomocou SMTP
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_118	Kliknutím na 'pokračovať' spustíte odosielanie emailov. Kliknutím na 'zrušiť' odosielanie zastavíte. Po dokončení vyberte inú stránku. Neodoslané emaily si môžete pozrieť na obrazovke 'Stav hromadných emailov'	Kliknutím na 'pokračovať' spustíte odosielanie e-mailov. Kliknutím na 'zrušiť' odosielanie zastavíte. Po dokončení vyberte inú stránku. Neodoslané e-maily si môžete pozrieť na obrazovke 'Stav hromadných e-mailov'
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_137	Ref. emailu	Ref. e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_138	Stav emailu	Stav e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_140	Email príjemcu	E-mail príjemcu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_145	Nový email uložený	Nový e-mail uložený
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_146	Chyba pri ukladaní emailu	Chyba pri ukladaní e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_147	Email aktualizovaný	E-mail aktualizovaný
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_149	Email odosielateľa	E-mail odosielateľa
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_156	Maximálny počet emailov odoslaných pri jednom spustení plánovača	Maximálny počet e-mailov odoslaných pri jednom spustení plánovača
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_157	Hodnota závisí od viacerých faktorov, napríklad ako často sa spúšťa úloha fronty emailov v plánovači a koľko odchádzajúcej pošty prijme váš poskytovateľ. Nula = zakaždým vyprázdniť celú frontu	Hodnota závisí od viacerých faktorov, napríklad ako často sa spúšťa úloha fronty e-mailov v plánovači a koľko odchádzajúcej pošty prijme váš poskytovateľ. Nula = zakaždým vyprázdniť celú frontu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_159	Pozdržať email	Pozdržať e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_163	Upraviť/Odoslať email	Upraviť/Odoslať e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_164	Informácie o emaile sa nenašli	Informácie o e-maile sa nenašli
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_165	Potvrďte zmazanie nasledujúceho uloženého emailu vrátane záznamov o príjemcoch	Potvrďte zmazanie nasledujúceho uloženého e-mailu vrátane záznamov o príjemcoch
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_166	Všeobecná chyba pri mazaní emailu ref: [x]	Všeobecná chyba pri mazaní e-mailu ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_167	Chyba pri mazaní obsahu emailu ref: [x]	Chyba pri mazaní obsahu e-mailu ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_168	Obsah emailu zmazaný ref: [x]	Obsah e-mailu zmazaný ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_169	Chyba pri mazaní príjemcov emailu ref: [x]	Chyba pri mazaní príjemcov e-mailu ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_170	Zmazaní príjemcovia ([y]) pre email ref: [x]	Zmazaní príjemcovia ([y]) pre e-mail ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_171	Potvrdiť zmazanie emailu	Potvrdiť zmazanie e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_172	Typ/Stav emailu	Typ/Stav e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_179	Potvrdiť odoslanie emailu	Potvrdiť odoslanie e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_185	Emaily pridané do fronty na odoslanie	E-maily pridané do fronty na odoslanie
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_186	Všeobecná chyba pri pozdržaní emailu ref: [x]	Všeobecná chyba pri pozdržaní e-mailu ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_187	Email [x] pozdržaný	E-mail [x] pozdržaný
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_188	Všeobecná chyba pri odosielaní emailu ref: [x]	Všeobecná chyba pri odosielaní e-mailu ref: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_190	Vytvoriť/Odoslať email	Vytvoriť/Odoslať e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_191	Uložené emaily	Uložené e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_192	Dokončené hromadné emaily	Dokončené hromadné e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_193	Čakajúce hromadné emaily	Čakajúce hromadné e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_194	Pozdržané hromadné emaily	Pozdržané hromadné e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_201	Email neobsahuje zmysluplné údaje	E-mail neobsahuje zmysluplné údaje
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_202	Telo emailu neobsahuje žiadny text	Telo e-mailu neobsahuje žiadny text
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_204	Nie je zadaná emailová adresa odosielateľa	Nie je zadaná e-mailová adresa odosielateľa
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_205	Chyba formátu odoslania emailu	Chyba formátu odoslania e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_206	Zadané neplatné ID emailu ([x])	Zadané neplatné ID e-mailu ([x])
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_220	Email s ID [x] zrušený	E-mail s ID [x] zrušený
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_221	Chyba pri rušení emailu s ID [x]	Chyba pri rušení e-mailu s ID [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_222	Predvolený formát emailu	Predvolený formát e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_223	(Používa sa pre niektoré systémom generované emaily)	(Používa sa pre niektoré systémom generované e-maily)
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_225	Vložiť obrázky do emailu	Vložiť obrázky do e-mailu
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_229	Email s ID [x] pozdržaný	E-mail s ID [x] pozdržaný
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_230	Chyba pri pozdržaní emailu s ID [x]	Chyba pri pozdržaní e-mailu s ID [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_231	Vrátené emaily - spôsob spracovania	Vrátené e-maily - spôsob spracovania
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_235	(Váš server musí preposielať alebo 'pipe' poštu z emailovej adresy vyššie do skriptu na ceste vyššie.)	(Váš server musí preposielať alebo 'pipe' poštu z e-mailovej adresy vyššie do skriptu na ceste vyššie.)
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_236	Posledný spracovaný vrátený email	Posledný spracovaný vrátený e-mail
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_237	Súhrnné počítadlá aktualizované pre emaily: [x]	Súhrnné počítadlá aktualizované pre e-maily: [x]
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_244	Email odoslaný:	E-mail odoslaný:
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_245	Automaticky kontrolovať vrátené emaily	Automaticky kontrolovať vrátené e-maily
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_247	Informácie o emaile:	Informácie o e-maile:
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_254	Zobraziť email zo šablóny	Zobraziť e-mail zo šablóny
+master	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_255	Email zo šablóny, ID:	E-mail zo šablóny, ID:
+master	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_104	Po odoslaní tohto formulára odoslať upozornenie emailom.	Po odoslaní tohto formulára odoslať upozornenie e-mailom.
+master	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_105	Upozornenie emailom bolo odoslané!	Upozornenie e-mailom bolo odoslané!
+master	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_106	Aby upozornenia emailom fungovali, viditeľnosť článku musí zahŕňať 'všetkých'.	Aby upozornenia e-mailom fungovali, viditeľnosť článku musí zahŕňať 'všetkých'.
+master	e107_languages/Slovak/admin/lan_newspost.php	LAN_NEWS_109	Po odoslaní tohto formulára odoslať upozornenie emailom.	Po odoslaní tohto formulára odoslať upozornenie e-mailom.
+master	e107_languages/Slovak/admin/lan_notify.php	NT_LAN_2	Oznamovať emailom na	Oznamovať e-mailom na
+master	e107_languages/Slovak/admin/lan_notify.php	NM_LAN_2	Hromadné odosielanie emailov dobehlo	Hromadné odosielanie e-mailov dobehlo
+master	e107_languages/Slovak/admin/lan_notify.php	NM_LAN_3	Emailová adresa =>	E-mailová adresa =>
+master	e107_languages/Slovak/admin/lan_userclass2.php	UCSLAN_48	Po overení emailom alebo administrátorom	Po overení e-mailom alebo administrátorom
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_64	Emailová adresa	E-mailová adresa
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_69	Toto nevyzerá aká platná emailová adresa	Toto nevyzerá aká platná e-mailová adresa
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_112	Opätovné zaslanie emailu	Opätovné zaslanie e-mailu
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_116	Prosím, potvrďte opätovné zaslanie verifikačného emailu pre užívateľa -	Prosím, potvrďte opätovné zaslanie verifikačného e-mailu pre užívateľa -
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_117	Kliknutím overíte nasledujúci email:	Kliknutím overíte nasledujúci e-mail:
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_118	Otestovať email	Otestovať e-mail
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_140	Znova poslať aktivačný email pre	Znova poslať aktivačný e-mail pre
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_141	Nepodarilo sa znovu poslať aktivačný email pre	Nepodarilo sa znovu poslať aktivačný e-mail pre
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_144	Znovu odoslanie potvrdzovacieho emailu všetkým	Znovu odoslanie potvrdzovacieho e-mailu všetkým
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_147	Emailová adresa je už používaná zakázaným užívateľom	E-mailová adresa je už používaná zakázaným užívateľom
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_148	Emailová adresa je zakázaná	E-mailová adresa je zakázaná
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_149	Zmažte skontrolované emaily	Zmažte skontrolované e-maily
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_150	Zmažte všetky emaily	Zmažte všetky e-maily
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_153	Zmazať nevyhodené emaily	Zmazať nevyhodené e-maily
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_154	Vyčistiť email pre skontrolovanie	Vyčistiť e-mail pre skontrolovanie
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_155	Bolo nájdených celkom [w]  emailov.[x] vymazaných cez možnosti.[br][y] užívateľov označených ako 'odrazených' (z [z] emailov)	Bolo nájdených celkom [w]  e-mailov.[x] vymazaných cez možnosti.[br][y] užívateľov označených ako 'odrazených' (z [z] e-mailov)
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_156	Emailová adresa sa už používa	E-mailová adresa sa už používa
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_167	Overovací email ID [x] opätovne poslaný [y] na [z]	Overovací e-mail ID [x] opätovne poslaný [y] na [z]
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_169	Celkom [x] odrazených emailov vymazaných	Celkom [x] odrazených e-mailov vymazaných
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_181	Zvoľte status užívateľa a odoslanie potvrdzujúceho emailu užívateľovi	Zvoľte status užívateľa a odoslanie potvrdzujúceho e-mailu užívateľovi
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_188	Email úspešne odoslaný	E-mail úspešne odoslaný
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_189	Chyba pri odosielaní emailu	Chyba pri odosielaní e-mailu
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_224	Email odoslaný na:	E-mail odoslaný na:
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_225	Nepodarilo sa odoslať email na:	Nepodarilo sa odoslať e-mail na:
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_252	Znovu odoslať aktivačné emaily neaktivovaným  užívateľom	Znovu odoslať aktivačné e-maily neaktivovaným  užívateľom
+master	e107_languages/Slovak/admin/lan_users.php	UCSLAN_1	Zaslať overovací email	Zaslať overovací e-mail
+master	e107_languages/Slovak/admin/lan_users.php	USRLAN_RESEND_NOT_PENDING	Aktivačný email nebol odoslaný, pretože tento účet nečaká na aktiváciu.	Aktivačný e-mail nebol odoslaný, pretože tento účet nečaká na aktiváciu.
+master	e107_languages/Slovak/admin/lan_validator.php	LAN_VALIDATE_104	Neplatná emailová adresa	Neplatná e-mailová adresa
+master	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_04	Zadajte emailovú adresu:	Zadajte e-mailovú adresu:
+master	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_07	Odoslať kópiu na email:	Odoslať kópiu na e-mail:
+master	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_11	Zadaná emailová adresa nie je správna. Skontrolujte ju a zadajte znova.	Zadaná e-mailová adresa nie je správna. Skontrolujte ju a zadajte znova.
+master	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_18	Zadajte svoj email.	Zadajte svoj e-mail.
+master	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_19	Zadajte predmet svojho emailu.	Zadajte predmet svojho e-mailu.
+master	e107_languages/Slovak/lan_email.php	PAGE_NAME	Email	E-mail
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_4	Poslať email	Poslať e-mail
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_5	Email priateľovi	E-mail priateľovi
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_9	Prepáčte - email nie je možné odoslať	Prepáčte - e-mail nie je možné odoslať
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_10	Email odoslaný	E-mail odoslaný
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_11	Email odoslaný	E-mail odoslaný
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_106	Toto nie je platná emailová adresa	Toto nie je platná e-mailová adresa
+master	e107_languages/Slovak/lan_email.php	LAN_EMAIL_187	Komu odoslať email	Komu odoslať e-mail
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW4	Požiadavka na zmenu hesla už bola odoslaná, ak neobdržíte kontaktný email, oboznámte o tom hlavného administrátora.	Požiadavka na zmenu hesla už bola odoslaná, ak neobdržíte kontaktný e-mail, oboznámte o tom hlavného administrátora.
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW6	Bol vám zaslaný email s odkazom, ktorým potvrdíte vašu požiadavku na zmenu hesla.	Bol vám zaslaný e-mail s odkazom, ktorým potvrdíte vašu požiadavku na zmenu hesla.
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW13	postupujte podľa inštrukcií v emaile pre potvrdenie vášho hesla.	postupujte podľa inštrukcií v e-maile pre potvrdenie vášho hesla.
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW15	Toto neznamená, že vám bolo heslo už zmenené. Zmenu hesla musíte dokončiť cez link, ktorý ste dostali v emaile.	Toto neznamená, že vám bolo heslo už zmenené. Zmenu hesla musíte dokončiť cez link, ktorý ste dostali v e-maile.
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW16	Ak ste nežiadali o resetovanie hesla a ak to urobiť NECHCETE, jednoducho tento email ignorujte	Ak ste nežiadali o resetovanie hesla a ak to urobiť NECHCETE, jednoducho tento e-mail ignorujte
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW19	Odoslanie emailu zlyhalo	Odoslanie e-mailu zlyhalo
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW20	Odoslanie emailu úspešné	Odoslanie e-mailu úspešné
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW22	Emailová adresa zaregistrovaná na tejto stránke	E-mailová adresa zaregistrovaná na tejto stránke
+master	e107_languages/Slovak/lan_fpw.php	LAN_FPW_101	Bez obáv. Len zadajte nižšie svoju emailovú adresu a my vám pošleme pokyny pre jeho obnovenie.	Bez obáv. Len zadajte nižšie svoju e-mailovú adresu a my vám pošleme pokyny pre jeho obnovenie.
+master	e107_languages/Slovak/lan_installer.php	LANINS_080	Email administrátora	E-mail administrátora
+master	e107_languages/Slovak/lan_installer.php	LANINS_081	Zadajte svoju emailovú adresu	Zadajte svoju e-mailovú adresu
+master	e107_languages/Slovak/lan_installer.php	LANINS_086	Užívateľské meno administrátora, jeho heslo a email sú vyžadované polia. Vráťte sa na predchádzajúcu stranu a overte si, či ste zadali správne informácie.	Užívateľské meno administrátora, jeho heslo a e-mail sú vyžadované polia. Vráťte sa na predchádzajúcu stranu a overte si, či ste zadali správne informácie.
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_22	Ešte ste neaktivovali svoj účet. Mali by ste dostať email s pokynmi ako svoj účet potvrdiť. Ak nie, kliknite prosím [here].	Ešte ste neaktivovali svoj účet. Mali by ste dostať e-mail s pokynmi ako svoj účet potvrdiť. Ak nie, kliknite prosím [here].
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_27	Pokus o prihlásenie užívateľ pred reakciou na potvrdzujúci email	Pokus o prihlásenie užívateľ pred reakciou na potvrdzujúci e-mail
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_28	Emailová adresa	E-mailová adresa
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_29	Prihlasovacie meno alebo email	Prihlasovacie meno alebo e-mail
+master	e107_languages/Slovak/lan_login.php	LAN_LOGIN_36	Emaily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].	E-maily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].
+master	e107_languages/Slovak/lan_mail_handler.php	LANMAILH_6	Nenájdený emailový server.	Nenájdený e-mailový server.
+master	e107_languages/Slovak/lan_notify.php	NT_LAN_ML_1	Hromadné odoslanie emailov dokončené	Hromadné odoslanie e-mailov dokončené
+master	e107_languages/Slovak/lan_signup.php	LAN_EMAIL_04	Informácie obsiahnuté v tomto emaile uschovajte len pre vlastnú potrebu.	Informácie obsiahnuté v tomto e-maile uschovajte len pre vlastnú potrebu.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_30	Ak si neželáte zobraziť na tejto stránke vašu emailovú adresu, zvoľte prosím 'Áno' vo voľbe 'Nezobraziť emailovú adresu?'	Ak si neželáte zobraziť na tejto stránke vašu e-mailovú adresu, zvoľte prosím 'Áno' vo voľbe 'Nezobraziť e-mailovú adresu?'
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_37	Túto fázu registrácie máte za sebou. Hlavný administrátor webu musí potvrdiť vašu registráciu. Po schválení vám príde potvrdzovací email.	Túto fázu registrácie máte za sebou. Hlavný administrátor webu musí potvrdiť vašu registráciu. Po schválení vám príde potvrdzovací e-mail.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_38	Zadali ste dve odlišné emailové adresy. Zadajte prosím platnú emailovú adresu do oboch polí.	Zadali ste dve odlišné e-mailové adresy. Zadajte prosím platnú e-mailovú adresu do oboch polí.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_39	Znovu zadať email:	Znovu zadať e-mail:
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_42	Nastal technický problém, nepodarilo sa odoslať potvrdzovací email. Kontaktujte hlavného administrátora webu.	Nastal technický problém, nepodarilo sa odoslať potvrdzovací e-mail. Kontaktujte hlavného administrátora webu.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_43	Email odoslaný	E-mail odoslaný
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_44	Aktivačný email odoslaný na:	Aktivačný e-mail odoslaný na:
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_47	Znovu poslať aktivačný email	Znovu poslať aktivačný e-mail
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_48	Užívateľské meno alebo email	Užívateľské meno alebo e-mail
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_49	Ak ste sa zaregistrovali s nesprávnou adresou, zadajte novú emailovú adresu a heslo sem:	Ak ste sa zaregistrovali s nesprávnou adresou, zadajte novú e-mailovú adresu a heslo sem:
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_50	Nový email	Nový e-mail
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_60	Vyžiadané zaslanie aktivačného emailu	Vyžiadané zaslanie aktivačného e-mailu
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_72	Vďaka za registráciu na [sitename]! Práve sme vám zaslali potvrdzujúci email na [email]. Kliknite na odkaz v emaile na dokončenie registrácie a aktiváciu účtu.	Vďaka za registráciu na [sitename]! Práve sme vám zaslali potvrdzujúci e-mail na [email]. Kliknite na odkaz v e-maile na dokončenie registrácie a aktiváciu účtu.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_98	Potvrďte svoju emailovú adresu	Potvrďte svoju e-mailovú adresu
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_108	Musí byť platnou emailovou adresou	Musí byť platnou e-mailovou adresou
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_115	Náhľad aktivačného emailu	Náhľad aktivačného e-mailu
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_119	Neposielať email	Neposielať e-mail
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_121	Použite inú emailovú adresu	Použite inú e-mailovú adresu
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_REFUSED_TOKEN_MISSING	Testovací aktivačný email nebol odoslaný, pretože odkaz neobsahoval bezpečnostný token. Použite tlačidlo na registračnej stránke, nie záložku v prehliadači alebo odkaz na inom webe.	Testovací aktivačný e-mail nebol odoslaný, pretože odkaz neobsahoval bezpečnostný token. Použite tlačidlo na registračnej stránke, nie záložku v prehliadači alebo odkaz na inom webe.
+master	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_RESEND_ANSWERED	Ak tieto údaje zodpovedajú účtu, ktorý tu ešte čaká na aktiváciu, aktivačný email je na ceste. Pred ďalšou žiadosťou počkajte niekoľko minút, kým príde.	Ak tieto údaje zodpovedajú účtu, ktorý tu ešte čaká na aktiváciu, aktivačný e-mail je na ceste. Pred ďalšou žiadosťou počkajte niekoľko minút, kým príde.
+master	e107_languages/Slovak/lan_submitnews.php	SUBNEWSLAN_7	Musíte vložiť vaše meno a emailovú adresu	Musíte vložiť vaše meno a e-mailovú adresu
+master	e107_languages/Slovak/lan_upload.php	LAN_112	Emailová adresa:	E-mailová adresa:
+master	e107_languages/Slovak/lan_user.php	LAN_USER_10	Nezobrazovať email	Nezobrazovať e-mail
+master	e107_languages/Slovak/lan_user.php	LAN_USER_60	Emailová adresa:	E-mailová adresa:
+master	e107_languages/Slovak/lan_user.php	LAN_USER_73	výber obsahu/zoznamu emailov	výber obsahu/zoznamu e-mailov
+master	e107_languages/Slovak/lan_user.php	LAN_USER_83	Skryť email?	Skryť e-mail?
+master	e107_languages/Slovak/lan_user.php	LAN_USER_84	Zabráni zobrazeniu vašej emailovej adresy na tomto webe	Zabráni zobrazeniu vašej e-mailovej adresy na tomto webe
+master	e107_languages/Slovak/lan_user.php	LAN_XUP_ERRM_06	Registrácia zlyhala! Nemáme prístup k emailu užívateľa - bez emailu nie je možná registrácia.	Registrácia zlyhala! Nemáme prístup k e-mailu užívateľa - bez e-mailu nie je možná registrácia.
+master	e107_languages/Slovak/lan_user.php	USER_ERR_11	Zakázaná emailová adresa	Zakázaná e-mailová adresa
+master	e107_languages/Slovak/lan_user.php	USER_ERR_12	Neplatný formát emailovej adresy	Neplatný formát e-mailovej adresy
+master	e107_languages/Slovak/lan_usersettings.php	LAN_USET_20	Musíte si zmeniť aj heslo, ak si meníte prihlasovacie meno alebo emailovú adresu	Musíte si zmeniť aj heslo, ak si meníte prihlasovacie meno alebo e-mailovú adresu
+master	e107_languages/Slovak/lan_usersettings.php	LAN_USET_52	Potvrdzovací email bol zaslaný na [x]. Kliknite prosím na link v maily, ak chcete definitívne vymazať svoj účet.	Potvrdzovací e-mail bol zaslaný na [x]. Kliknite prosím na link v maily, ak chcete definitívne vymazať svoj účet.
+master	e107_languages/Slovak/lan_usersettings.php	LAN_USET_54	Potvrdzujúci email odoslaný	Potvrdzujúci e-mail odoslaný
+master	e107_languages/Slovak/lan_usersettings.php	LAN_USET_DELETE_EMAIL_UNSENT	Váš účet nebol zmazaný, pretože sa nepodarilo odoslať potvrdzovací email. Skúste to neskôr alebo kontaktujte administrátora webu.	Váš účet nebol zmazaný, pretože sa nepodarilo odoslať potvrdzovací e-mail. Skúste to neskôr alebo kontaktujte administrátora webu.
+master	e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_12	Pole s užívateľským emailom	Pole s užívateľským e-mailom
+master	e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_13	Pole Skryť email?	Pole Skryť e-mail?
+master	e107_plugins/alt_auth/languages/Slovak/admin_otherdb_conf.php	OTHERDB_LAN_14	Pole Emailová adresa:	Pole E-mailová adresa:
+master	e107_plugins/download/languages/Slovak/Slovak_admin.php	DOWLAN_16	Email autora	E-mail autora
+master	e107_plugins/download/languages/Slovak/Slovak_front.php	LAN_dl_30	Email autora	E-mail autora
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_47	Povoliť upozorňovanie emailom	Povoliť upozorňovanie e-mailom
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_48	Zaškrtnite, ak chcete povoliť svojim užívateľom možnosť dostať email, keď niekto odpovie na ich príspevok	Zaškrtnite, ak chcete povoliť svojim užívateľom možnosť dostať e-mail, keď niekto odpovie na ich príspevok
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_52	Zaškrtnite, ak chcete sprístupniť užívateľom sledovanie vlákien. Táto voľba odošle email užívateľovi, ktorý dané vlákno sleduje vždy, keď niekto do vlákna uloží príspevok	Zaškrtnite, ak chcete sprístupniť užívateľom sledovanie vlákien. Táto voľba odošle e-mail užívateľovi, ktorý dané vlákno sleduje vždy, keď niekto do vlákna uloží príspevok
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_53	Predpona emailu	Predpona e-mailu
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_54	Tento text bude zobrazený pred predmetom emailov posielaných z fóra	Tento text bude zobrazený pred predmetom e-mailov posielaných z fóra
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_122	Povoliť zasielanie upozornení o nahlásených príspevkoch emailom	Povoliť zasielanie upozornení o nahlásených príspevkoch e-mailom
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_177	upozornenie emailom štandardne zapnuté	upozornenie e-mailom štandardne zapnuté
+master	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_178	Nastaviť upozornenie emailom ako štandardne zapnuté	Nastaviť upozornenie e-mailom ako štandardne zapnuté
+master	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_2044	Email	E-mail
+master	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_3040	Povoliť sledovanie emailom (odošle sa email, keď sa pridá odpoveď)	Povoliť sledovanie e-mailom (odošle sa e-mail, keď sa pridá odpoveď)
+master	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_8003	Emailová notifikácia pre túto tému je zapnutá.	E-mailová notifikácia pre túto tému je zapnutá.
+master	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_8004	Emailová notifikácia je pre túto tému vypnutá.	E-mailová notifikácia je pre túto tému vypnutá.
+master	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_40	Znovu poslať aktivačný email	Znovu poslať aktivačný e-mail
+master	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_49	Email:	E-mail:
+master	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_50	Prihl.meno alebo email	Prihl.meno alebo e-mail
+master	e107_plugins/newsletter/languages/Slovak.php	NLLAN_73	Zadajte svoj email	Zadajte svoj e-mail
+master	e107_plugins/pm/languages/Slovak.php	LAN_PM_10	Odoslať mi email, keď bude táto správa prečítaná	Odoslať mi e-mail, keď bude táto správa prečítaná
+master	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_25	Aktivovať emailové upozornenie SS	Aktivovať e-mailové upozornenie SS
+master	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_26	Umožniť užívateľovi požadovať emailové upozornenie o prečítaní správy	Umožniť užívateľovi požadovať e-mailové upozornenie o prečítaní správy
+master	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_92	Testovací email odoslaný!	Testovací e-mail odoslaný!
+master	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_93	Odoslanie testovacieho emailu zlyhalo!	Odoslanie testovacieho e-mailu zlyhalo!
+master	e107_plugins/signin/languages/Slovak/Slovak_front.php	LAN_SIGNIN_EMAIL	Email:	E-mail:
+master	e107_plugins/signin/languages/Slovak/Slovak_front.php	LAN_SIGNIN_USEREMAIL	Užívateľské meno alebo email:	Užívateľské meno alebo e-mail:
+master	e107_plugins/signin/languages/Slovak/Slovak_front.php	LAN_SIGNIN_RESEND	Znova odoslať aktivačný email	Znova odoslať aktivačný e-mail
+master	e107_plugins/social/languages/Slovak/Slovak_front.php	LAN_SOCIAL_002	Poslať emailom	Poslať e-mailom
+v2.3.14	e107_languages/Slovak/Slovak.php	LAN_EMAIL	Emailová adresa	E-mailová adresa
+v2.3.14	e107_languages/Slovak/Slovak.php	LAN_ENTER_USRNAME_EMAIL	Zadajte svoje meno alebo email	Zadajte svoje meno alebo e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_admin.php	ADLAN_136	Email	E-mail
+v2.3.14	e107_languages/Slovak/admin/lan_admin.php	ADLAN_137	Nastavenia emailu a odosielania emailov	Nastavenia e-mailu a odosielania e-mailov
+v2.3.14	e107_languages/Slovak/admin/lan_admin.php	ADLAN_150	Oznamovanie udalostí emailom	Oznamovanie udalostí e-mailom
+v2.3.14	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_072	Potvrdzovací email registrácie (ignoruje nastavenie vyššie)	Potvrdzovací e-mail registrácie (ignoruje nastavenie vyššie)
+v2.3.14	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_077	Zmena emailovej adresy	Zmena e-mailovej adresy
+v2.3.14	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_081	Odrazené emaily	Odrazené e-maily
+v2.3.14	e107_languages/Slovak/admin/lan_admin_log.php	RL_LAN_083	Zresetovanie odrazených emailov	Zresetovanie odrazených e-mailov
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_5	Zadajte IP, emailovú adresu, alebo host	Zadajte IP, e-mailovú adresu, alebo host
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_10	IP / Email / Dôvod	IP / E-mail / Dôvod
+v2.3.14	e107_languages/Slovak/admin/lan_banlist.php	BANLAN_126	IP / Email	IP / E-mail
+v2.3.14	e107_languages/Slovak/admin/lan_credits.php	CRELAN_15	Plne podporovaný emailový prenos triedy pre PHP	Plne podporovaný e-mailový prenos triedy pre PHP
+v2.3.14	e107_languages/Slovak/admin/lan_cron.php	LAN_CRON_01_1	Otestovať email	Otestovať e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_cron.php	LAN_CRON_01_2	Poslať email na [eml].	Poslať e-mail na [eml].
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_02	Z emailu	Z e-mailu
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_08	Poslať email	Poslať e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_24	email(y) sú pripravené na odoslanie	e-mail(y) sú pripravené na odoslanie
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_31	Spracovávanie vyskočeného emailu	Spracovávanie vyskočeného e-mailu
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_39	Emailovanie	E-mailovanie
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_45	Užívateľov email	Užívateľov e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_81	Testovací email bol úspešne odoslaný, skontrolujte, prosím, vašu emailovú schránku.	Testovací e-mail bol úspešne odoslaný, skontrolujte, prosím, vašu e-mailovú schránku.
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_106	Testovací email nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie emailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie emailu pre váš účet.	Testovací e-mail nebol odoslaný. Zdá sa, že váš server alebo samotný web nie je správne nakonfigurovaný pre odosielanie e-mailov, prosím, skúste použiť SMTP alebo kontaktujte administrátora aby skontroloval nastavenie e-mailu pre váš účet.
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_110	Poslať testovací email	Poslať testovací e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_mailout.php	LAN_MAILOUT_116	Ozančte ak chcete zasielať emaily pomocou SMTP	Ozančte ak chcete zasielať e-maily pomocou SMTP
+v2.3.14	e107_languages/Slovak/admin/lan_notify.php	NT_LAN_2	Oznamovať emailom na	Oznamovať e-mailom na
+v2.3.14	e107_languages/Slovak/admin/lan_notify.php	NM_LAN_2	Hromadné odosielanie emailov dobehlo	Hromadné odosielanie e-mailov dobehlo
+v2.3.14	e107_languages/Slovak/admin/lan_notify.php	NM_LAN_3	Emailová adresa =>	E-mailová adresa =>
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_64	Emailová adresa	E-mailová adresa
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_69	Toto nevyzerá aká platná emailová adresa	Toto nevyzerá aká platná e-mailová adresa
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_112	Opätovné zaslanie emailu	Opätovné zaslanie e-mailu
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_116	Prosím, potvrďte opätovné zaslanie verifikačného emailu pre užívateľa -	Prosím, potvrďte opätovné zaslanie verifikačného e-mailu pre užívateľa -
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_117	Kliknutím overíte nasledujúci email:	Kliknutím overíte nasledujúci e-mail:
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_118	Otestovať email	Otestovať e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_140	Znova poslať aktivačný email pre	Znova poslať aktivačný e-mail pre
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_141	Nepodarilo sa znovu poslať aktivačný email pre	Nepodarilo sa znovu poslať aktivačný e-mail pre
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_144	Znovu odoslanie potvrdzovacieho emailu všetkým	Znovu odoslanie potvrdzovacieho e-mailu všetkým
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_147	Emailová adresa je už používaná zakázaným užívateľom	E-mailová adresa je už používaná zakázaným užívateľom
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_148	Emailová adresa je zakázaná	E-mailová adresa je zakázaná
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_149	Zmažte skontrolované emaily	Zmažte skontrolované e-maily
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_150	Zmažte všetky emaily	Zmažte všetky e-maily
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_153	Zmazať nevyhodené emaily	Zmazať nevyhodené e-maily
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_154	Vyčistiť email pre skontrolovanie	Vyčistiť e-mail pre skontrolovanie
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_155	Bolo nájdených celkom [w]  emailov.[x] vymazaných cez možnosti.<br />[y] užívateľov označených ako 'odrazených' (z [z] emailov)	Bolo nájdených celkom [w]  e-mailov.[x] vymazaných cez možnosti.<br />[y] užívateľov označených ako 'odrazených' (z [z] e-mailov)
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_156	Emailová adresa sa už používa	E-mailová adresa sa už používa
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_167	Overovací email ID [x] opätovne poslaný [y] na [z]	Overovací e-mail ID [x] opätovne poslaný [y] na [z]
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_169	Celkom [x] odrazených emailov vymazaných	Celkom [x] odrazených e-mailov vymazaných
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_181	Zvoľte status užívateľa a odoslanie potvrdzujúceho emailu užívateľovi	Zvoľte status užívateľa a odoslanie potvrdzujúceho e-mailu užívateľovi
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_188	Email úspešne odoslaný	E-mail úspešne odoslaný
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_189	Chyba pri odosielaní emailu	Chyba pri odosielaní e-mailu
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_224	Email odoslaný na:	E-mail odoslaný na:
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_225	Nepodarilo sa odoslať email na:	Nepodarilo sa odoslať e-mail na:
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	USRLAN_252	Znovu odoslať aktivačné emaily neaktivovaným  užívateľom	Znovu odoslať aktivačné e-maily neaktivovaným  užívateľom
+v2.3.14	e107_languages/Slovak/admin/lan_users.php	UCSLAN_1	Zaslať overovací email	Zaslať overovací e-mail
+v2.3.14	e107_languages/Slovak/admin/lan_validator.php	LAN_VALIDATE_104	Neplatná emailová adresa	Neplatná e-mailová adresa
+v2.3.14	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_04	Zadajte emailovú adresu:	Zadajte e-mailovú adresu:
+v2.3.14	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_07	Odoslať kópiu na email:	Odoslať kópiu na e-mail:
+v2.3.14	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_11	Zadaná emailová adresa nie je správna. Skontrolujte ju a zadajte znova.	Zadaná e-mailová adresa nie je správna. Skontrolujte ju a zadajte znova.
+v2.3.14	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_18	Zadajte svoj email.	Zadajte svoj e-mail.
+v2.3.14	e107_languages/Slovak/lan_contact.php	LAN_CONTACT_19	Zadajte predmet svojho emailu.	Zadajte predmet svojho e-mailu.
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_4	Poslať email	Poslať e-mail
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_5	Email priateľovi	E-mail priateľovi
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_9	Prepáčte - email nie je možné odoslať	Prepáčte - e-mail nie je možné odoslať
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_10	Email odoslaný	E-mail odoslaný
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_11	Email odoslaný	E-mail odoslaný
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_106	Toto nie je platná emailová adresa	Toto nie je platná e-mailová adresa
+v2.3.14	e107_languages/Slovak/lan_email.php	LAN_EMAIL_187	Komu odoslať email	Komu odoslať e-mail
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW4	Požiadavka na zmenu hesla už bola odoslaná, ak neobdržíte kontaktný email, oboznámte o tom hlavného administrátora.	Požiadavka na zmenu hesla už bola odoslaná, ak neobdržíte kontaktný e-mail, oboznámte o tom hlavného administrátora.
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW6	Bol vám zaslaný email s odkazom, ktorým potvrdíte vašu požiadavku na zmenu hesla.	Bol vám zaslaný e-mail s odkazom, ktorým potvrdíte vašu požiadavku na zmenu hesla.
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW13	postupujte podľa inštrukcií v emaile pre potvrdenie vášho hesla.	postupujte podľa inštrukcií v e-maile pre potvrdenie vášho hesla.
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW15	Toto neznamená, že vám bolo heslo už zmenené. Zmenu hesla musíte dokončiť cez link, ktorý ste dostali v emaile.	Toto neznamená, že vám bolo heslo už zmenené. Zmenu hesla musíte dokončiť cez link, ktorý ste dostali v e-maile.
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW16	Ak ste nežiadali o resetovanie hesla a ak to urobiť NECHCETE, jednoducho tento email ignorujte	Ak ste nežiadali o resetovanie hesla a ak to urobiť NECHCETE, jednoducho tento e-mail ignorujte
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW19	Odoslanie emailu zlyhalo	Odoslanie e-mailu zlyhalo
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW20	Odoslanie emailu úspešné	Odoslanie e-mailu úspešné
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW22	Emailová adresa zaregistrovaná na tejto stránke	E-mailová adresa zaregistrovaná na tejto stránke
+v2.3.14	e107_languages/Slovak/lan_fpw.php	LAN_FPW_101	Bez obáv. Len zadajte nižšie svoju emailovú adresu a my vám pošleme pokyny pre jeho obnovenie.	Bez obáv. Len zadajte nižšie svoju e-mailovú adresu a my vám pošleme pokyny pre jeho obnovenie.
+v2.3.14	e107_languages/Slovak/lan_installer.php	LANINS_080	Email administrátora	E-mail administrátora
+v2.3.14	e107_languages/Slovak/lan_installer.php	LANINS_081	Zadajte svoju emailovú adresu	Zadajte svoju e-mailovú adresu
+v2.3.14	e107_languages/Slovak/lan_installer.php	LANINS_086	Užívateľské meno administrátora, jeho heslo a email sú vyžadované polia. Vráťte sa na predchádzajúcu stranu a overte si, či ste zadali správne informácie.	Užívateľské meno administrátora, jeho heslo a e-mail sú vyžadované polia. Vráťte sa na predchádzajúcu stranu a overte si, či ste zadali správne informácie.
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_22	Ešte ste neaktivovali svoj účet. Mali by ste dostať email s pokynmi ako svoj účet potvrdiť. Ak nie, kliknite prosím [here].	Ešte ste neaktivovali svoj účet. Mali by ste dostať e-mail s pokynmi ako svoj účet potvrdiť. Ak nie, kliknite prosím [here].
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_27	Pokus o prihlásenie užívateľ pred reakciou na potvrdzujúci email	Pokus o prihlásenie užívateľ pred reakciou na potvrdzujúci e-mail
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_28	Emailová adresa	E-mailová adresa
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_29	Prihlasovacie meno alebo email	Prihlasovacie meno alebo e-mail
+v2.3.14	e107_languages/Slovak/lan_login.php	LAN_LOGIN_36	Emaily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].	E-maily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].
+v2.3.14	e107_languages/Slovak/lan_mail_handler.php	LANMAILH_6	Nenájdený emailový server.	Nenájdený e-mailový server.
+v2.3.14	e107_languages/Slovak/lan_notify.php	NT_LAN_ML_1	Hromadné odoslanie emailov dokončené	Hromadné odoslanie e-mailov dokončené
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_EMAIL_04	Informácie obsiahnuté v tomto emaile uschovajte len pre vlastnú potrebu.	Informácie obsiahnuté v tomto e-maile uschovajte len pre vlastnú potrebu.
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_30	Ak si neželáte zobraziť na tejto stránke vašu emailovú adresu, zvoľte prosím 'Áno'  vo voľbe 'Nezobraziť emailovú adresu?'	Ak si neželáte zobraziť na tejto stránke vašu e-mailovú adresu, zvoľte prosím 'Áno'  vo voľbe 'Nezobraziť e-mailovú adresu?'
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_37	Túto fázu registrácie máte za sebou. Hlavný administrátor webu musí potvrdiť vašu registráciu. Len čo to urobí, príde Vám email s oznámením, že váš účet bol aktivovaný.	Túto fázu registrácie máte za sebou. Hlavný administrátor webu musí potvrdiť vašu registráciu. Len čo to urobí, príde Vám e-mail s oznámením, že váš účet bol aktivovaný.
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_38	Zadali ste dve odlišné emailové adresy. Zadajte prosím platnú emailovou adresu do oboch polí.	Zadali ste dve odlišné e-mailové adresy. Zadajte prosím platnú e-mailovou adresu do oboch polí.
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_39	Znovu zadať email:	Znovu zadať e-mail:
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_42	Nastal technický problém, nepodarilo sa odoslať potvrdzovací email. Kontaktujte hlavného administrátora webu.	Nastal technický problém, nepodarilo sa odoslať potvrdzovací e-mail. Kontaktujte hlavného administrátora webu.
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_43	Email odoslaný	E-mail odoslaný
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_44	Aktivačný email odoslaný:	Aktivačný e-mail odoslaný:
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_47	Znovu poslať aktivačný email	Znovu poslať aktivačný e-mail
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_48	Prihlasovacie alebo email	Prihlasovacie alebo e-mail
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_49	Ak ste sa zaregistrovali s nesprávnou adresou, zadajte novú emailovú adresu a heslo sem:	Ak ste sa zaregistrovali s nesprávnou adresou, zadajte novú e-mailovú adresu a heslo sem:
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_50	Nový email	Nový e-mail
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_60	Vyžiadané zaslanie prihlasovacieho emailu	Vyžiadané zaslanie prihlasovacieho e-mailu
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_72	Vďaka za registráciu na [sitename]! Práve sme vám zaslali potvrdzujúci email na [email]. Kliknite na odkaz v emaile k dokončeniu registrácie a aktivácií účtu.	Vďaka za registráciu na [sitename]! Práve sme vám zaslali potvrdzujúci e-mail na [email]. Kliknite na odkaz v e-maile k dokončeniu registrácie a aktivácií účtu.
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_98	Potvrďte svoju emailovú adresu	Potvrďte svoju e-mailovú adresu
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_108	Musí byť platnou emailovou adresou	Musí byť platnou e-mailovou adresou
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_115	Náhľad aktivačného emailu	Náhľad aktivačného e-mailu
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_119	Neposielať email	Neposielať e-mail
+v2.3.14	e107_languages/Slovak/lan_signup.php	LAN_SIGNUP_121	Použite inú emailovú adresu	Použite inú e-mailovú adresu
+v2.3.14	e107_languages/Slovak/lan_submitnews.php	SUBNEWSLAN_7	Musíte vložiť vaše meno a emailovú adresu	Musíte vložiť vaše meno a e-mailovú adresu
+v2.3.14	e107_languages/Slovak/lan_upload.php	LAN_112	Emailová adresa:	E-mailová adresa:
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_USER_10	Nezobrazovať email	Nezobrazovať e-mail
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_USER_60	Emailová adresa:	E-mailová adresa:
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_USER_73	výber obsahu/zoznamu emailov	výber obsahu/zoznamu e-mailov
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_USER_83	Skryť email?	Skryť e-mail?
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_USER_84	Zabráni zobrazeniu vašej emailovej adresy na tomto webe	Zabráni zobrazeniu vašej e-mailovej adresy na tomto webe
+v2.3.14	e107_languages/Slovak/lan_user.php	LAN_XUP_ERRM_06	Registrácia zlyhala! Nemáme prístup k emailu užívateľa - bez emailu nie je možná registrácia.	Registrácia zlyhala! Nemáme prístup k e-mailu užívateľa - bez e-mailu nie je možná registrácia.
+v2.3.14	e107_languages/Slovak/lan_usersettings.php	LAN_USET_20	Musíte si zmeniť aj heslo, ak si meníte prihlasovacie meno alebo emailovú adresu	Musíte si zmeniť aj heslo, ak si meníte prihlasovacie meno alebo e-mailovú adresu
+v2.3.14	e107_languages/Slovak/lan_usersettings.php	LAN_112	Emailová adresa:	E-mailová adresa:
+v2.3.14	e107_languages/Slovak/lan_usersettings.php	LAN_113	Skryť email?:	Skryť e-mail?:
+v2.3.14	e107_languages/Slovak/lan_usersettings.php	LAN_USET_52	Potvrdzovací email bol zaslaný na [x]. Kliknite prosím na link v maily, ak chcete definitívne vymazať svoj účet.	Potvrdzovací e-mail bol zaslaný na [x]. Kliknite prosím na link v maily, ak chcete definitívne vymazať svoj účet.
+v2.3.14	e107_languages/Slovak/lan_usersettings.php	LAN_USET_54	Potvrdzujúci email odoslaný	Potvrdzujúci e-mail odoslaný
+v2.3.14	e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_12	Pole s užívateľským emailom	Pole s užívateľským e-mailom
+v2.3.14	e107_plugins/alt_auth/languages/Slovak/admin_alt_auth.php	LAN_ALT_13	Pole Skryť email?	Pole Skryť e-mail?
+v2.3.14	e107_plugins/alt_auth/languages/Slovak/admin_otherdb_conf.php	OTHERDB_LAN_14	Pole Emailová adresa:	Pole E-mailová adresa:
+v2.3.14	e107_plugins/download/languages/Slovak_admin.php	DOWLAN_16	Email autora	E-mail autora
+v2.3.14	e107_plugins/download/languages/Slovak_front.php	LAN_dl_30	Email autora	E-mail autora
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_47	Povoliť upozorňovanie emailom	Povoliť upozorňovanie e-mailom
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_48	Zaškrtnite, ak chcete povoliť svojim užívateľom možnosť dostať email, keď niekto odpovie na ich príspevok	Zaškrtnite, ak chcete povoliť svojim užívateľom možnosť dostať e-mail, keď niekto odpovie na ich príspevok
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_52	Zaškrtnite, ak chcete sprístupniť užívateľom sledovanie vlákien. Táto voľba odošle email užívateľovi, ktorý dané vlákno sleduje vždy, keď niekto do vlákna uloží príspevok	Zaškrtnite, ak chcete sprístupniť užívateľom sledovanie vlákien. Táto voľba odošle e-mail užívateľovi, ktorý dané vlákno sleduje vždy, keď niekto do vlákna uloží príspevok
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_53	Predpona emailu	Predpona e-mailu
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_54	Tento text bude zobrazený pred predmetom emailov posielaných z fóra	Tento text bude zobrazený pred predmetom e-mailov posielaných z fóra
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_122	Povoliť zasielanie upozornení o nahlásených príspevkoch emailom	Povoliť zasielanie upozornení o nahlásených príspevkoch e-mailom
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_177	upozornenie emailom štandardne zapnuté	upozornenie e-mailom štandardne zapnuté
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_admin.php	FORLAN_178	Nastaviť upozornenie emailom ako štandardne zapnuté	Nastaviť upozornenie e-mailom ako štandardne zapnuté
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_2044	Email	E-mail
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_3040	Povoliť sledovanie emailom (odošle sa email, keď sa pridá odpoveď)	Povoliť sledovanie e-mailom (odošle sa e-mail, keď sa pridá odpoveď)
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_8003	Emailová notifikácia pre túto tému je zapnutá.	E-mailová notifikácia pre túto tému je zapnutá.
+v2.3.14	e107_plugins/forum/languages/Slovak/Slovak_front.php	LAN_FORUM_8004	Emailová notifikácia je pre túto tému vypnutá.	E-mailová notifikácia je pre túto tému vypnutá.
+v2.3.14	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_40	Znovu poslať aktivačný email	Znovu poslať aktivačný e-mail
+v2.3.14	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_49	Email:	E-mail:
+v2.3.14	e107_plugins/login_menu/languages/Slovak.php	LAN_LOGINMENU_50	Prihl.meno alebo email	Prihl.meno alebo e-mail
+v2.3.14	e107_plugins/newsletter/languages/Slovak.php	NLLAN_73	Zadajte svoj email	Zadajte svoj e-mail
+v2.3.14	e107_plugins/pm/languages/Slovak.php	LAN_PM_10	Odoslať mi email, keď bude táto správa prečítaná	Odoslať mi e-mail, keď bude táto správa prečítaná
+v2.3.14	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_25	Aktivovať emailové upozornenie SS	Aktivovať e-mailové upozornenie SS
+v2.3.14	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_26	Umožniť užívateľovi požadovať prečítanie prijatia emailového upozornenia	Umožniť užívateľovi požadovať prečítanie prijatia e-mailového upozornenia
+v2.3.14	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_92	Testovací email odoslaný	Testovací e-mail odoslaný
+v2.3.14	e107_plugins/pm/languages/Slovak_admin.php	ADLAN_PM_93	Odoslanie testovacieho emailu zlyhalo!	Odoslanie testovacieho e-mailu zlyhalo!
+v2.3.14	e107_plugins/pm/languages/Slovak_admin_pm.php	ADLAN_PM_25	Aktivovať emailové upozornenie SS	Aktivovať e-mailové upozornenie SS
+v2.3.14	e107_plugins/pm/languages/Slovak_admin_pm.php	ADLAN_PM_26	Umožniť užívateľovi požadovať prečítanie prijatia emailového upozornenia	Umožniť užívateľovi požadovať prečítanie prijatia e-mailového upozornenia
