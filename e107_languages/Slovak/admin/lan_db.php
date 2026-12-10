@@ -4,145 +4,154 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2021/10/12 10:27:56 
+|        Last Modified: 2026/09/15 13:48:46
 |            
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.3.1 $
+|        $Revision: 2.4.0 $
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("DBLAN_1", "Záloha nastavenia jadra uložená do databázy.");
-define("DBLAN_4", "Vyberte, ak chcete skontrolovať správnosť (validitu) e107 databázy");
-define("DBLAN_5", " 3. Skontrolovať správnosť DB");
-define("DBLAN_6", "Vyberte, ak chcete optimalizovať svoju e107 databázu");
-define("DBLAN_7", " 8. Optimalizovať SQL DB");
-define("DBLAN_8", "Vyberte, ak chcete zálohovať nastavenia jadra");
-define("DBLAN_9", "Zálohovať jadro");
-define("DBLAN_10", "Nástroje databázy");
-define("DBLAN_11", "MySQL databáza [x] optimalizovaná");
-define("DBLAN_15", "Vyberte, ak chcete skontrovať dostupné aktualizácie databázy");
-define("DBLAN_16", " 4. Skontrolovať aktualizácie");
-define("DBLAN_17", "Názov preferencie");
-define("DBLAN_18", "Hodnota preferencie");
-define("DBLAN_19", "Vyberte, ak chcete priamo editovať preferencií (len pre pokročilých užívateľov)");
-define("DBLAN_20", " 9. Editor preferencií");
-define("DBLAN_22", "Prehľad a skenovanie pluginov");
-define("DBLAN_23", "Skenovanie ukončené");
-define("DBLAN_25", "Adresár");
-define("DBLAN_26", "Zahrnuté doplnky");
-define("DBLAN_27", "nainštalované");
-define("DBLAN_28", "Vyberte, ak chcete skontrolovať, či v adresári pluginov nie sú nejaké zmeny (nové e_ doplnky)");
-define("DBLAN_29", "11. Sken adresára pluginov");
-define("DBLAN_30", "Ak je pri doplnku chyba, skontroluje znaky mimo PHP opening/closing tags.");
-define("DBLAN_31", "PASS");
-define("DBLAN_33", "Nedostupné");
-define("DBLAN_34", "Neskontrolované");
-define("DBLAN_35", "Vyberte na kontrolu platnosti záznamov databázy e107");
-define("DBLAN_36", "Skontrolovať platnosť záznamov databázy");
-define("DBLAN_37", "Zvoľte tabuľku(y), ktoré skontrolovať");
-define("DBLAN_38", "Spustiť kontrolu");
-define("DBLAN_39", "Overenie záznamov databázy");
-define("DBLAN_40", "Overenie záznamov:");
-define("DBLAN_41", "tabuľka");
-define("DBLAN_43", "poznámka");
-define("DBLAN_45", "ID sa nenašlo!");
-define("DBLAN_46", "Tabuľka sa nenašla!");
-define("DBLAN_49", "Tabuľka neobsahuje žiadne záznamy, nie je čo overovať");
-define("DBLAN_50", "Overenie SQL záznamov");
-define("DBLAN_51", "Vykonať vybrané");
-define("DBLAN_52", "Zmazať duplikát");
-define("DBLAN_53", "Vyberte prosím akciu.");
-define("DBLAN_54", "Neboli nájdené žiadne chyby overenia.");
-define("DBLAN_55", "Vyberte na prehľadanie adresára shortcode/override kvôli novým shortcodom");
-define("DBLAN_56", "10. Sken override adresára");
-define("DBLAN_57", "Zoznam prepísaných shortcodov nastavený na");
-define("DBLAN_58", " 6. Export údajov");
-define("DBLAN_59", " 7. Import údajov");
-define("DBLAN_60", "Zálohovanie súborov dokončené!");
-define("DBLAN_61", "Spustenie zálohovania databázy...");
-define("DBLAN_62", "Zálohovanie databázy dokončené!");
-define("DBLAN_63", "Úplné zálohovanie webu je dokončené.");
-define("DBLAN_64", "Vyberte, ak chcete skontrolovať kódovanie databázy");
-define("DBLAN_65", " 2. Skontrolovať kódovanie");
-define("DBLAN_66", "Vyberte, ak chcete opraviť práva k súborom a adresárom");
-define("DBLAN_67", " 5. Skontrolovať práva");
-define("DBLAN_68", "Vyberte, ak chcete zálohovať databázu, súbory a adresáre");
-define("DBLAN_69", " 1. Zálohovať web");
-define("DBLAN_70", "Táto voľba vydumpuje databázu a zazipuje všetky non-core pluginy, tému webu, súbory médii a logy systému");
-define("DBLAN_71", "Prosím čakajte...");
-define("DBLAN_72", "Práva k adresárom a súborom boli aktualizované");
-define("DBLAN_73", "Oprava oprávnení súborov a adresárov");
-define("DBLAN_74", "Pripájam sa na server");
-define("DBLAN_75", "Vytváram databázu");
-define("DBLAN_76", "Vyberám databázu");
-define("DBLAN_77", "Nepodarilo sa načítať sql súbor");
-define("DBLAN_78", "Tabuľka");
-define("DBLAN_79", "Engine");
-define("DBLAN_80", "Zoradenie (collation)");
-define("DBLAN_81", "Stav");
-define("DBLAN_82", "Táto funkcia trvale upraví všetky tabuľky vašej databázy. ([database])");
-define("DBLAN_83", "[b]Dôrazne[/b] vám odporúčame, aby ste si zálohovali databázu a nastavili režim údržby.");
-define("DBLAN_84", "Poznámka:");
-define("DBLAN_85", "Konverzia môže trvať až minútu alebo aj oveľa dlhšie, podľa veľkosti vašej databázy.");
-define("DBLAN_86", "Proces konverzie môže trvať až jednu minútu alebo oveľa viac v závislosti od veľkosti vašej databázy.");
-define("DBLAN_87", "Najprv sa uistite, že ste vykonali všetky kroky procesu aktualizácie");
-define("DBLAN_88", "Základné nastavenia sú počas procesu konverzie ignorované kvôli možnosti poškodenia.");
-define("DBLAN_89", "Konverzia databázy");
-define("DBLAN_90", "Prevod tabuliek iných ako UTF8");
-define("DBLAN_91", "Prosím čakajte...");
-define("DBLAN_92", "Vaše tabuľky používajú správnu znakovú sadu.");
-define("DBLAN_93", "Databáza úspešne skonvertovaná do UTF-8.");
-define("DBLAN_94", "Uistite sa, že nasledujúci riadok pridáte do súboru e107_config.php:");
-define("DBLAN_95", "Možnosti exportu");
-define("DBLAN_97", "Tabuľky");
-define("DBLAN_98", "Počet riadkov");
-define("DBLAN_99", "Údaje tabuľky:");
-define("DBLAN_100", "Konvertovať cesty a zabaliť obrázky a xml do:");
-define("DBLAN_101", "Exportovať súbor");
-define("DBLAN_102", "Možnosti exportu");
-define("DBLAN_103", "Vložené");
-define("DBLAN_104", "Vloženie sa nepodarilo");
-define("DBLAN_105", "Batch shortcody:");
-define("DBLAN_106", "(prázdne)");
-define("DBLAN_107", "[adresár] nie je zapisovateľný");
-define("DBLAN_108", "Vytvorené:");
-define("DBLAN_109", "Skopírované:");
-define("DBLAN_110", "Nepodarilo sa skopírovať:");
-define("DBLAN_111", "Tabuľky vyzerajú v poriadku!");
-define("DBLAN_112", "Sync s Github");
-define("DBLAN_113", "Prepísať súbory");
-define("DBLAN_114", "Len v Developer režime");
-define("DBLAN_115", "Vyberte, ak chcete prepísať lokálne súbory s poslednou verziou na githube.");
-define("DBLAN_116", "Táto voľba stiahne posledný .zip súbor z githubu do");
-define("DBLAN_117", "a potom ho rozzipuje a prepíše existujúce súbory, ktoré nájde na vašom serveri. Vezme do úvahy akékoľvek vlastné názvy adresárov, ktoré ste nastavili v e107_config.php.");
-define("DBLAN_118", "Nepodarilo sa stiahnuť .zip súbor");
-define("DBLAN_119", "Záloha");
-define("DBLAN_120", "Začínam zálohovať....");
-define("DBLAN_121", "Presúvam [x] do [y].");
-define("DBLAN_REFUSED_TOKEN_MISSING", "Operácia nebola spustená, pretože odkaz neobsahoval bezpečnostný token. Spustite ju z menu Nástroje databázy, nie zo záložky v prehliadači alebo z odkazu na inom webe.");
-define("DBLAN_MULTISITE", "Multi-Site");
-define("DBLAN_MULTISITE_HELP", "Adresáre webov v e107_media/ a e107_system/: vlastný adresár tohto webu a všetky, ktoré zostali po predchádzajúcich nastaveniach alebo ich zdieľa iný web.");
-define("DBLAN_MULTISITE_CREATE", "Vytvoriť nový web");
-define("DBLAN_SITE_FOLDERS", "Adresáre webov");
-define("DBLAN_SITE_FOLDERS_HELP", "e107 ukladá nahratia a súbory za behu každého webu do adresára pomenovaného podľa hashu názvu jeho databázy a prefixu tabuliek, takže viacero webov môže zdieľať jednu kópiu e107. Adresáre nižšie sú vedľa vlastného adresára tohto webu.");
-define("DBLAN_SITE_FOLDER_COLUMN_FOLDER", "Adresár");
-define("DBLAN_SITE_FOLDER_COLUMN_STATUS", "Stav");
-define("DBLAN_SITE_FOLDER_COLUMN_FILES", "Súbory");
-define("DBLAN_SITE_FOLDER_COLUMN_NEWEST", "Najnovší súbor");
-define("DBLAN_SITE_FOLDER_COLUMN_SIZE", "Veľkosť");
-define("DBLAN_SITE_FOLDER_ACTIVE", "Používa ho tento web");
-define("DBLAN_SITE_FOLDER_KNOWN_BAD", "Známy chybný");
-define("DBLAN_SITE_FOLDER_KNOWN_BAD_HELP", "e107 v2.3.4 až v2.3.12 sem ukladalo súbory, keď konfigurácia neobsahovala site_path. Žiadny web tento adresár zámerne nepoužíva.");
-define("DBLAN_SITE_FOLDER_STRAY", "Tento web ho nepoužíva");
-define("DBLAN_SITE_FOLDER_STRAY_HELP", "Zostal po zmene názvu databázy alebo prefixu, po obnove zo zálohy alebo po úprave site_path, alebo ho používa iný web, ktorý zdieľa túto kópiu e107.");
-define("DBLAN_SITE_FOLDER_MULTISITE_CAVEAT", "Ak túto kópiu e107 zdieľa viacero webov, adresár uvedený tu môže patriť niektorému z nich. V takom prípade ho nechajte tak.");
-define("DBLAN_SITE_FOLDER_CUSTOM_LAYOUT", "Tento web uchováva svoje médiá mimo štruktúry adresárov pomenovaných podľa hashu, takže nie sú žiadne adresáre webov na porovnanie.");
-define("DBLAN_SITE_FOLDER_MERGE", "Zlúčiť do [x]");
-define("DBLAN_SITE_FOLDER_REMOVE", "Odstrániť prázdny adresár");
-define("DBLAN_SITE_FOLDER_MERGED", "Presunuté súbory z [y] do [z]: [x].");
-define("DBLAN_SITE_FOLDER_COLLISIONS", "Tieto súbory zostali v [x], pretože [y] už obsahuje súbor s rovnakým názvom:");
-define("DBLAN_SITE_FOLDER_FAILED", "Tieto súbory sa nepodarilo presunúť:");
-define("DBLAN_SITE_FOLDER_CONTENT_REFERENCES", "Obsah stále odkazuje na starý adresár jeho úplnou cestou v: [x]. Tieto položky je potrebné upraviť ručne.");
-define("DBLAN_SITE_FOLDER_REMOVED", "Adresár [x] bol odstránený.");
-define("DBLAN_SITE_FOLDER_REMOVE_FAILED", "Adresár [x] stále obsahuje súbory a nebol odstránený.");
-define("DBLAN_OPTIMIZE_TABLE_FAILED", "Tabuľka [x] nebola optimalizovaná: [y]");
+
+
+
+return [
+    'DBLAN_1' => "Záloha nastavenia jadra uložená do databázy.",
+    'DBLAN_4' => "Vyberte, ak chcete skontrolovať správnosť (validitu) e107 databázy",
+    'DBLAN_5' => " 3. Skontrolovať správnosť DB",
+    'DBLAN_6' => "Vyberte, ak chcete optimalizovať svoju e107 databázu",
+    'DBLAN_7' => " 8. Optimalizovať SQL DB",
+    'DBLAN_8' => "Vyberte, ak chcete zálohovať nastavenia jadra",
+    'DBLAN_9' => "Zálohovať jadro",
+    'DBLAN_10' => "Nástroje databázy",
+    'DBLAN_11' => "MySQL databáza [x] optimalizovaná",
+    'DBLAN_15' => "Vyberte, ak chcete skontrovať dostupné aktualizácie databázy",
+    'DBLAN_16' => " 4. Skontrolovať aktualizácie",
+    'DBLAN_17' => "Názov preferencie",
+    'DBLAN_18' => "Hodnota preferencie",
+    'DBLAN_19' => "Vyberte, ak chcete priamo editovať preferencií (len pre pokročilých užívateľov)",
+    'DBLAN_20' => " 9. Editor preferencií",
+    'DBLAN_22' => "Prehľad a skenovanie pluginov",
+    'DBLAN_23' => "Skenovanie ukončené",
+    'DBLAN_25' => "Adresár",
+    'DBLAN_26' => "Zahrnuté doplnky",
+    'DBLAN_27' => "nainštalované",
+    'DBLAN_28' => "Vyberte, ak chcete skontrolovať, či v adresári pluginov nie sú nejaké zmeny (nové e_ doplnky)",
+    'DBLAN_29' => "11. Sken adresára pluginov",
+    'DBLAN_30' => "Ak je pri doplnku chyba, skontroluje znaky mimo PHP opening/closing tags.",
+    'DBLAN_31' => "PASS",
+    'DBLAN_33' => "Nedostupné",
+    'DBLAN_34' => "Neskontrolované",
+    'DBLAN_35' => "Vyberte na kontrolu platnosti záznamov databázy e107",
+    'DBLAN_36' => "Skontrolovať platnosť záznamov databázy",
+    'DBLAN_37' => "Zvoľte tabuľku(y), ktoré skontrolovať",
+    'DBLAN_38' => "Spustiť kontrolu",
+    'DBLAN_39' => "Overenie záznamov databázy",
+    'DBLAN_40' => "Overenie záznamov:",
+    'DBLAN_41' => "tabuľka",
+    'DBLAN_43' => "poznámka",
+    'DBLAN_45' => "ID sa nenašlo!",
+    'DBLAN_46' => "Tabuľka sa nenašla!",
+    'DBLAN_49' => "Tabuľka neobsahuje žiadne záznamy, nie je čo overovať",
+    'DBLAN_50' => "Overenie SQL záznamov",
+    'DBLAN_51' => "Vykonať vybrané",
+    'DBLAN_52' => "Zmazať duplikát",
+    'DBLAN_53' => "Vyberte prosím akciu.",
+    'DBLAN_54' => "Neboli nájdené žiadne chyby overenia.",
+    'DBLAN_55' => "Vyberte na prehľadanie adresára shortcode/override kvôli novým shortcodom",
+    'DBLAN_56' => "10. Sken override adresára",
+    'DBLAN_57' => "Zoznam prepísaných shortcodov nastavený na",
+    'DBLAN_58' => " 6. Export údajov",
+    'DBLAN_59' => " 7. Import údajov",
+    'DBLAN_60' => "Zálohovanie súborov dokončené!",
+    'DBLAN_61' => "Spustenie zálohovania databázy...",
+    'DBLAN_62' => "Zálohovanie databázy dokončené!",
+    'DBLAN_63' => "Úplné zálohovanie webu je dokončené.",
+    'DBLAN_64' => "Vyberte, ak chcete skontrolovať kódovanie databázy",
+    'DBLAN_65' => " 2. Skontrolovať kódovanie",
+    'DBLAN_66' => "Vyberte, ak chcete opraviť práva k súborom a adresárom",
+    'DBLAN_67' => " 5. Skontrolovať práva",
+    'DBLAN_68' => "Vyberte, ak chcete zálohovať databázu, súbory a adresáre",
+    'DBLAN_69' => " 1. Zálohovať web",
+    'DBLAN_70' => "Táto voľba vydumpuje databázu a zazipuje všetky non-core pluginy, tému webu, súbory médii a logy systému",
+    'DBLAN_71' => "Prosím čakajte...",
+    'DBLAN_72' => "Práva k adresárom a súborom boli aktualizované",
+    'DBLAN_73' => "Oprava oprávnení súborov a adresárov",
+    'DBLAN_74' => "Pripájam sa na server",
+    'DBLAN_75' => "Vytváram databázu",
+    'DBLAN_76' => "Vyberám databázu",
+    'DBLAN_77' => "Nepodarilo sa načítať sql súbor",
+    'DBLAN_78' => "Tabuľka",
+    'DBLAN_79' => "Engine",
+    'DBLAN_80' => "Zoradenie (collation)",
+    'DBLAN_81' => "Stav",
+    'DBLAN_82' => "Táto funkcia trvale upraví všetky tabuľky vašej databázy. ([database])",
+    'DBLAN_83' => "[b]Dôrazne[/b] vám odporúčame, aby ste si zálohovali databázu a nastavili režim údržby.",
+    'DBLAN_84' => "Poznámka:",
+    'DBLAN_85' => "Konverzia môže trvať až minútu alebo aj oveľa dlhšie, podľa veľkosti vašej databázy.",
+    'DBLAN_86' => "Konverzia nefunguje so serializovanými poľami.",
+    'DBLAN_87' => "Najprv sa uistite, že ste vykonali všetky kroky procesu aktualizácie",
+    'DBLAN_88' => "Základné nastavenia sú počas procesu konverzie ignorované kvôli možnosti poškodenia.",
+    'DBLAN_89' => "Konverzia databázy",
+    'DBLAN_90' => "Prevod tabuliek iných ako UTF8",
+    'DBLAN_91' => "Prosím čakajte...",
+    'DBLAN_92' => "Vaše tabuľky používajú správnu znakovú sadu.",
+    'DBLAN_93' => "Databáza úspešne skonvertovaná do UTF-8.",
+    'DBLAN_94' => "Uistite sa, že nasledujúci riadok pridáte do súboru e107_config.php:",
+    'DBLAN_95' => "Možnosti exportu",
+    'DBLAN_97' => "Tabuľky",
+    'DBLAN_98' => "Počet riadkov",
+    'DBLAN_99' => "Údaje tabuľky:",
+    'DBLAN_100' => "Konvertovať cesty a zabaliť obrázky a xml do:",
+    'DBLAN_101' => "Exportovať súbor",
+    'DBLAN_102' => "Možnosti exportu",
+    'DBLAN_103' => "Vložené",
+    'DBLAN_104' => "Vloženie sa nepodarilo",
+    'DBLAN_105' => "Batch shortcody:",
+    'DBLAN_106' => "(prázdne)",
+    'DBLAN_107' => "[adresár] nie je zapisovateľný",
+    'DBLAN_108' => "Vytvorené:",
+    'DBLAN_109' => "Skopírované:",
+    'DBLAN_110' => "Nepodarilo sa skopírovať:",
+    'DBLAN_111' => "Tabuľky vyzerajú v poriadku!",
+    'DBLAN_112' => "Sync s Github",
+    'DBLAN_113' => "Prepísať súbory",
+    'DBLAN_114' => "Len v Developer režime",
+    'DBLAN_115' => "Vyberte, ak chcete prepísať lokálne súbory s poslednou verziou na githube.",
+    'DBLAN_116' => "Táto voľba stiahne posledný .zip súbor z githubu do",
+    'DBLAN_117' => "a potom ho rozzipuje a prepíše existujúce súbory, ktoré nájde na vašom serveri. Vezme do úvahy akékoľvek vlastné názvy adresárov, ktoré ste nastavili v e107_config.php.",
+    'DBLAN_118' => "Nepodarilo sa stiahnuť .zip súbor",
+    'DBLAN_119' => "Záloha",
+    'DBLAN_120' => "Začínam zálohovať....",
+    'DBLAN_121' => "Presúvam [x] do [y].",
+    'DBLAN_REFUSED_TOKEN_MISSING' => "Operácia nebola spustená, pretože odkaz neobsahoval bezpečnostný token. Spustite ju z menu Nástroje databázy, nie zo záložky v prehliadači alebo z odkazu na inom webe.",
+    'DBLAN_MULTISITE' => "Multi-Site",
+    'DBLAN_MULTISITE_HELP' => "Adresáre webov v e107_media/ a e107_system/: vlastný adresár tohto webu a všetky, ktoré zostali po predchádzajúcich nastaveniach alebo ich zdieľa iný web.",
+    'DBLAN_MULTISITE_CREATE' => "Vytvoriť nový web",
+    'DBLAN_SITE_FOLDERS' => "Adresáre webov",
+    'DBLAN_SITE_FOLDERS_HELP' => "e107 ukladá nahratia a súbory za behu každého webu do adresára pomenovaného podľa hashu názvu jeho databázy a prefixu tabuliek, takže viacero webov môže zdieľať jednu kópiu e107. Adresáre nižšie sú vedľa vlastného adresára tohto webu.",
+    'DBLAN_SITE_FOLDER_COLUMN_FOLDER' => "Adresár",
+    'DBLAN_SITE_FOLDER_COLUMN_STATUS' => "Stav",
+    'DBLAN_SITE_FOLDER_COLUMN_FILES' => "Súbory",
+    'DBLAN_SITE_FOLDER_COLUMN_NEWEST' => "Najnovší súbor",
+    'DBLAN_SITE_FOLDER_COLUMN_SIZE' => "Veľkosť",
+    'DBLAN_SITE_FOLDER_ACTIVE' => "Používa ho tento web",
+    'DBLAN_SITE_FOLDER_KNOWN_BAD' => "Známy chybný",
+    'DBLAN_SITE_FOLDER_KNOWN_BAD_HELP' => "e107 v2.3.4 až v2.3.12 sem ukladalo súbory, keď konfigurácia neobsahovala site_path. Žiadny web tento adresár zámerne nepoužíva.",
+    'DBLAN_SITE_FOLDER_STRAY' => "Tento web ho nepoužíva",
+    'DBLAN_SITE_FOLDER_STRAY_HELP' => "Zostal po zmene názvu databázy alebo prefixu, po obnove zo zálohy alebo po úprave site_path, alebo ho používa iný web, ktorý zdieľa túto kópiu e107.",
+    'DBLAN_SITE_FOLDER_MULTISITE_CAVEAT' => "Ak túto kópiu e107 zdieľa viacero webov, adresár uvedený tu môže patriť niektorému z nich. V takom prípade ho nechajte tak.",
+    'DBLAN_SITE_FOLDER_CUSTOM_LAYOUT' => "Tento web uchováva svoje médiá mimo štruktúry adresárov pomenovaných podľa hashu, takže nie sú žiadne adresáre webov na porovnanie.",
+    'DBLAN_SITE_FOLDER_MERGE' => "Zlúčiť do [x]",
+    'DBLAN_SITE_FOLDER_REMOVE' => "Odstrániť prázdny adresár",
+    'DBLAN_SITE_FOLDER_MERGED' => "Presunuté súbory z [y] do [z]: [x].",
+    'DBLAN_SITE_FOLDER_COLLISIONS' => "Tieto súbory zostali v [x], pretože [y] už obsahuje súbor s rovnakým názvom:",
+    'DBLAN_SITE_FOLDER_FAILED' => "Tieto súbory sa nepodarilo presunúť:",
+    'DBLAN_SITE_FOLDER_CONTENT_REFERENCES' => "Obsah stále odkazuje na starý adresár jeho úplnou cestou v: [x]. Tieto položky je potrebné upraviť ručne.",
+    'DBLAN_SITE_FOLDER_REMOVED' => "Adresár [x] bol odstránený.",
+    'DBLAN_SITE_FOLDER_REMOVE_FAILED' => "Adresár [x] stále obsahuje súbory a nebol odstránený.",
+    'DBLAN_OPTIMIZE_TABLE_FAILED' => "Tabuľka [x] nebola optimalizovaná: [y]",
+    'DBLAN_HTTP_CONTENT' => "Obsah cez http://",
+    'DBLAN_HTTP_CONTENT_HELP' => "Zobrazí tabuľky, ktorých obsah stále vkladá vlastnú adresu tohto webu cez http://, čo prehliadače na webe s HTTPS blokujú alebo pri tom zobrazujú varovanie. Nič sa nemení.",
+    'DBLAN_HTTP_CONTENT_FOUND' => "Obsah stále vkladá jednu z adries [y] v: [x]. Tieto položky je potrebné ručne upraviť tak, aby používali https:// alebo relatívnu adresu.",
+    'DBLAN_HTTP_CONTENT_NONE' => "Žiadny obsah v [x] nevkladá vlastnú adresu tohto webu cez http://. Ostatné tabuľky pluginov a súbory tém neboli skontrolované.",
+];

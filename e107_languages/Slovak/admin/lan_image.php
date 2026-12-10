@@ -4,190 +4,197 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2023/12/05 10:24:52 
+|        Last Modified: 2026/09/15 13:48:46
 |            
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.3.3 $
+|        $Revision: 2.4.0 $
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("LAN_IMA_M_01", "Knižnica médií");
-define("LAN_IMA_M_02", "Nahratie/import médií");
-define("LAN_IMA_M_03", "Kategórie médií");
-define("LAN_IMA_M_04", "Pridať kategóriu");
-define("LAN_IMA_M_05", "Avatary");
-define("LAN_IMA_001", "Úpravy nie sú povolené.");
-define("LAN_IMA_002", "Na otočenie nie je dostatok pamäte");
-define("LAN_IMA_003", "Otočený");
-define("LAN_IMA_004", "Veľkosť upravená");
-define("LAN_IMA_FILE_KEPT_OUTSIDE_MEDIA", "[x] sa nachádza mimo adresára médií, preto bol ponechaný.");
-define("LAN_IMA_FILE_KEPT_OUTSIDE_AVATARS", "[x] sa nachádza mimo adresára avatarov, preto bol ponechaný.");
-define("IMALAN_1", "Povoliť zasielanie obrázkov");
-define("IMALAN_2", "Zobrazovať obrázky, použije sa pre celý web (i v komentároch, apod.), ktoré boli vložené  pomocou [img] BBCode");
-define("IMALAN_3", "Metóda zmeny veľkosti");
-define("IMALAN_4", "Metóda používaná pre zmenu veľkosti obrázkov, buď GD1/2 library alebo ImageMagick");
-define("IMALAN_5", "Cesta k ImageMagick (ak je zvolené)");
-define("IMALAN_6", "Celá cesta k ImageMagick Convert utility");
-define("IMALAN_7", "Nastavenie obrázkov");
-define("IMALAN_8", "Aktualizovať nastavenia obrázkov");
-define("IMALAN_9", "Nastavenie obrázkov aktualizované");
-define("IMALAN_10", "Trieda zasielania obrázkov");
-define("IMALAN_11", "Obmedzí možnosť zasielania obrázokv (ak je aktivované) len pre určitú triedu užívateľov");
-define("IMALAN_12", "Vypnutá metóda obrázkov");
-define("IMALAN_13", "Čo robiť s poslaným obrázkom, ak je zasielanie zablokované");
-define("IMALAN_14", "Ukázať URL obrázka");
-define("IMALAN_15", "Neukázať nič");
-define("IMALAN_18", "Nahraté avatary");
-define("IMALAN_20", "Nič sa nezmenilo");
-define("IMALAN_21", "Používa");
-define("IMALAN_22", "Obrázok nie je používaný");
-define("IMALAN_23", "Avatary");
-define("IMALAN_24", "Fotografie");
-define("IMALAN_25", "Kliknite sem pre zmazanie všetkých nepoužívaných obrázkov");
-define("IMALAN_26", "obrázok(y) zmazaný(é)");
-define("IMALAN_28", "zmazaný");
-define("IMALAN_29", "Žiadne obrázky");
-define("IMALAN_36", "Over veľkosť a prístup avatara");
-define("IMALAN_37", "Overenie avatara");
-define("IMALAN_38", "Maximálna povolená šírka");
-define("IMALAN_39", "Maximálna povolená výška");
-define("IMALAN_40", "Príliš široký");
-define("IMALAN_41", "Príliš vysoký");
-define("IMALAN_42", "NENÁJDENÉ");
-define("IMALAN_45", "NENÁJDENÉ");
-define("IMALAN_46", "Príliš veľký");
-define("IMALAN_47", "Celkový počet uploadovaných avatarov");
-define("IMALAN_48", "Celkový počet externých avatarov");
-define("IMALAN_49", "Užívatelia s avatarmi");
-define("IMALAN_50", "Spolu");
-define("IMALAN_51", "Avatar pre");
-define("IMALAN_52", "Cesta k ImageMagick sa zdá byť nesprávna");
-define("IMALAN_53", "Cesta k ImageMagick sa zdá byť správna, no konvertovaný súbor nie je asi platný");
-define("IMALAN_54", "inštalovaná GD verzia:");
-define("IMALAN_55", "Nenainštalované");
-define("IMALAN_56", "Kliknite a vyberte");
-define("IMALAN_57", "Obrázok je príliš veľký - kliknutím zväčšíte");
-define("IMALAN_62", "Dôvod");
-define("IMALAN_65", "Nič nenájdené");
-define("IMALAN_66", "Meno súboru");
-define("IMALAN_68", "Zatvoriť");
-define("IMALAN_69", "Adresár");
-define("IMALAN_70", "Našiel sa nesystémový adresár!");
-define("IMALAN_72", "Ikony");
-define("IMALAN_73", "Kvalita náhľadov");
-define("IMALAN_74", "Nastavte čo najnižšie, kým nie je viditeľná strata kvality. Max. 100");
-define("IMALAN_75", "Šírka avatara");
-define("IMALAN_76", "Avatary budú obmedzené na tieto rozmery (v pixeloch)");
-define("IMALAN_77", "Výška avatara");
-define("IMALAN_78", "Všeobecné");
-define("IMALAN_79", "Rozmery pri zmene veľkosti obrázka");
-define("IMALAN_80", "Aktivácia vodoznaku");
-define("IMALAN_81", "Všetky obrázky so šírkou alebo výškou väčšou ako táto hodnota dostanú pri zmene veľkosti vodoznak.");
-define("IMALAN_82", "Text vodoznaku");
-define("IMALAN_83", "Voliteľný text vodoznaku");
-define("IMALAN_84", "Písmo vodoznaku");
-define("IMALAN_85", "Voliteľné písmo vodoznaku. Ďalšie písma .ttf nahrajte do adresára /fonts vo vašej téme.");
-define("IMALAN_86", "Veľkosť vodoznaku");
-define("IMALAN_87", "Veľkosť písma v bodoch");
-define("IMALAN_88", "Umiestnenie vodoznaku");
-define("IMALAN_89", "Vodoznak");
-define("IMALAN_90", "Okraj vodoznaku");
-define("IMALAN_91", "Vzdialenosť vodoznaku od okraja obrázka.");
-define("IMALAN_92", "Farba vodoznaku");
-define("IMALAN_93", "Farba vodoznaku, napr. 000000");
-define("IMALAN_94", "Farba tieňa vodoznaku");
-define("IMALAN_95", "Farba tieňa vodoznaku, napr. ffffff");
-define("IMALAN_96", "Priehľadnosť vodoznaku");
-define("IMALAN_97", "Zadajte číslo od 1 do 100");
-define("IMALAN_98", "Predvolený účet YouTube");
-define("IMALAN_99", "Používa prehliadač YouTube v Správcovi médií. Zadajte názov účtu, napr. e107inc");
-define("IMALAN_100", "Zobraziť súvisiace videá");
-define("IMALAN_101", "Zobraziť informácie o videu");
-define("IMALAN_102", "Predvolene zobraziť skryté titulky");
-define("IMALAN_103", "Použiť nenápadné logo (Modest Branding)");
-define("IMALAN_104", "Responzívny YouTube bbcode");
-define("IMALAN_105", "Zmeniť veľkosť obrázkov pri importe médií");
-define("IMALAN_106", "Nechajte prázdne pre vypnutie");
-define("IMALAN_107", "Z údajov o nahratí sa nepodarilo vytvoriť cestu");
-define("IMALAN_108", "Súbor sa nepodarilo presunúť z [x] do [y]");
-define("IMALAN_109", "Nepodarilo sa získať cestu");
-define("IMALAN_110", "Cesta");
-define("IMALAN_111", "Nepodarilo sa zistiť mime-type ([x]). Nahratie zlyhalo.");
-define("IMALAN_112", "Nepodarilo sa vytvoriť adresár ([x]).");
-define("IMALAN_113", "Vyhľadávanie nových médií (obrázky, videá, súbory) v adresári:");
-define("IMALAN_114", "Nenašli sa žiadne médiá! Nahrajte prosím nejaké súbory.");
-define("IMALAN_115", "Nadpis (interné použitie)");
-define("IMALAN_116", "Popisok (viditeľný verejne)");
-define("IMALAN_118", "Mime-type");
-define("IMALAN_119", "Veľkosť súboru");
-define("IMALAN_120", "Rozmery");
-define("IMALAN_121", "Náhľad");
-define("IMALAN_122", "[x] sa nepodarilo premenovať. Skontrolujte oprávnenia súboru.");
-define("IMALAN_123", "Importovať do kategórie:");
-define("IMALAN_124", "Importovať vybrané súbory");
-define("IMALAN_125", "Zmazať vybrané súbory");
-define("IMALAN_126", "Označte prosím aspoň jeden súbor.");
-define("IMALAN_127", "Nepodarilo sa získať informácie o súbore z:");
-define("IMALAN_128", "Importujú sa médiá:");
-define("IMALAN_129", "Chystáte sa zmazať [x] záznamov a <strong>VŠETKY PRÍSLUŠNÉ SÚBORY</strong>! Pre pokračovanie prosím potvrďte!");
-define("IMALAN_130", "Predchádzajúca stránka");
-define("IMALAN_131", "Ďalšia stránka");
-define("IMALAN_132", "Štítky/Kľúčové slová");
-define("IMALAN_133", "Vpravo dole");
-define("IMALAN_134", "Vľavo dole");
-define("IMALAN_135", "Vpravo hore");
-define("IMALAN_136", "Vľavo hore");
-define("IMALAN_137", "Stred");
-define("IMALAN_138", "Vpravo");
-define("IMALAN_139", "Vľavo");
-define("IMALAN_140", "Hore");
-define("IMALAN_141", "Dole");
-define("IMALAN_142", "Dlaždice");
-define("IMALAN_143", "Obrázok");
-define("IMALAN_144", "Súbor");
-define("IMALAN_145", "From your computer");
-define("IMALAN_146", "Bez podpory HTML5.");
-define("IMALAN_147", "From a remote location");
-define("IMALAN_148", "URL adresa obrázka/súboru");
-define("IMALAN_149", "Spustiť nahrávanie");
-define("IMALAN_150", "Nahrať súbor");
-define("IMALAN_151", "Vybrať z knižnice");
-define("IMALAN_152", "Vzhľad");
-define("IMALAN_153", "Obrázok sa používa");
-define("IMALAN_154", "Nepoužíva sa");
-define("IMALAN_155", "Adresár s predvolenými avatarmi");
-define("IMALAN_156", "Zmazať všetky nepoužívané obrázky");
-define("IMALAN_157", "Obtekanie textu");
-define("IMALAN_158", "Okraj vľavo");
-define("IMALAN_159", "Okraj vpravo");
-define("IMALAN_160", "Okraj hore");
-define("IMALAN_161", "Okraj dole");
-define("IMALAN_162", "Zobrazujú sa obrázky [x] - [y] z [z].");
-define("IMALAN_163", "Video");
-define("IMALAN_164", "Vymazané ikony so Správcu médií");
-define("IMALAN_165", "Žiadne obrázky");
-define("IMALAN_166", "Nahrať obrázky alebo súbory");
-define("IMALAN_167", "Choose file");
-define("IMALAN_168", "Kliknutím na avatar ho zmeníte");
-define("IMALAN_169", "Nie sú dostupné žiadne avatary");
-define("IMALAN_170", "Vybrať tento avatar");
-define("IMALAN_171", "Upozornenie iba pre administrátorov: Adresár");
-define("IMALAN_172", "je prázdny. Nahrajte do tohto adresára niekoľko predvolených avatarov, z ktorých si užívatelia môžu vyberať.");
-define("IMALAN_173", "Nenašiel sa žiadny vlastník média.");
-define("IMALAN_174", "Vyhľadávanie na YouTube vyžaduje (bezplatný) API kľúč YouTube v3.[br]Kľúč nie je potrebný, ak nechcete vyhľadávať podľa kľúčových slov, playlistov alebo kanálov.[br]Priame vloženie URL adresy videa z YouTube do poľa vyššie funguje aj bez API kľúča.[br][x]");
-define("IMALAN_175", "Hľadať na YouTube. Pre konkrétne video/playlist/kanál sem vložte akúkoľvek URL adresu z YouTube");
-define("IMALAN_176", "Pri získavaní súboru nastal problém");
-define("IMALAN_177", "Kliknite sem pre viac informácií a zadanie API kľúča");
-define("IMALAN_178", "Adresár avatarov (výber užívateľom)");
-define("IMALAN_179", "Adresár avatarov (súkromné)");
-define("IMALAN_180", "O bytov nájdené v:");
-define("IMALAN_181", "Odstráňte, než sa bude pokračovať.");
-define("IMALAN_182", "Pri importe konvertovať na jpeg");
-define("IMALAN_183", "Súbory PNG a GIF sa automaticky skonvertujú do formátu jpeg. (okrem ikon)");
-define("IMALAN_184", "Predvolená veľkosť obrázkov");
-define("IMALAN_185", "Maximálna výška v pixeloch");
-define("IMALAN_186", "Zadajte nejaký text, aby fungovalo vyhľadávanie");
-define("IMALAN_187", "Konvertovať na formáť webp počas importu");
-define("IMALAN_188", "Konvertovať na formáť webp počas zobrazenia");
-define("IMALAN_189", "JPEG, PNG a GIF súbory budú automaticky konvertované na webp formát (ikony sú vylúčené)");
-define("IMALAN_190", "Import tohto typu súboru nie je povolený.");
+// Menu
+
+return [
+    'LAN_IMA_M_01' => "Knižnica médií",
+    'LAN_IMA_M_02' => "Nahratie/import médií",
+    'LAN_IMA_M_03' => "Kategórie médií",
+    'LAN_IMA_M_04' => "Pridať kategóriu",
+    'LAN_IMA_M_05' => "Avatary",
+    'LAN_IMA_001' => "Úpravy nie sú povolené.",
+    'LAN_IMA_002' => "Na otočenie nie je dostatok pamäte",
+    'LAN_IMA_003' => "Otočený",
+    'LAN_IMA_004' => "Veľkosť upravená",
+    'LAN_IMA_FILE_KEPT_OUTSIDE_MEDIA' => "[x] sa nachádza mimo adresára médií, preto bol ponechaný.",
+    'LAN_IMA_FILE_KEPT_OUTSIDE_AVATARS' => "[x] sa nachádza mimo adresára avatarov, preto bol ponechaný.",
+    'IMALAN_1' => "Povoliť zasielanie obrázkov",
+    'IMALAN_2' => "Zobrazovať obrázky, použije sa pre celý web (i v komentároch, apod.), ktoré boli vložené  pomocou [img] BBCode",
+    'IMALAN_3' => "Metóda zmeny veľkosti",
+    'IMALAN_4' => "Metóda používaná pre zmenu veľkosti obrázkov, buď GD1/2 library alebo ImageMagick",
+    'IMALAN_5' => "Cesta k ImageMagick (ak je zvolené)",
+    'IMALAN_6' => "Celá cesta k ImageMagick Convert utility",
+    'IMALAN_7' => "Nastavenie obrázkov",
+    'IMALAN_8' => "Aktualizovať nastavenia obrázkov",
+    'IMALAN_9' => "Nastavenie obrázkov aktualizované",
+    'IMALAN_10' => "Trieda zasielania obrázkov",
+    'IMALAN_11' => "Obmedzí možnosť zasielania obrázokv (ak je aktivované) len pre určitú triedu užívateľov",
+    'IMALAN_12' => "Vypnutá metóda obrázkov",
+    'IMALAN_13' => "Čo robiť s poslaným obrázkom, ak je zasielanie zablokované",
+    'IMALAN_14' => "Ukázať URL obrázka",
+    'IMALAN_15' => "Neukázať nič",
+    'IMALAN_18' => "Nahraté avatary",
+    'IMALAN_20' => "Nič sa nezmenilo",
+    'IMALAN_21' => "Používa",
+    'IMALAN_22' => "Obrázok nie je používaný",
+    'IMALAN_23' => "Avatary",
+    'IMALAN_24' => "Fotografie",
+    'IMALAN_25' => "Kliknite sem pre zmazanie všetkých nepoužívaných obrázkov",
+    'IMALAN_26' => "obrázok(y) zmazaný(é)",
+    'IMALAN_28' => "zmazaný",
+    'IMALAN_29' => "Žiadne obrázky",
+    'IMALAN_36' => "Over veľkosť a prístup avatara",
+    'IMALAN_37' => "Overenie avatara",
+    'IMALAN_38' => "Maximálna povolená šírka",
+    'IMALAN_39' => "Maximálna povolená výška",
+    'IMALAN_40' => "Príliš široký",
+    'IMALAN_41' => "Príliš vysoký",
+    'IMALAN_42' => "NENÁJDENÉ",
+    'IMALAN_45' => "NENÁJDENÉ",
+    'IMALAN_46' => "Príliš veľký",
+    'IMALAN_47' => "Celkový počet nahraných avatarov",
+    'IMALAN_48' => "Celkový počet externých avatarov",
+    'IMALAN_49' => "Užívatelia s avatarmi",
+    'IMALAN_50' => "Spolu",
+    'IMALAN_51' => "Avatar pre",
+    'IMALAN_52' => "Cesta k ImageMagick sa zdá byť nesprávna",
+    'IMALAN_53' => "Cesta k ImageMagick sa zdá byť správna, no konvertovaný súbor nie je asi platný",
+    'IMALAN_54' => "inštalovaná GD verzia:",
+    'IMALAN_55' => "Nenainštalované",
+    'IMALAN_56' => "Kliknite a vyberte",
+    'IMALAN_57' => "Obrázok je príliš veľký - kliknutím zväčšíte",
+    'IMALAN_62' => "Dôvod",
+    'IMALAN_65' => "Nič nenájdené",
+    'IMALAN_66' => "Meno súboru",
+    'IMALAN_68' => "Zatvoriť",
+    'IMALAN_69' => "Adresár",
+    'IMALAN_70' => "Našiel sa nesystémový adresár!",
+    'IMALAN_72' => "Ikony",
+    'IMALAN_73' => "Kvalita náhľadov",
+    'IMALAN_74' => "Nastavte čo najnižšie, kým nie je viditeľná strata kvality. Max. 100",
+    'IMALAN_75' => "Šírka avatara",
+    'IMALAN_76' => "Avatary budú obmedzené na tieto rozmery (v pixeloch)",
+    'IMALAN_77' => "Výška avatara",
+    'IMALAN_78' => "Všeobecné",
+    'IMALAN_79' => "Rozmery pri zmene veľkosti obrázka",
+    'IMALAN_80' => "Aktivácia vodoznaku",
+    'IMALAN_81' => "Všetky obrázky so šírkou alebo výškou väčšou ako táto hodnota dostanú pri zmene veľkosti vodoznak.",
+    'IMALAN_82' => "Text vodoznaku",
+    'IMALAN_83' => "Voliteľný text vodoznaku",
+    'IMALAN_84' => "Písmo vodoznaku",
+    'IMALAN_85' => "Voliteľné písmo vodoznaku. Ďalšie písma .ttf nahrajte do adresára /fonts vo vašej téme.",
+    'IMALAN_86' => "Veľkosť vodoznaku",
+    'IMALAN_87' => "Veľkosť písma v bodoch",
+    'IMALAN_88' => "Umiestnenie vodoznaku",
+    'IMALAN_89' => "Vodoznak",
+    'IMALAN_90' => "Okraj vodoznaku",
+    'IMALAN_91' => "Vzdialenosť vodoznaku od okraja obrázka.",
+    'IMALAN_92' => "Farba vodoznaku",
+    'IMALAN_93' => "Farba vodoznaku, napr. 000000",
+    'IMALAN_94' => "Farba tieňa vodoznaku",
+    'IMALAN_95' => "Farba tieňa vodoznaku, napr. ffffff",
+    'IMALAN_96' => "Priehľadnosť vodoznaku",
+    'IMALAN_97' => "Zadajte číslo od 1 do 100",
+    'IMALAN_98' => "Predvolený účet YouTube",
+    'IMALAN_99' => "Používa prehliadač YouTube v Správcovi médií. Zadajte názov účtu, napr. e107inc",
+    'IMALAN_100' => "Zobraziť súvisiace videá",
+    'IMALAN_101' => "Zobraziť informácie o videu",
+    'IMALAN_102' => "Predvolene zobraziť skryté titulky",
+    'IMALAN_103' => "Použiť nenápadné logo (Modest Branding)",
+    'IMALAN_104' => "Responzívny YouTube bbcode",
+    'IMALAN_105' => "Zmeniť veľkosť obrázkov pri importe médií",
+    'IMALAN_106' => "Nechajte prázdne pre vypnutie",
+    'IMALAN_107' => "Z údajov o nahratí sa nepodarilo vytvoriť cestu",
+    'IMALAN_108' => "Súbor sa nepodarilo presunúť z [x] do [y]",
+    'IMALAN_109' => "Nepodarilo sa získať cestu",
+    'IMALAN_110' => "Cesta",
+    'IMALAN_111' => "Nepodarilo sa zistiť mime-type ([x]). Nahratie zlyhalo.",
+    'IMALAN_112' => "Nepodarilo sa vytvoriť adresár ([x]).",
+    'IMALAN_113' => "Vyhľadávanie nových médií (obrázky, videá, súbory) v adresári:",
+    'IMALAN_114' => "Nenašli sa žiadne médiá! Nahrajte prosím nejaké súbory.",
+    'IMALAN_115' => "Nadpis (interné použitie)",
+    'IMALAN_116' => "Popisok (viditeľný verejne)",
+    'IMALAN_118' => "Mime-type",
+    'IMALAN_119' => "Veľkosť súboru",
+    'IMALAN_120' => "Rozmery",
+    'IMALAN_121' => "Náhľad",
+    'IMALAN_122' => "[x] sa nepodarilo premenovať. Skontrolujte oprávnenia súboru.",
+    'IMALAN_123' => "Importovať do kategórie:",
+    'IMALAN_124' => "Importovať vybrané súbory",
+    'IMALAN_125' => "Zmazať vybrané súbory",
+    'IMALAN_126' => "Označte prosím aspoň jeden súbor.",
+    'IMALAN_127' => "Nepodarilo sa získať informácie o súbore z:",
+    'IMALAN_128' => "Importujú sa médiá:",
+    'IMALAN_129' => "Chystáte sa zmazať [x] záznamov a <strong>VŠETKY PRÍSLUŠNÉ SÚBORY</strong>! Pre pokračovanie prosím potvrďte!",
+    'IMALAN_130' => "Predchádzajúca stránka",
+    'IMALAN_131' => "Ďalšia stránka",
+    'IMALAN_132' => "Štítky/Kľúčové slová",
+    'IMALAN_133' => "Vpravo dole",
+    'IMALAN_134' => "Vľavo dole",
+    'IMALAN_135' => "Vpravo hore",
+    'IMALAN_136' => "Vľavo hore",
+    'IMALAN_137' => "Stred",
+    'IMALAN_138' => "Vpravo",
+    'IMALAN_139' => "Vľavo",
+    'IMALAN_140' => "Hore",
+    'IMALAN_141' => "Dole",
+    'IMALAN_142' => "Dlaždice",
+    'IMALAN_143' => "Obrázok",
+    'IMALAN_144' => "Súbor",
+    'IMALAN_145' => "Z počítača",
+    'IMALAN_146' => "Bez podpory HTML5.",
+    'IMALAN_147' => "Zo vzdialeného umiestnenia",
+    'IMALAN_148' => "URL adresa obrázka/súboru",
+    'IMALAN_149' => "Spustiť nahrávanie",
+    'IMALAN_150' => "Nahrať súbor",
+    'IMALAN_151' => "Vybrať z knižnice",
+    'IMALAN_152' => "Vzhľad",
+    'IMALAN_153' => "Obrázok sa používa",
+    'IMALAN_154' => "Nepoužíva sa",
+    'IMALAN_155' => "Adresár s predvolenými avatarmi",
+    'IMALAN_156' => "Zmazať všetky nepoužívané obrázky",
+    'IMALAN_157' => "Obtekanie textu",
+    'IMALAN_158' => "Okraj vľavo",
+    'IMALAN_159' => "Okraj vpravo",
+    'IMALAN_160' => "Okraj hore",
+    'IMALAN_161' => "Okraj dole",
+    'IMALAN_162' => "Zobrazujú sa obrázky [x] - [y] z [z].",
+    'IMALAN_163' => "Video",
+    'IMALAN_164' => "Vymazané ikony so Správcu médií",
+    'IMALAN_165' => "Žiadne obrázky",
+    'IMALAN_166' => "Nahrať obrázky alebo súbory",
+    'IMALAN_167' => "Žiadny súbor",
+    'IMALAN_168' => "Kliknutím na avatar ho zmeníte",
+    'IMALAN_169' => "Nie sú dostupné žiadne avatary",
+    'IMALAN_170' => "Vybrať tento avatar",
+    'IMALAN_171' => "Upozornenie iba pre administrátorov: Adresár",
+    'IMALAN_172' => "je prázdny. Nahrajte do tohto adresára niekoľko predvolených avatarov, z ktorých si užívatelia môžu vyberať.",
+    'IMALAN_173' => "Nenašiel sa žiadny vlastník média.",
+    'IMALAN_174' => "Vyhľadávanie na YouTube vyžaduje (bezplatný) API kľúč YouTube v3.[br]Kľúč nie je potrebný, ak nechcete vyhľadávať podľa kľúčových slov, playlistov alebo kanálov.[br]Priame vloženie URL adresy videa z YouTube do poľa vyššie funguje aj bez API kľúča.[br][x]",
+    'IMALAN_175' => "Hľadať na YouTube. Pre konkrétne video/playlist/kanál sem vložte akúkoľvek URL adresu z YouTube",
+    'IMALAN_176' => "Pri získavaní súboru nastal problém",
+    'IMALAN_177' => "Kliknite sem pre viac informácií a zadanie API kľúča",
+    'IMALAN_178' => "Adresár avatarov (výber užívateľom)",
+    'IMALAN_179' => "Adresár avatarov (súkromné)",
+    'IMALAN_180' => "O bytov nájdené v:",
+    'IMALAN_181' => "Odstráňte, než sa bude pokračovať.",
+    'IMALAN_182' => "Pri importe konvertovať na jpeg",
+    'IMALAN_183' => "Súbory PNG a GIF sa automaticky skonvertujú do formátu jpeg. (okrem ikon)",
+    'IMALAN_184' => "Predvolená veľkosť obrázkov",
+    'IMALAN_185' => "Maximálna výška v pixeloch",
+    'IMALAN_186' => "Zadajte nejaký text, aby fungovalo vyhľadávanie",
+    'IMALAN_187' => "Konvertovať na formáť webp počas importu",
+    'IMALAN_188' => "Konvertovať na formáť webp počas zobrazenia",
+    'IMALAN_189' => "JPEG, PNG a GIF súbory budú automaticky konvertované na webp formát (ikony sú vylúčené)",
+    'IMALAN_190' => "Import tohto typu súboru nie je povolený.",
+    'IMALAN_191' => "Alternatívny text obrázka",
+    'IMALAN_192' => "Autorské práva",
+    'IMALAN_193' => "Dátum vypršania",
+];
