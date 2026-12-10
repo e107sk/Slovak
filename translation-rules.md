@@ -35,7 +35,7 @@
 * tag = štítok
 * template = šablóna (nie téma)
 * Theme = téma (nie vzhľad, nie šablóna)
-* Thread = vlákno
+* Thread = vlákno (podľa anglického slova v kľúči)
 * title = nadpis
 * Topic = téma
 * upload (sloveso) = nahrať; upload (úkon) = nahratie; uploads, my uploads, this upload = nahraté súbory / nahraný súbor; uploaded = nahraný
