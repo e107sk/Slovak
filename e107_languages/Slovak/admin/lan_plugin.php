@@ -226,7 +226,7 @@ return [
     'EPL_ADLAN_217' => "[x] a navštívte vygenerovanú administráciu",
     'EPL_ADLAN_218' => "Nepodarilo sa zapísať do [x]",
     'EPL_ADLAN_219' => "No Files have been created. Please Copy & Paste the code below into your files.",
-    'EPL_ADLAN_220' => "Nájsť pluginy",
+    'EPL_ADLAN_220' => "Vyhľadať pluginy",
     'EPL_ADLAN_221' => "Kontrola jazykových súborov",
     'EPL_ADLAN_222' => "Súbory pluginu",
     'EPL_ADLAN_223' => "Použité",

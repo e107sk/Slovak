@@ -70,7 +70,7 @@ return [
     'TPVLAN_59' => "Upozorňujeme, že vzorový obsah [b]prepíše[/b] váš aktuálny obsah v rozsahu:",
     'TPVLAN_60' => "Počet prepísaných záznamov: [x] v tabuľke [y]",
     'TPVLAN_61' => "Chcete [b]prepísať[/b] svoj aktuálny obsah vzorovým obsahom poskytnutým témou?",
-    'TPVLAN_62' => "Nájsť témy",
+    'TPVLAN_62' => "Vyhľadať témy",
     'TPVLAN_63' => "Konvertovať",
     'TPVLAN_64' => "Tento sprievodca vytvorí pre vašu tému meta súbor theme.xml.",
     'TPVLAN_65' => "Než začnete:",

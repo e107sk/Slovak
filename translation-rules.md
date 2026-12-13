@@ -32,6 +32,7 @@
 * Hlášky: pri prebiehajúcej činnosti sloveso (Prevádzam, Aktualizujem), pri výsledku príčastie (Pridaná predvoľba:), popis k zoznamu (Odstránené zastarané predvoľby:). Overiť kontext v kóde.
 * DB nástroje (lan_db.php): názvy majú čísla „ 1.“ až „11.“, nemazať (poradie sa po prepnutí jazyka mení).
 * Úvodzovky ako v EN (jednoduché ostávajú jednoduché).
+* Find Plugins, Find Themes = Vyhľadať pluginy, Vyhľadať témy (prehľadáva sa katalóg e107.org).
 * Privacy tiers: functional = "Spojenia s e107.org povolené", dark = "Bez spojenia s e107.org"
 * Plugin = plugin
 * Disabled = zakázané; Bounced (e-mail) = nedoručiteľný
