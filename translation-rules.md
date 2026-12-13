@@ -25,6 +25,7 @@
 * Post = príspevok
 * Permission = oprávnenie
 * Preferences (stránka v administrácii) = Predvoľby
+* Preset (Menu Presets) = menu podľa témy: Použiť menu podľa témy, Oblasť podľa témy. Nie predvoľba (= Preferences).
 * Privacy tiers: functional = "Spojenia s e107.org povolené", dark = "Bez spojenia s e107.org"
 * Plugin = plugin
 * Disabled = zakázané; Bounced (e-mail) = nedoručiteľný
