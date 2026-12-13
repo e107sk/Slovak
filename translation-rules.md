@@ -25,7 +25,7 @@
 * Options = možnosti
 * Post = príspevok
 * Permission = oprávnenie
-* Preferences (stránka v administrácii) = Predvoľby
+* Preferences, prefs = predvoľby (vždy, bez ohľadu na miesto použitia); Settings = nastavenia. Preset (Menu Presets) nie je predvoľba.
 * Preset (Menu Presets) = menu podľa témy: Použiť menu podľa témy, Oblasť podľa témy. Nie predvoľba (= Preferences).
 * Privacy tiers: functional = "Spojenia s e107.org povolené", dark = "Bez spojenia s e107.org"
 * Plugin = plugin

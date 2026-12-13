@@ -161,7 +161,7 @@ return [
     'FORLAN_136' => "Vytvoriť odkaz na neorezaný obrázok",
     'FORLAN_137' => "Povoliť zmenu veľkosti veľkých obrázkov a vytvoriť odkaz na obrázok v pôvodnej veľkosti. Pokiaľ túto funkciu vypnete, pôvodný obrázok sa zmaže.",
     'FORLAN_138' => "Prečistiť tieto fóra",
-    'FORLAN_139' => "Pre použitie tohto nastavenia musíte tiež zaškrtnúť 'Povoliť odosielanie obrázkov' na <a href='" . e_ADMIN . "image.php'>Obrázky</a> stránke", // FIX html in LAN",
+    'FORLAN_139' => "Ak chcete použiť toto nastavenie, musíte tiež zaškrtnúť 'Povoliť zobrazovanie obrázkov' na stránke <a href='" . e_ADMIN . "image.php'>Obrázky</a>", // FIX html in LAN",
     'FORLAN_140' => "Zobraziť",
 // 'FORLAN_141' => "Post",
     'FORLAN_142' => "Prístupové práva pre odosielanie",

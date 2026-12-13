@@ -353,7 +353,7 @@ return [
     'LAN_UI_FILTER_PAST_MONTH' => "Posledný mesiac",
     'LAN_UI_FILTER_PAST_XMONTHS' => "Posledných [x] mesiacov",
     'LAN_UI_FILTER_PAST_YEAR' => "Posledný rok",
-    'LAN_USER_MANAGEALL' => "Správa užívateľov, užívateľských tried a nastavenia rozširujúcich polí užívateľov",
+    'LAN_USER_MANAGEALL' => "Spravovať nastavenia užívateľov, tried užívateľov a rozšírených polí užívateľov",
     'LAN_USER_LIST' => "Zoznam užívateľov",
     'LAN_USER_QUICKADD' => "Rýchle pridanie užívateľa",
     'LAN_USER_NOT_FOUND' => "Užívateľ nenájdený.",

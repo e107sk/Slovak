@@ -22,7 +22,7 @@ return [
     'LAN_USET_4' => "Maximálna povolená výška je",
     'LAN_USET_7' => "Rôzne",
     'LAN_USET_8' => "Podpis užívateľa",
-    'LAN_USET_9' => "Niektoré z povinných polí pre nastavenie vašich detailov je prázdne (označené ako *).",
+    'LAN_USET_9' => "Vo vašich nastaveniach chýbajú niektoré povinné polia (označené *).",
     'LAN_USET_10' => "Prosím aktualizujte teraz vaše nastavenia, aby bolo možné pokračovať.",
     'LAN_USET_11' => "Toto prihlasovacie meno nemôže byť akceptované ako platné, musíte si vybrať iné",
     'LAN_USET_12' => "Zobrazované meno je veľmi krátke. Zadajte prosím iné, dlhšie.",

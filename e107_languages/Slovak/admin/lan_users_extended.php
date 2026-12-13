@@ -31,7 +31,7 @@ return [
     'EXTLAN_16' => "Predvolená hodnota",
     'EXTLAN_17' => "Zadajte každú možnú hodnotu na samostatný riadok.<br />Pre DB tabuľku pozrite nápovedu.",
     'EXTLAN_18' => "Povinné",
-    'EXTLAN_19' => "Užívatelia budú musieť zadať hodnotu do tohto poľa pri aktualizácii nastavení.",
+    'EXTLAN_19' => "Užívatelia budú musieť zadať hodnotu do tohto poľa pri aktualizácii svojich nastavení.",
     'EXTLAN_20' => "Určuje, pre ktorých užívateľov bude toto pole platiť.",
     'EXTLAN_21' => "Toto určuje, kto uvidí toto pole v nastaveniach užívateľa.",
     'EXTLAN_22' => "Toto určuje, kto môže vidieť hodnotu na stránke užívateľa.<br />Poznámka: Nastavenie na 'Len na čítanie' spôsobí, že pole uvidia iba administrátori a samotný člen.",
