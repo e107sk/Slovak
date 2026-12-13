@@ -248,7 +248,7 @@ return [
     'LAN_MAILOUT_255' => "E-mail zo šablóny, ID:",
     'LAN_MAILOUT_256' => "Späť",
     'LAN_MAILOUT_257' => "Vygenerovaná šablóna",
-    'LAN_MAILOUT_259' => "V nastaveniach nie sú zvolené žiadne zdrojové adresy.",
+    'LAN_MAILOUT_259' => "V predvoľbách nie sú zvolené žiadne 'zdroje e-mailových adries'",
     'LAN_SEND' => "Odoslať",
     'LAN_HOLD' => "Pozdržať",
     'LAN_MAILOUT_260' => "Typ užívateľa",

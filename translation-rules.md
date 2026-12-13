@@ -27,6 +27,11 @@
 * Permission = oprávnenie
 * Preferences, prefs = predvoľby (vždy, bez ohľadu na miesto použitia); Settings = nastavenia. Preset (Menu Presets) nie je predvoľba.
 * Preset (Menu Presets) = menu podľa témy: Použiť menu podľa témy, Oblasť podľa témy. Nie predvoľba (= Preferences).
+* Dashboard = nástenka.
+* prednastavenia (podstatné meno) = predvoľby; prídavné meno prednastavený (Default) zostáva.
+* Hlášky: pri prebiehajúcej činnosti sloveso (Prevádzam, Aktualizujem), pri výsledku príčastie (Pridaná predvoľba:), popis k zoznamu (Odstránené zastarané predvoľby:). Overiť kontext v kóde.
+* DB nástroje (lan_db.php): názvy majú čísla „ 1.“ až „11.“, nemazať (poradie sa po prepnutí jazyka mení).
+* Úvodzovky ako v EN (jednoduché ostávajú jednoduché).
 * Privacy tiers: functional = "Spojenia s e107.org povolené", dark = "Bez spojenia s e107.org"
 * Plugin = plugin
 * Disabled = zakázané; Bounced (e-mail) = nedoručiteľný

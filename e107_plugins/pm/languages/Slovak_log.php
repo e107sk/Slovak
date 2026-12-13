@@ -15,7 +15,7 @@
 
 return [
     'LAN_AL_PM_ADM_01' => "SS: Použité predvolené nastavenia",
-    'LAN_AL_PM_ADM_02' => "SS: Nastavenia aktualizované",
+    'LAN_AL_PM_ADM_02' => "SS: Predvoľby aktualizované",
     'LAN_AL_PM_ADM_03' => "SS: Údržba databázy dokončená",
     'LAN_AL_PM_ADM_04' => "SS: Údržba databázy spustená",
     'LAN_AL_PM_ADM_05' => "SS: Obmedzenie pridané",

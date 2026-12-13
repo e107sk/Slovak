@@ -15,5 +15,5 @@
 
 return [
     'LAN_PLUGIN_NEWSFEEDS_NAME' => "Import RSS noviniek",
-    'LAN_PLUGIN_NEWSFEEDS_DESCRIPTION' => "Tento plugin získava RSS feedy z iných stránok a zobrazuje ich podľa vašich preferencií.",
+    'LAN_PLUGIN_NEWSFEEDS_DESCRIPTION' => "Tento plugin načítava RSS kanály z iných webov a zobrazuje ich podľa vašich predvolieb.",
 ];

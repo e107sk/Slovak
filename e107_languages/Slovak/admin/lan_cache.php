@@ -22,7 +22,7 @@ return [
     'CACLAN_11' => "Medzipamäť obsahu",
     'CACLAN_12' => "Medzipamäť systému",
     'CACLAN_13' => "Medzipamäť obsahu obsahuje stránky, ktoré zobrazujú obsah. To zahŕňa akýkoľvek obsah (html), ktorý vidíte zobrazený na svojej stránke.",
-    'CACLAN_14' => "Medzipamäť systému obsahuje informácie o konfigurácii obsahu. To vrátane nastavení webu, práve aktívnych menu atď. Neobsahuje žiaden aktuálny obsah.",
+    'CACLAN_14' => "Medzipamäť systému obsahuje informácie o konfigurácii systému. Patria sem predvoľby webu, aktuálne aktívne menu atď. Neobsahuje žiadny skutočný obsah.",
     'CACLAN_16' => "Vyprázdniť medzipamäť systému",
     'CACLAN_17' => "Aktuálne obsahuje",
     'CACLAN_18' => "súbor",

@@ -110,7 +110,7 @@ return [
     'TPVLAN_85' => "Pripája sa...",
     'TPVLAN_86' => "Tému webu sa nepodarilo zmeniť.",
     'TPVLAN_88' => "Konvertor",
-    'TPVLAN_89' => "Použiť nastavenia nástenky pre všetkých administrátorov",
+    'TPVLAN_89' => "Použiť predvoľby nástenky pre všetkých administrátorov",
     'TPVLAN_91' => "Vytvoriť novú tému na základe",
     'TPVLAN_92' => "Adresár novej témy",
     'TPVLAN_93' => "Výber",

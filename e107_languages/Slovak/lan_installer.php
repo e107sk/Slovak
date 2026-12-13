@@ -99,7 +99,7 @@ Po kliknutí na tlačidlo nižšie tiež zmažte zo servera súbor install.php."
     'LANINS_114' => "Zvoľte tému",
     'LANINS_115' => "Názov témy",
     'LANINS_116' => "Typ témy",
-    'LANINS_117' => "Nastavenia webstránky",
+    'LANINS_117' => "Predvoľby webu",
     'LANINS_118' => "Nainštalovať pluginy",
     'LANINS_119' => "Nainštalovať všetky pluginy, ktoré téma vyžaduje",
     'LANINS_120' => "8",

@@ -99,7 +99,7 @@ return [
     'PRFLAN_103' => "Ak začiarknuté a zároveň je začiarknuté 'Urobiť URL klikateľné', dlhé URL a e-maily sa nahradia textom nižšie (zabraňuje rozbitiu layoutu).",
     'PRFLAN_104' => "Náhradný text pre URL",
     'PRFLAN_105' => "Viditeľný text, ktorým sa nahradí URL. Môžete použiť aj &lt;img&gt; tag s plnou cestou k obrázku.",
-    'PRFLAN_106' => "Základné nastavenia boli uložené do databázy.",
+    'PRFLAN_106' => "Predvoľby jadra boli uložené do databázy.",
     'PRFLAN_107' => "Náhradný text pre e-mailové odkazy",
     'PRFLAN_108' => "Text, ktorým sa nahradí e-mailový odkaz. Môžete použiť aj &lt;img&gt; tag.",
     'PRFLAN_109' => "Zalamovať dlhé slová v hlavnom texte",

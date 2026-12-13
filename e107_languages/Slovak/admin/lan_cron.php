@@ -33,7 +33,7 @@ return [
     'LAN_CRON_05_1' => "Záloha databázy",
     'LAN_CRON_05_2' => "Zálohovať systémovú databázu na",
     'LAN_CRON_06_1' => "Spracovať spúšťač zablokovaní",
-    'LAN_CRON_6' => "Nepodarilo sa importovať preferencie",
+    'LAN_CRON_6' => "Nepodarilo sa importovať predvoľby",
     'LAN_CRON_7' => "Nepodarilo sa importovať nastavenia času",
     'LAN_CRON_8' => "Importované nastavenia času pre",
     'LAN_CRON_9' => "pred [x] minútami a  [y] sekundami.",

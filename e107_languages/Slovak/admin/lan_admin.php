@@ -380,7 +380,7 @@ return [
     'LAN_COMMENTS_ALLOWED' => "Komentáre povolené",
     'LAN_PERSONALIZE' => "Personalizovať",
     'LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE' => "Nastavenia neuložené, keďže nedošlo k žiadnym zmenám",
-    'LAN_DASHBOARD_LAYOUT' => "Rozloženie Dashboardu",
+    'LAN_DASHBOARD_LAYOUT' => "Rozloženie nástenky",
     'LAN_UNAVAILABLE' => "Nedostupné",
     'LAN_UNINSTALL' => "Odinštalovať",
     'LAN_NO_LABEL_PROVIDED' => "Nadpis nedostupný",

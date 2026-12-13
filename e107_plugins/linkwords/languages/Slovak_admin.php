@@ -35,7 +35,7 @@ return [
     'LWLAN_53' => "Iba popisok",
     'LWLAN_54' => "Slovný odkaz a popisok",
     'LWLAN_55' => "Otvoriť odkaz v novom okne",
-    'LWLAN_58' => "Hook nastavení skonvertovaný do formátu 0.8",
+    'LWLAN_58' => "Hook predvolieb prevedený do formátu 0.8",
     'LWLAN_59' => "Zapnúť funkcie Ajax",
     'LWLAN_64' => "Potlačiť odkaz na aktuálnej stránke",
     'LWLAN_66' => "Vlastná CSS trieda",
