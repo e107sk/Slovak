@@ -46,7 +46,7 @@ return [
     'LAN_LOGIN_30' => "Chyba pri pridaní nového alt_auth užívateľa do databázy",
     'LAN_LOGIN_31' => "Vaše údaje sa nepodarilo pridať do databázy",
     'LAN_LOGIN_32' => "Túto správu vidíte, pretože ste prihlásený ako hlavný administrátor.",
-    'LAN_LOGIN_33' => "[Späť na úvodnú stranu]",
+    'LAN_LOGIN_33' => "[Späť na úvodnú stránku]",
     'LAN_LOGIN_34' => "Registrácia užívateľov a/alebo prihlásenie je aktuálne zakazáné.",
     'LAN_LOGIN_35' => "[Povoliť]",
     'LAN_LOGIN_36' => "E-maily pre  [x] sa vracajú späť. Prosím [verify your email address is correct].",

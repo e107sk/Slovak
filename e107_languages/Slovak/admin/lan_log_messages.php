@@ -104,7 +104,7 @@ return [
     'LAN_AL_PREFS_01' => "Nastavenia zmenené",
     'LAN_AL_PREFS_02' => "Vytvorené nové nastavenia",
     'LAN_AL_PREFS_03' => "Chyba pri ukladaní nastavení",
-    'LAN_AL_FRONTPG_00' => "Neznáma udalosť súvisiaca s úvodnou stranou",
+    'LAN_AL_FRONTPG_00' => "Neznáma udalosť súvisiaca s úvodnou stránkou",
     'LAN_AL_FRONTPG_01' => "Poradie pravidiel zmenené",
     'LAN_AL_FRONTPG_02' => "Pravidlo pridané",
     'LAN_AL_FRONTPG_03' => "Pravidlo upravené",

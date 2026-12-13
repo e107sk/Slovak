@@ -15,6 +15,6 @@
 
 return [
     'LAN_PLUGIN_HERO_NAME' => "Hero",
-    'LAN_PLUGIN_HERO_SUMMARY' => "Správa Hero na domovskej stránke",
+    'LAN_PLUGIN_HERO_SUMMARY' => "Správa Hero na úvodnej stránke",
     'LAN_PLUGIN_HERO_DESCRIPTION' => "Obrázkový a textový slider s animovanými odrážkami pre Hero vašej úvodnej stránky.",
 ];

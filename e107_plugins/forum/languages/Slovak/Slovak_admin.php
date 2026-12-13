@@ -86,7 +86,7 @@ return [
 //'FORLAN_73' => "Order Updated",
 
     'FORLAN_75' => "Sekcia",
-    'FORLAN_76' => "Hlavná stránka fóra",
+    'FORLAN_76' => "Úvodná stránka fóra",
     'FORLAN_77' => "Vytvoriť fórum",
     'FORLAN_78' => "Poradie fór",
 // 'FORLAN_79' => "Preferences",

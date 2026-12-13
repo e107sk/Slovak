@@ -20,7 +20,7 @@ return [
     'LAN_HERO_ADMIN_004' => "Obrázok/video",
     'LAN_HERO_ADMIN_005' => "Média",
     'LAN_HERO_ADMIN_006' => "Štítok",
-    'LAN_HERO_ADMIN_007' => "Nezabudnite aktivovať hero menu  na domovskej stránke pomocou [Správca menu].",
+    'LAN_HERO_ADMIN_007' => "Nezabudnite aktivovať hero menu na úvodnej stránke pomocou [Správca menu].",
     'LAN_HERO_ADMIN_009' => "Balíček s ikonami",
     'LAN_HERO_ADMIN_010' => "Štýl pre ikony",
     'LAN_HERO_ADMIN_011' => "Automatický interval slajdov",

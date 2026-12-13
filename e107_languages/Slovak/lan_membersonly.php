@@ -18,5 +18,5 @@ return [
     'LAN_MEMBERS_1' => "Toto je stránka s obmedzeným prístupom.",
     'LAN_MEMBERS_2' => "Pre prístup sa  [prihláste]",
     'LAN_MEMBERS_3' => "alebo [zaregistrujte] ako člen.",
-    'LAN_MEMBERS_4' => "Kliknite sem pre návrat na hlavnú stránku.",
+    'LAN_MEMBERS_4' => "Kliknite sem pre návrat na úvodnú stránku.",
 ];

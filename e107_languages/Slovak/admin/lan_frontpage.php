@@ -22,7 +22,7 @@ return [
     'FRTLAN_42' => "Pridať nové pravidlo",
     'FRTLAN_43' => "Trieda",
     'FRTLAN_46' => "Editovať existujúce pravidlo",
-    'FRTLAN_49' => "Domovská stránka",
+    'FRTLAN_49' => "Úvodná stránka",
     'FRTLAN_51' => "Iná",
     'FRTLAN_PAGE_TITLE' => "Úvodná stránka",
     'FRTLAN_56' => "duplicitná definícia pre triedu:",

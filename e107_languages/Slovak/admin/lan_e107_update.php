@@ -37,7 +37,7 @@ return [
     'LAN_UPDATE_28' => "[x] uložených mailov presunutých",
     'LAN_UPDATE_29' => "V závislosti od konkrétneho nastavenia možno bude potrebné spustiť proces aktualizácie niekoľkokrát.",
     'LAN_UPDATE_37' => "Pridávam index [x] k tabuľke [y]",
-    'LAN_UPDATE_38' => "Aktualizujem nastavenia úvodnej strany",
+    'LAN_UPDATE_38' => "Aktualizujem nastavenia úvodnej stránky",
     'LAN_UPDATE_40' => "Aktualizujem newsfeeds tabuľku",
     'LAN_UPDATE_41' => "Pole časové pásmo užívateľa spracované",
     'LAN_UPDATE_42' => "Chyba pri prenose údajov o časovej zóne užívateľa - prerušené",

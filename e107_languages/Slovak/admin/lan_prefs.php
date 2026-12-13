@@ -44,7 +44,7 @@ return [
     'PRFLAN_35' => "Povoliť ochranu proti zahlteniu (flood protection)?",
     'PRFLAN_36' => "Časový limit floodu",
     'PRFLAN_37' => "Automatické zablokovanie",
-    'PRFLAN_38' => "Počet sekúnd medzi dvoma príspevkami v oblastiach, kde môžu užívatelia prispievať (chatbox, fóra...). Ak užívateľ prispieva príliš rýchlo, bude presmerovaný na úvodnú stranu",
+    'PRFLAN_38' => "Počet sekúnd medzi dvoma príspevkami v oblastiach, kde môžu užívatelia prispievať (chatbox, fóra...). Ak užívateľ prispieva príliš rýchlo, bude presmerovaný na úvodnú stránku",
     'PRFLAN_40' => "Filtrovať vulgarizmy?",
     'PRFLAN_41' => "ak začiarknuté, nadávky budú nahradené textom nižšie",
     'PRFLAN_42' => "Náhradný reťazec",
