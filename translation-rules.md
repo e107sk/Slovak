@@ -16,6 +16,7 @@
 * Front Page, Homepage, home page (webu) = úvodná stránka; nie úvodná strana, hlavná, domovská stránka. Netýka sa Homepage užívateľa (URL v profile) ani Main Page.
 * label = označenie
 * Member(s) = člen, členovia; members only = len pre členov. User (účet) zostáva užívateľ.
+* Layout = rozloženie (nie vrstva); Default Layout = hlavné rozloženie (použije sa, ak nie je priradené iné); Custom Layout = vlastné rozloženie.
 * Media-Manager = Správca médií
 * Menu Manager = Správca menu
 * name = názov
